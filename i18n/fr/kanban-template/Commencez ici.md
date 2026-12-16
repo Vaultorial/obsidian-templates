@@ -21,7 +21,7 @@ Une carte sur le tableau devrait rester une seule ligne. Dès qu'une carte a bes
 
 Quatre cartes du tableau d'exemple sont déjà passées par là — [[Choisir une plateforme de blog]], [[Concevoir la mise en page de la page d'accueil]], [[Rédiger l'annonce de lancement]] et [[Configurer l'analytique et la search console]]. Ouvrez-les pour voir le schéma : une courte ligne de contexte, le contenu de travail et un lien de retour vers le [[Tableau de projet]].
 
-Par défaut, les nouvelles notes atterrissent à la racine du vault ; ce vault les garde dans `Cartes/`. Réglez cela dans les paramètres du tableau (menu du tableau → **Paramètres du tableau** → dossier de notes) ou glissez simplement les notes dans `Cartes/` après coup.
+Par défaut, les nouvelles notes atterrissent à la racine du vault ; ce vault les garde dans `Cartes/`. Réglez cela dans les paramètres du tableau (menu du tableau → **Open board settings** → dossier de notes) ou glissez simplement les notes dans `Cartes/` après coup.
 
 ## Premiers pas
 

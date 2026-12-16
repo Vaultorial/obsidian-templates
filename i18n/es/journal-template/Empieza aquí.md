@@ -33,7 +33,7 @@ El plugin core **Daily notes** ya está configurado para crear la entrada de hoy
 
 Ninguno obligatorio. Opcional:
 
-- **Templater** — alimenta la variante `Entrada de diario (Templater)`, con enlaces automáticos a ayer y mañana. Instálalo, define `Plantillas` como su carpeta de plantillas y cambia el ajuste de plantilla de Daily notes a esa variante.
+- **Templater** — alimenta la variante `Entrada de diario (Templater)`, con enlaces automáticos a ayer y mañana. Instálalo, define `Plantillas` como su carpeta de plantillas y cambia el ajuste de plantilla de Daily notes a esa variante. Después activa **Trigger Templater on new file creation** en los ajustes de Templater (viene desactivado). Sin eso, las etiquetas `<% %>` se quedan como texto en las notas nuevas.
 
 > [!tip] Baja el listón
 > Una entrada de dos líneas es un hábito conservado; un día en blanco también vale — eso sí, no rellenes ficción a posteriori. Los ejemplos incluyen líneas mundanas a propósito: la magia está en releer un mes entero de ellas.

@@ -21,7 +21,7 @@ A card on the board should stay a one-liner. The moment a card needs sub-tasks, 
 
 Four cards on the example board already went through this — [[Choose a blogging platform]], [[Design the homepage layout]], [[Write the launch announcement]] and [[Set up analytics and search console]]. Open them to see the pattern: a short context line, the working content, and a link back to [[Project Board]].
 
-By default new notes land in the vault root; this vault keeps them in `Cards/`. Set that in the board settings (board menu → **Board settings** → note folder) or just drag notes into `Cards/` afterwards.
+By default new notes land in the vault root; this vault keeps them in `Cards/`. Set that in the board settings (board menu → **Open board settings** → note folder) or just drag notes into `Cards/` afterwards.
 
 ## First steps
 

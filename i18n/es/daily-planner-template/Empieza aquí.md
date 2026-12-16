@@ -24,7 +24,7 @@ El plugin core **Daily notes** ya está configurado para crear las notas del pla
 
 ## Plugins
 
-- **Day Planner** (opcional pero recomendado) — convierte las líneas de la línea de tiempo en un horario visual con marcador de «ahora» en la barra lateral, y muestra tu día como cronograma. Instálalo, deja sus ajustes por defecto y recogerá solo las tareas `- [ ] HH:mm - HH:mm` de tus notas diarias.
+- **Day Planner** (opcional pero recomendado) — convierte las líneas de la línea de tiempo en un horario visual con marcador de «ahora» en la barra lateral, y muestra tu día como cronograma. Instálalo y no toques sus ajustes. El vault ya trae configurado el encabezado que lee (Planner Heading Text, «Plan del día»), así que recogerá las tareas `- [ ] HH:mm - HH:mm` que cuelgan de ese encabezado en tus notas diarias.
 
 Todo lo demás son plugins core, ya configurados.
 

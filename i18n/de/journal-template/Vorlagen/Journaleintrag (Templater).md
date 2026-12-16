@@ -17,4 +17,4 @@ type: journal
 
 > [!note]- Rapid-Logging-Schlüssel
 > `•` Aufgabe · `×` erledigt · `○` Ereignis · `–` Notiz · `\>` migriert (escaped schreiben, z. B. `\> Pflanzen gießen → [[2026-06-08]]`)
-> Templater-Variante: Überschrift und die Links zurück/weiter werden aus dem Dateinamen berechnet. Einrichtung: Templater installieren, `Vorlagen` als Vorlagenordner setzen und Einstellungen → Tägliche Notizen → Vorlage auf diese Datei statt auf die Core-Variante zeigen lassen. Diesen Callout aus der eigenen Kopie löschen.
+> Templater-Variante: Überschrift und die Links zurück/weiter werden aus dem Dateinamen berechnet. Einrichtung: Templater installieren, `Vorlagen` als Vorlagenordner setzen und Einstellungen → Tägliche Notizen → Speicherort der Vorlagendatei auf diese Datei statt auf die Core-Variante zeigen lassen. Außerdem in den Templater-Einstellungen Trigger Templater on new file creation einschalten, sonst bleiben die Befehle als Rohtext stehen, wenn Tägliche Notizen die Notiz anlegt. Diesen Callout aus der eigenen Kopie löschen.

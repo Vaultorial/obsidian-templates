@@ -19,12 +19,12 @@ Das Core-Plugin **Daily notes** ist so eingerichtet, dass Planer-Notizen in `Pla
 ## Erste Schritte
 
 1. Die drei Beispieltage der Reihe nach lesen — der Montag lief nach Plan, der Dienstag nicht, der Mittwoch läuft noch. Genau dieser Kontrast ist der Punkt.
-2. Die heutige Tagesnotiz öffnen (Kalender-Symbol oder `Tagesnotiz für heute öffnen`). Die Vorlage lädt sich selbst.
+2. Die heutige Tagesnotiz öffnen (Kalender-Symbol oder `Heutige Notiz öffnen`). Die Vorlage lädt sich selbst.
 3. Die Top 3 aufschreiben, den Vormittag blocken, anfangen.
 
 ## Plugins
 
-- **Day Planner** (optional, aber empfohlen) — macht aus den Timeline-Zeilen einen visuellen Zeitplan mit „Jetzt"-Marker in der Seitenleiste und zeigt den Tag als Zeitstrahl. Installieren, die Standardeinstellungen behalten, und das Plugin liest die `- [ ] HH:mm - HH:mm`-Aufgaben aus den Tagesnotizen automatisch aus.
+- **Day Planner** (optional, aber empfohlen) — macht aus den Timeline-Zeilen einen visuellen Zeitplan mit „Jetzt"-Marker in der Seitenleiste und zeigt den Tag als Zeitstrahl. Installieren und die Einstellungen lassen, wie sie sind. Der Vault bringt die Überschrift, die das Plugin liest, schon mit (Planner Heading Text, „Tagesplan“), also liest es die `- [ ] HH:mm - HH:mm`-Aufgaben unter dieser Überschrift automatisch aus den Tagesnotizen aus.
 
 Alles andere sind Core-Plugins, bereits konfiguriert.
 

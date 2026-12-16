@@ -14,7 +14,7 @@ The example notes are deliberately filled with correct, general material (cell b
 
 1. Install and enable **Dataview** (required for the [[Dashboard]]): Settings → Community plugins → Browse → "Dataview".
 2. Open [[Dashboard]] and confirm the deadline and exam tables render.
-3. Make a course folder for one of your real courses inside `2026 Spring/` (or a new term folder).
+3. Make a course folder for one of your real courses inside `2026 Spring/` (or a new term folder: then add it to the `FROM` line of each query in [[Dashboard]], for example `FROM "2026 Spring" or "2026 Fall"`).
 4. Take your next lecture in a copy of `Templates/Lecture Note.md` (core Templates plugin, already configured). Set a `due` date on anything with a deadline and it appears on the dashboard.
 5. Optional: install **Calendar** for a month view that sits alongside your daily notes.
 

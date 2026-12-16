@@ -18,11 +18,11 @@ Bienvenido. Este vault es un sistema ligero de gestión de proyectos para Obsidi
 
 ## Plugins a activar
 
-1. **Dataview** (obligatorio) — Ajustes → Complementos comunitarios → Buscar → "Dataview". El panel se construye sobre él.
+1. **Dataview** (obligatorio) — Preferencias → Complementos comunitarios → Buscar → "Dataview". El panel se construye sobre él.
 
 Las líneas de tiempo Mermaid se renderizan con el soporte Mermaid integrado de Obsidian — sin plugin. El plugin core **Templates** ya está activado y apuntando a `Plantillas/`.
 
-Las versiones actuales de Obsidian piden permiso una vez por vault antes de dibujar diagramas Mermaid. Cuando una nota de proyecto muestre ¿Mostrar diagramas Mermaid en esta bóveda?, acepta, o activa Mostrar diagramas Mermaid en las notas en Ajustes, Editor.
+Las versiones actuales de Obsidian piden permiso una vez por vault antes de dibujar diagramas Mermaid. Cuando una nota de proyecto muestre ¿Mostrar diagramas Mermaid en esta bóveda?, acepta, o activa Mostrar diagramas Mermaid en las notas en Preferencias, Editor.
 
 ## Primeros pasos
 

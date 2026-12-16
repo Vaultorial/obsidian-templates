@@ -14,7 +14,7 @@ Les notes d'exemple sont délibérément remplies de matière correcte et géné
 
 1. Installez et activez **Dataview** (requis pour le [[Tableau de bord]]) : Paramètres → Modules complémentaires → Parcourir → "Dataview".
 2. Ouvrez le [[Tableau de bord]] et confirmez que les tableaux des échéances et des examens s'affichent.
-3. Créez un dossier de matière pour l'une de vos vraies matières dans `Printemps 2026/` (ou un nouveau dossier de semestre).
+3. Créez un dossier de matière pour l'une de vos vraies matières dans `Printemps 2026/` (ou un nouveau dossier de semestre : ajoutez-le alors à la ligne `FROM` de chaque requête du [[Tableau de bord]], par exemple `FROM "Printemps 2026" or "Automne 2026"`).
 4. Prenez votre prochain cours dans une copie de `Modèles/Note de cours.md` (plugin natif Templates, déjà configuré). Mettez une date `due` sur tout ce qui a une échéance et cela apparaît sur le tableau de bord.
 5. Optionnel : installez **Calendar** pour une vue mensuelle à côté de vos notes quotidiennes.
 

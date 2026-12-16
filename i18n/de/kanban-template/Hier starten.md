@@ -21,7 +21,7 @@ Eine Karte auf dem Board sollte ein Einzeiler bleiben. Sobald eine Karte Unterau
 
 Vier Karten auf dem Beispiel-Board haben das schon durchlaufen — [[Eine Blogging-Plattform wählen]], [[Das Homepage-Layout entwerfen]], [[Die Launch-Ankündigung schreiben]] und [[Analytics und Search Console einrichten]]. Öffne sie, um das Muster zu sehen: eine kurze Kontextzeile, der Arbeitsinhalt und ein Link zurück zum [[Projekt-Board]].
 
-Standardmäßig landen neue Notizen im Vault-Stammverzeichnis; dieser Vault hält sie in `Karten/`. Stell das in den Board-Einstellungen ein (Board-Menü → **Board-Einstellungen** → Notizordner) oder zieh die Notizen einfach nachträglich in `Karten/`.
+Standardmäßig landen neue Notizen im Vault-Stammverzeichnis; dieser Vault hält sie in `Karten/`. Stell das in den Board-Einstellungen ein (Board-Menü → **Öffne Board-Einstellungen** → Notizordner) oder zieh die Notizen einfach nachträglich in `Karten/`.
 
 ## Erste Schritte
 

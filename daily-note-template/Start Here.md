@@ -22,7 +22,7 @@ The core **Daily notes** plugin is already configured: new daily notes land in `
 
 Out of the box this vault only uses core plugins (already enabled). Optional upgrade:
 
-- **Templater** — install and enable it, set `Templates` as its template folder in the plugin settings, then point Daily notes (Settings → Daily notes → Template) at `Daily Note (Templater)`. From then on every new daily note gets working prev/next navigation automatically.
+- **Templater** — install and enable it, set `Templates` as its template folder in the plugin settings, then point Daily notes (Settings → Daily notes → Template) at `Daily Note (Templater)`. From then on every new daily note gets working prev/next navigation automatically. Then turn on **Trigger Templater on new file creation** in Templater's settings (it is off by default). Without it, the `<% %>` tags stay as plain text in new notes.
 
 > [!tip] Keep the sections, change the prompts
 > The four headings are deliberately boring so they survive busy days. If Gratitude is not your thing, rename it to "One good thing" in the template — but keep a closing section. Daily notes die when they are only a task list.

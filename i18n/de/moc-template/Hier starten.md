@@ -19,7 +19,7 @@ Jede Notiz trägt eine `Up:`-Zeile, die auf ihr MOC zeigt, damit man immer wiede
 
 ## Plugins
 
-Keine nötig. Das Core-Plugin **Templates** ist auf den Ordner `Vorlagen` vorkonfiguriert, um neue MOCs zu erstellen.
+Keine nötig. Das Core-Plugin **Vorlagen** ist auf den Ordner `Vorlagen` vorkonfiguriert, um neue MOCs zu erstellen.
 
 > [!tip] MOCs werden geschrieben, nicht generiert
 > Der Wert eines MOC ist die Kuratierung: welche Notizen es schafften, in welcher Reihenfolge, mit welchem einzeiligen Kommentar. Eine Liste aller mit einem Thema getaggten Notizen ist ein Suchergebnis, keine Landkarte.

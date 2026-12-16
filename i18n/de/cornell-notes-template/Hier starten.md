@@ -32,9 +32,9 @@ Eine zuerst in der Leseansicht öffnen, um das Layout bei der Arbeit zu sehen.
 ## Erste Schritte
 
 1. Eine Beispielnotiz lesen, dann ihr rohes Markdown (in die Bearbeitungsansicht wechseln), um zu sehen, wie wenig Syntax dahintersteckt.
-2. Eine Notiz aus `Vorlagen/Mitschrift (Cornell).md` erstellen — das Core-Plugin Templates ist vorkonfiguriert — und darin die nächste Mitschrift anfertigen.
+2. Eine Notiz aus `Vorlagen/Mitschrift (Cornell).md` erstellen — das Core-Plugin Vorlagen ist vorkonfiguriert — und darin die nächste Mitschrift anfertigen.
 3. `Vorlagen/Cornell-Notiz.md` für Nicht-Vorlesungsstoff nutzen: Besprechungen, Lektüre, Vorträge.
 
 ## Plugins
 
-Keine erforderlich, keine empfohlen. Nur das Core-Plugin **Templates**, bereits auf den Ordner `Vorlagen` gerichtet.
+Keine erforderlich, keine empfohlen. Nur das Core-Plugin **Vorlagen**, bereits auf den Ordner `Vorlagen` gerichtet.

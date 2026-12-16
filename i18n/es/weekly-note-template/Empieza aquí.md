@@ -21,7 +21,7 @@ Bienvenido. Este vault hace una sola cosa: una única nota semanal que reúne tu
 De serie, solo plugins core. Dos mejoras opcionales:
 
 - **Periodic Notes** — añade un comando para abrir la nota de la semana en curso y navegación de semanas estilo calendario. Tras instalarlo, define el formato semanal `GGGG-[W]WW` y la carpeta `Semanal`.
-- **Templater** — necesario para la variante `Nota semanal (Templater)`. Define `Plantillas` como su carpeta de plantillas.
+- **Templater** — necesario para la variante `Nota semanal (Templater)`. Define `Plantillas` como su carpeta de plantillas. Después activa **Trigger Templater on new file creation** en los ajustes de Templater (viene desactivado). Sin eso, las etiquetas `<% %>` se quedan como texto en las notas nuevas.
 
 > [!tip] Mantén la revisión honesta
 > La sección **Números** solo registra cosas que de verdad cuentas (entrenamientos, sesiones de estudio, páginas). Con dos o tres métricas sobra — en cuanto apuntar se sienta como contabilidad, elimina una.

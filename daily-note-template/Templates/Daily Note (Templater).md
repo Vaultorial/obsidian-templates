@@ -24,4 +24,4 @@ type: daily
 -
 
 > [!note]- How to use this template
-> This is the **Templater** variant. Dates are computed from the note's file name, so it works whether you open today's note or create one for next Tuesday. Setup: install Templater, set `Templates` as its template folder, and select this file as the template in Settings → Daily notes. Delete this callout from your own copy.
+> This is the **Templater** variant. Dates are computed from the note's file name, so it works whether you open today's note or create one for next Tuesday. Setup: install Templater, set `Templates` as its template folder, and select this file as the template in Settings → Daily notes. Also turn on Trigger Templater on new file creation in the Templater settings, or the commands stay as raw text when Daily notes creates the note. Delete this callout from your own copy.

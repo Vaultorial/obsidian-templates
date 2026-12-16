@@ -21,7 +21,7 @@ Willkommen. Dieser Vault macht genau eine Sache: eine einzige Wochennotiz, die s
 Ab Werk nur Core-Plugins. Zwei optionale Upgrades:
 
 - **Periodic Notes** — ergänzt einen Befehl zum Öffnen der aktuellen Wochennotiz und eine kalenderartige Wochennavigation. Nach der Installation das Wochenformat auf `GGGG-[W]WW` und den Ordner auf `Wochennotizen` setzen.
-- **Templater** — nötig für die Variante `Wochennotiz (Templater)`. Als Vorlagenordner `Vorlagen` eintragen.
+- **Templater** — nötig für die Variante `Wochennotiz (Templater)`. Als Vorlagenordner `Vorlagen` eintragen. Aktiviere danach in den Templater-Einstellungen **Trigger Templater on new file creation** (standardmäßig aus). Sonst bleiben die `<% %>`-Tags in neuen Notizen als reiner Text stehen.
 
 > [!tip] Den Rückblick ehrlich halten
 > Der Abschnitt **Zahlen** erfasst nur Dinge, die tatsächlich gezählt werden (Workouts, Lerneinheiten, Seiten). Zwei oder drei Messwerte genügen völlig — sobald sich das Eintragen nach Buchhaltung anfühlt, einen streichen.

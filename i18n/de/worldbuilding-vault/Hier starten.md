@@ -1,6 +1,6 @@
 # Hier starten
 
-Willkommen. Dieser Vault ist ein Worldbuilding-System für Autorinnen, Autoren und Spielleitungen, demonstriert mit einem vollständigen Original-Setting: **Die Gezeitenhöfe**, eine niedermagische Welt aus Mündungsstadtstaaten, die das Gezeitenrecht regiert. Zwei Dutzend verknüpfte Notizen — Orte, Charaktere, Fraktionen und eine verlinkte Chronologie — zeigen die Methode bei voller Dichte. Zuerst die Graphenansicht öffnen: Eine Welt sollte wie ein Netz aussehen, und diese tut es.
+Willkommen. Dieser Vault ist ein Worldbuilding-System für Autorinnen, Autoren und Spielleitungen, demonstriert mit einem vollständigen Original-Setting: **Die Gezeitenhöfe**, eine niedermagische Welt aus Mündungsstadtstaaten, die das Gezeitenrecht regiert. Zwei Dutzend verknüpfte Notizen — Orte, Charaktere, Fraktionen und eine verlinkte Chronologie — zeigen die Methode bei voller Dichte. Zuerst die Graph-Ansicht öffnen: Eine Welt sollte wie ein Netz aussehen, und diese tut es.
 
 ## Wie der Vault organisiert ist
 
@@ -14,11 +14,11 @@ Willkommen. Dieser Vault ist ein Worldbuilding-System für Autorinnen, Autoren u
 - `Karten/` — absichtlich leer; die Notiz darin erklärt, wie eigene Karten hineinkommen.
 - [[Weltindex]] — der Master-MOC: alle Entitäten von einer Seite aus, plus Dataview-Übersichten.
 - [[Zeitleiste]] — die Chronologie, abgefragt und erzählt.
-- `Vorlagen/` — eine Vorlage pro Entitätstyp, verdrahtet mit dem Core-Plugin Templates.
+- `Vorlagen/` — eine Vorlage pro Entitätstyp, verdrahtet mit dem Core-Plugin Vorlagen.
 
 ## Die Methode: Beziehungen im Frontmatter
 
-Jede Notiz erklärt ihre Beziehungen als Frontmatter-Links (`home: "[[Niedermark]]"`, `faction: "[[Die Flutgeschworenen]]"`). Diese eine Gewohnheit liefert drei Dinge gratis: Die Graphenansicht zeigt die tatsächliche Gestalt der Welt, Dataview kann Fragen beantworten („alle, die dem Hof der Ebbe geschworen haben", „jedes Ereignis am Damm"), und das Umbenennen einer Notiz aktualisiert jede Referenz. Prosa-Wikilinks weben den Rest.
+Jede Notiz erklärt ihre Beziehungen als Frontmatter-Links (`home: "[[Niedermark]]"`, `faction: "[[Die Flutgeschworenen]]"`). Diese eine Gewohnheit liefert drei Dinge gratis: Die Graph-Ansicht zeigt die tatsächliche Gestalt der Welt, Dataview kann Fragen beantworten („alle, die dem Hof der Ebbe geschworen haben", „jedes Ereignis am Damm"), und das Umbenennen einer Notiz aktualisiert jede Referenz. Prosa-Wikilinks weben den Rest.
 
 Daten folgen dem welteigenen Kalender — Jahre der Gezeitenrechnung, geschrieben `368 GR` — abgelegt als schlichte Zahl in `year`, damit die Zeitleiste sich selbst sortiert. Welcher Kalender auch immer zur eigenen Welt passt: das Feld numerisch halten.
 
@@ -27,12 +27,12 @@ Daten folgen dem welteigenen Kalender — Jahre der Gezeitenrechnung, geschriebe
 1. **Dataview** (erforderlich) — treibt die Übersichten in [[Weltindex]] und [[Zeitleiste]] an.
 2. **Timelines (Revamped)** (optional) — rendert visuelle Zeitbänder aus markierten Spannen, falls mehr als die abgefragte Tabelle gewünscht ist. Der Vault funktioniert vollständig ohne.
 
-Das Core-Plugin **Templates** ist bereits aktiviert und zeigt auf `Vorlagen/`.
+Das Core-Plugin **Vorlagen** ist bereits aktiviert und zeigt auf `Vorlagen/`.
 
 ## Erste Schritte
 
 1. Dataview aktivieren, dann den [[Weltindex]] lesen — er ist die Eingangstür zu allem.
-2. Die Graphenansicht öffnen und Farbgruppen nach Ordnern vergeben (`path:Orte`, `path:Charaktere`, `path:Fraktionen`, `path:Ereignisse`). Die Struktur der Welt wird sofort sichtbar.
+2. Die Graph-Ansicht öffnen und Farbgruppen nach Ordnern vergeben (`path:Orte`, `path:Charaktere`, `path:Fraktionen`, `path:Ereignisse`). Die Struktur der Welt wird sofort sichtbar.
 3. Eine Kette von Ende zu Ende lesen, um die Verlinkungsmethode zu spüren: [[Die Petition von Niedermark]] → [[Bren Callow]] → [[Die Flutgeschworenen]] → [[Die Flutung von Niedermark]].
 4. Die erste eigene Entität anlegen: neue Notiz im richtigen Ordner, passende Vorlage einfügen, Frontmatter ausfüllen, beim Schreiben verlinken.
 5. Beim Start der eigenen Welt die Gezeitenhöfe-Notizen löschen und Ordner, Vorlagen und Index behalten.

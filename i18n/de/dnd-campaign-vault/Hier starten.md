@@ -10,7 +10,7 @@ Willkommen, Spielleiterin, willkommen, Spielleiter. Dieser Vault ist ein Kampagn
 - `Begegnungen/` — vorbereitete Begegnungen mit originalen Werteblöcken, Geländenotizen und Taktik. `status: vorbereitet` heißt heute Abend spielbar; `status: gespielt` bewahrt das Protokoll.
 - `SC/` — eine Notiz pro Spielercharakter: die Tischkopie von Bindungen, Zielen und den daran hängenden Kampagnenaufhängern.
 - `Hintergrund/` — die beweglichen Teile der Welt (Fraktionen, Geschichte), über die mehr als eine Notiz einig sein muss.
-- `Vorlagen/` — eine Vorlage pro Entitätstyp, verdrahtet mit dem Core-Plugin Templates.
+- `Vorlagen/` — eine Vorlage pro Entitätstyp, verdrahtet mit dem Core-Plugin Vorlagen.
 - [[Spielleiterschirm]] — das Dashboard. Dataview-Abfragen ziehen NSC nach Ort, jüngste Sitzungen, vorbereitete Begegnungen und die Gruppenliste zusammen.
 
 ## Zu aktivierende Plugins
@@ -19,7 +19,7 @@ Willkommen, Spielleiterin, willkommen, Spielleiter. Dieser Vault ist ein Kampagn
 2. **Leaflet** (optional) — sobald Kartenbilder im Vault liegen, macht ein `leaflet`-Codeblock daraus schwenkbare Karten mit Markern. Nichts im Vault hängt davon ab.
 3. **Initiative Tracker** (optional) — führt die Zugreihenfolge in der Seitenleiste; passt gut zu den Begegnungsnotizen.
 
-Das Core-Plugin **Templates** ist bereits aktiviert und zeigt auf `Vorlagen/`.
+Das Core-Plugin **Vorlagen** ist bereits aktiviert und zeigt auf `Vorlagen/`.
 
 ## Erste Schritte
 

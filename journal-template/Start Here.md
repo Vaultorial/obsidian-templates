@@ -33,7 +33,7 @@ The core **Daily notes** plugin is configured to create today's entry in the rig
 
 None required. Optional:
 
-- **Templater** — powers the `Journal Entry (Templater)` variant with automatic yesterday/tomorrow links. Install it, set `Templates` as its template folder, and switch the Daily notes template setting to that variant.
+- **Templater** — powers the `Journal Entry (Templater)` variant with automatic yesterday/tomorrow links. Install it, set `Templates` as its template folder, and switch the Daily notes template setting to that variant. Then turn on **Trigger Templater on new file creation** in Templater's settings (it is off by default). Without it, the `<% %>` tags stay as plain text in new notes.
 
 > [!tip] Lower the bar
 > A two-line entry is a kept habit; a blank day is fine too — just don't backfill fiction. The examples include mundane lines on purpose: the magic is in rereading a month of them.

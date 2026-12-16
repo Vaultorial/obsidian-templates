@@ -21,7 +21,7 @@ Welcome. This vault does one thing: a single weekly note that holds both your **
 Core plugins only by default. Two optional upgrades:
 
 - **Periodic Notes** — adds an "open this week's note" command and calendar-style week navigation. After installing, set the weekly format to `GGGG-[W]WW` and folder to `Weekly`.
-- **Templater** — needed for the `Weekly Note (Templater)` variant. Set its template folder to `Templates`.
+- **Templater** — needed for the `Weekly Note (Templater)` variant. Set its template folder to `Templates`. Then turn on **Trigger Templater on new file creation** in Templater's settings (it is off by default). Without it, the `<% %>` tags stay as plain text in new notes.
 
 > [!tip] Keep the review honest
 > The **Numbers** section tracks only things you actually count (workouts, study sessions, pages). Two or three metrics are plenty — the moment logging feels like accounting, cut one.

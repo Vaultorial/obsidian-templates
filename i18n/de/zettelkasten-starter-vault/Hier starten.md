@@ -29,7 +29,7 @@ Danach das [[Register]] öffnen und dem Faden folgen, der zieht.
 
 ## Plugins
 
-Funktioniert ohne ein einziges Plugin. Das Core-Plugin **Templates** ist bereits auf den Ordner `Vorlagen` eingestellt. Optional **Templater** installieren (Community-Plugin, in der Konfiguration dieses Vaults bereits freigegeben), damit die Vorlage für permanente Notizen ihre Zeitstempel-ID selbst stempelt — ohne es wird die ID einfach von Hand getippt.
+Funktioniert ohne ein einziges Plugin. Das Core-Plugin **Vorlagen** ist bereits auf den Ordner `Vorlagen` eingestellt. Optional **Templater** installieren (Community-Plugin, in der Konfiguration dieses Vaults bereits freigegeben), damit die Vorlage für permanente Notizen ihre Zeitstempel-ID selbst stempelt — ohne es wird die ID einfach von Hand getippt.
 
 > [!tip] Die einzige Regel, die zählt
 > Eine permanente Notiz muss für sich allein stehen: eine Idee, in eigenen Worten, mit mindestens einer anderen Notiz verlinkt. Alles andere an der Methode ist verhandelbar.

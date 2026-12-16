@@ -33,7 +33,7 @@ Das Core-Plugin **Daily notes** ist so eingerichtet, dass der heutige Eintrag au
 
 Keine erforderlich. Optional:
 
-- **Templater** — treibt die Variante `Journaleintrag (Templater)` mit automatischen Links zu gestern/morgen an. Installieren, `Vorlagen` als Vorlagenordner setzen und die Vorlagen-Einstellung von Daily notes auf diese Variante umstellen.
+- **Templater** — treibt die Variante `Journaleintrag (Templater)` mit automatischen Links zu gestern/morgen an. Installieren, `Vorlagen` als Vorlagenordner setzen und die Vorlagen-Einstellung von Daily notes auf diese Variante umstellen. Aktiviere danach in den Templater-Einstellungen **Trigger Templater on new file creation** (standardmäßig aus). Sonst bleiben die `<% %>`-Tags in neuen Notizen als reiner Text stehen.
 
 > [!tip] Die Messlatte senken
 > Ein Zwei-Zeilen-Eintrag ist eine gehaltene Gewohnheit; ein leerer Tag ist auch in Ordnung — nur nachträglich keine Fiktion auffüllen. Die Beispiele enthalten absichtlich banale Zeilen: Der Zauber liegt darin, einen ganzen Monat davon wiederzulesen.

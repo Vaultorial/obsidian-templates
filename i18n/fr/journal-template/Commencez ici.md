@@ -33,7 +33,7 @@ Le plugin natif **Daily notes** est déjà configuré pour créer l'entrée du j
 
 Aucun requis. Facultatif :
 
-- **Templater** — anime la variante `Entrée de journal (Templater)`, avec liens automatiques vers hier et demain. Installez-le, définissez `Modèles` comme son dossier de modèles, puis basculez le réglage de modèle de Daily notes vers cette variante.
+- **Templater** — anime la variante `Entrée de journal (Templater)`, avec liens automatiques vers hier et demain. Installez-le, définissez `Modèles` comme son dossier de modèles, puis basculez le réglage de modèle de Daily notes vers cette variante. Activez ensuite **Trigger Templater on new file creation** dans les réglages de Templater (désactivé par défaut). Sans cela, les balises `<% %>` restent en texte brut dans les nouvelles notes.
 
 > [!tip] Abaissez la barre
 > Une entrée de deux lignes, c'est une habitude tenue ; une journée vide, c'est très bien aussi — mais ne remplissez pas de fiction après coup. Les exemples contiennent des lignes banales exprès : la magie, c'est d'en relire un mois entier.

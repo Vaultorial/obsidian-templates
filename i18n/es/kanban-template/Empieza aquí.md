@@ -9,7 +9,7 @@ Bienvenido. Este vault es un montaje Kanban mínimo y funcional para Obsidian: u
 
 ## Plugins a activar
 
-1. **Kanban** (obligatorio) — Ajustes → Complementos comunitarios → Buscar → "Kanban". Sin él, [[Tablero de proyecto]] se abre como una lista Markdown plana — tus datos nunca quedan atrapados, que es la mitad de la razón para apreciar este plugin.
+1. **Kanban** (obligatorio) — Preferencias → Complementos comunitarios → Buscar → "Kanban". Sin él, [[Tablero de proyecto]] se abre como una lista Markdown plana — tus datos nunca quedan atrapados, que es la mitad de la razón para apreciar este plugin.
 
 ## El flujo de tarjeta a nota
 
@@ -21,7 +21,7 @@ Una tarjeta del tablero debería seguir siendo una sola línea. En el momento en
 
 Cuatro tarjetas del tablero de ejemplo ya pasaron por esto — [[Elegir una plataforma de blogging]], [[Diseñar la maquetación de la página de inicio]], [[Escribir el anuncio de lanzamiento]] y [[Configurar analítica y search console]]. Ábrelas para ver el patrón: una línea breve de contexto, el contenido de trabajo y un enlace de vuelta a [[Tablero de proyecto]].
 
-Por defecto, las notas nuevas aterrizan en la raíz del vault; este vault las mantiene en `Tarjetas/`. Configúralo en los ajustes del tablero (menú del tablero → **Ajustes del tablero** → carpeta de notas) o simplemente arrastra las notas a `Tarjetas/` después.
+Por defecto, las notas nuevas aterrizan en la raíz del vault; este vault las mantiene en `Tarjetas/`. Configúralo en los ajustes del tablero (menú del tablero → **Open board settings** → carpeta de notas) o simplemente arrastra las notas a `Tarjetas/` después.
 
 ## Primeros pasos
 

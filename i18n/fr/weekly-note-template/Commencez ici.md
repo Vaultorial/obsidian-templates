@@ -21,7 +21,7 @@ Bienvenue. Ce vault fait une seule chose : une unique note hebdomadaire qui cont
 Par défaut, uniquement des plugins natifs. Deux améliorations facultatives :
 
 - **Periodic Notes** — ajoute une commande « ouvrir la note de cette semaine » et une navigation de semaines façon calendrier. Après installation, réglez le format hebdomadaire sur `GGGG-[W]WW` et le dossier sur `Hebdomadaire`.
-- **Templater** — nécessaire pour la variante `Note hebdomadaire (Templater)`. Définissez `Modèles` comme son dossier de modèles.
+- **Templater** — nécessaire pour la variante `Note hebdomadaire (Templater)`. Définissez `Modèles` comme son dossier de modèles. Activez ensuite **Trigger Templater on new file creation** dans les réglages de Templater (désactivé par défaut). Sans cela, les balises `<% %>` restent en texte brut dans les nouvelles notes.
 
 > [!tip] Gardez le bilan honnête
 > La section **Chiffres** ne suit que ce que vous comptez vraiment (entraînements, sessions d'étude, pages). Deux ou trois indicateurs suffisent largement — dès que noter ressemble à de la comptabilité, supprimez-en un.

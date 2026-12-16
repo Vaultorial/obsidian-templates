@@ -14,7 +14,7 @@ Die Beispielnotizen sind bewusst mit korrektem, allgemeinem Material gefüllt (Z
 
 1. Installiere und aktiviere **Dataview** (erforderlich für das [[Dashboard]]): Einstellungen → Externe Erweiterungen → Durchsuchen → "Dataview".
 2. Öffne das [[Dashboard]] und prüfe, dass die Fristen- und Prüfungstabellen rendern.
-3. Lege einen Kursordner für einen deiner echten Kurse innerhalb von `Frühjahr 2026/` an (oder einen neuen Semesterordner).
+3. Lege einen Kursordner für einen deiner echten Kurse innerhalb von `Frühjahr 2026/` an (oder einen neuen Semesterordner: Dann trage ihn in die `FROM`-Zeile jeder Abfrage im [[Dashboard]] ein, zum Beispiel `FROM "Frühjahr 2026" or "Herbst 2026"`).
 4. Mach deine nächste Vorlesung in einer Kopie von `Vorlagen/Vorlesungsnotiz.md` (Core-Templates-Plugin, bereits konfiguriert). Setz ein `due`-Datum auf alles mit Frist, und es erscheint im Dashboard.
 5. Optional: Installiere **Calendar** für eine Monatsansicht neben deinen Tagesnotizen.
 
@@ -28,7 +28,7 @@ Die Beispielnotizen sind bewusst mit korrektem, allgemeinem Material gefüllt (Z
 
 - **Erforderlich:** Dataview — das Dashboard braucht es.
 - **Optional:** Calendar — Monatsansicht für Tagesnotizen.
-- Das Core-Plugin **Templates** ist bereits aktiviert und auf `Vorlagen` gerichtet.
+- Das Core-Plugin **Vorlagen** ist bereits aktiviert und auf `Vorlagen` gerichtet.
 
 > [!tip] Eine Gewohnheit macht diesen Vault bezahlt
 > Setz ein `due`-Datum ins Frontmatter, sobald eine Frist angekündigt wird. Das Dashboard kann nur zeigen, was du ihm sagst — aber wenn du es ihm sagst, verfolgst du Fristen nie wieder aus dem Gedächtnis.

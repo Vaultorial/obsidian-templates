@@ -24,7 +24,7 @@ Le plugin natif **Daily notes** est configuré pour créer les notes du planific
 
 ## Plugins
 
-- **Day Planner** (facultatif mais recommandé) — transforme les lignes de la timeline en emploi du temps visuel avec un repère « maintenant » dans la barre latérale, et affiche votre journée sous forme de frise. Installez-le, gardez ses réglages par défaut, et il récupérera automatiquement les tâches `- [ ] HH:mm - HH:mm` de vos notes quotidiennes.
+- **Day Planner** (facultatif mais recommandé) — transforme les lignes de la timeline en emploi du temps visuel avec un repère « maintenant » dans la barre latérale, et affiche votre journée sous forme de frise. Installez-le sans toucher à ses réglages. Le vault fournit déjà le titre qu'il lit (Planner Heading Text, « Planning du jour »), il récupérera donc automatiquement les tâches `- [ ] HH:mm - HH:mm` placées sous ce titre dans vos notes quotidiennes.
 
 Tout le reste relève des plugins natifs, déjà configurés.
 
