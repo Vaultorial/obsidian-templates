@@ -6,6 +6,8 @@ tags: [moc, écriture]
 
 # MOC Écriture
 
+Up: [[Home MOC]]
+
 Des notes sur le fait de produire et d'améliorer la prose. L'agencement épouse le travail lui-même : générer, façonner, polir — et sous tout cela, continuer à se présenter.
 
 ## Générer

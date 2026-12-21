@@ -20,7 +20,7 @@ Trois notes de cours complètes habitent `Notes/` :
 - [[Histoire - L'imprimerie]]
 - [[Biologie - Aperçu de la photosynthèse]]
 
-Ouvrez-en une d'abord en vue de lecture pour voir la disposition à l'œuvre.
+Ouvrez-en une d'abord en Mode lecture pour voir la disposition à l'œuvre.
 
 ## Le flux de travail pour lequel la disposition est faite
 
@@ -32,9 +32,9 @@ Ouvrez-en une d'abord en vue de lecture pour voir la disposition à l'œuvre.
 ## Premiers pas
 
 1. Lisez une note d'exemple, puis son Markdown brut (basculez en vue d'édition) pour voir le peu de syntaxe en jeu.
-2. Créez une note depuis `Modèles/Notes de cours (Cornell).md` — le plugin natif Templates est préconfiguré — et prenez-y vos prochaines notes.
+2. Créez une note depuis `Modèles/Notes de cours (Cornell).md` — le plugin natif Modèles est préconfiguré — et prenez-y vos prochaines notes.
 3. Utilisez `Modèles/Note Cornell.md` pour le matériel hors cours : réunions, lectures, conférences.
 
 ## Plugins
 
-Aucun requis, aucun suggéré. Seulement le plugin natif **Templates**, déjà pointé sur le dossier `Modèles`.
+Aucun requis, aucun suggéré. Seulement le plugin natif **Modèles**, déjà pointé sur le dossier `Modèles`.

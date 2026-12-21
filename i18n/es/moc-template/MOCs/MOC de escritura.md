@@ -6,6 +6,8 @@ tags: [moc, escritura]
 
 # MOC de escritura
 
+Up: [[MOC de inicio]]
+
 Notas sobre producir y mejorar prosa. El orden refleja el propio trabajo: generar, dar forma, pulir — y, por debajo de todo, seguir apareciendo.
 
 ## Generar

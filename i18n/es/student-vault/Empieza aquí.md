@@ -15,7 +15,7 @@ Las notas de ejemplo están deliberadamente llenas de material correcto y genera
 1. Instala y activa **Dataview** (obligatorio para el [[Panel]]): Preferencias → Complementos comunitarios → Buscar → "Dataview".
 2. Abre el [[Panel]] y confirma que se renderizan las tablas de entregas y exámenes.
 3. Crea una carpeta de asignatura para una de tus asignaturas reales dentro de `Primavera 2026/` (o una carpeta de cuatrimestre nueva: en ese caso añádela a la línea `FROM` de cada consulta del [[Panel]], por ejemplo `FROM "Primavera 2026" or "Otoño 2026"`).
-4. Toma tu próxima clase en una copia de `Plantillas/Apunte de clase.md` (plugin core Templates, ya configurado). Pon una fecha `due` en cualquier cosa con plazo y aparecerá en el panel.
+4. Toma tu próxima clase en una copia de `Plantillas/Apunte de clase.md` (complemento principal Plantillas, ya configurado). Pon una fecha `due` en cualquier cosa con plazo y aparecerá en el panel.
 5. Opcional: instala **Calendar** para una vista de mes que acompañe a tus notas diarias.
 
 ## Los tipos de nota
@@ -28,7 +28,7 @@ Las notas de ejemplo están deliberadamente llenas de material correcto y genera
 
 - **Obligatorios:** Dataview — el panel lo necesita.
 - **Opcionales:** Calendar — vista de mes para notas diarias.
-- El core **Templates** ya está activado y apuntando a `Plantillas`.
+- El complemento principal **Plantillas** ya está activado y apuntando a `Plantillas`.
 
 > [!tip] Un hábito hace que este vault valga la pena
 > Pon una fecha `due` en el frontmatter en el momento en que se anuncie un plazo. El panel solo puede mostrar lo que le digas — pero si se lo dices, nunca más llevas los plazos de memoria.

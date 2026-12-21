@@ -6,6 +6,8 @@ tags: [moc, productividad]
 
 # MOC de productividad
 
+Up: [[MOC de inicio]]
+
 Notas sobre gestionar el tiempo y la atención. Ordenadas desde *planificar el día* hacia fuera, hasta *proteger la energía que hace los planes sostenibles*.
 
 ## Planificación y estructura

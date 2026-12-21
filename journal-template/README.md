@@ -33,7 +33,7 @@ Required: none.
 
 Optional:
 
-- **Templater** — dynamic dates and prev/next entry links for the Templater variant. https://obsidian.md/plugins?id=templater-obsidian
+- **Templater** — dynamic dates and prev/next entry links for the Templater variant. https://obsidian.md/plugins?id=templater-obsidian Then turn on **Trigger Templater on new file creation** in Templater's settings (it is off by default). Without it, the `<% %>` tags stay as plain text in new notes.
 
 ## License
 

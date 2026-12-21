@@ -29,7 +29,7 @@ Después abre el [[Índice]] y tira del hilo que más te llame.
 
 ## Plugins
 
-Funciona sin ningún plugin. El plugin core **Templates** ya viene configurado para la carpeta `Plantillas`. Si quieres, instala **Templater** (plugin de la comunidad, ya autorizado en la configuración de este vault) para que la plantilla de nota permanente estampe sola su ID de marca de tiempo — sin él, simplemente escribes el ID a mano.
+Funciona sin ningún plugin. El complemento principal **Plantillas** ya viene configurado para la carpeta `Plantillas`. Si quieres, instala **Templater** (plugin de la comunidad, ya autorizado en la configuración de este vault) para que la plantilla de nota permanente estampe sola su ID de marca de tiempo — sin él, simplemente escribes el ID a mano.
 
 > [!tip] La única regla que importa
 > Una nota permanente tiene que sostenerse sola: una idea, dicha con tus palabras, enlazada al menos con otra nota. Todo lo demás del método es negociable.

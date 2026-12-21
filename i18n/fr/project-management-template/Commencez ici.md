@@ -7,7 +7,7 @@ Bienvenue. Ce vault est un système léger de gestion de projet pour Obsidian : 
 - `Projets/` — une note par projet. Le frontmatter porte les champs que lit le tableau de bord (`status`, `owner`, `start`, `due`, `area`) ; le corps contient les objectifs, un tableau de jalons, une chronologie Gantt et des liens vers les réunions de ce projet.
 - `Réunions/` — une note par réunion, nommée `YYYY-MM-DD Projet Sujet`. Chacune renvoie à son projet dans le frontmatter, pour que le tableau de bord puisse regrouper les actions ouvertes par projet.
 - [[Tableau de bord]] — des tableaux en direct : projets actifs, projets par statut et par responsable, échéances à venir, réunions récentes et chaque action non cochée à travers toutes les notes de réunion.
-- `Modèles/` — [[Modèle de projet]] et [[Modèle de réunion]], reliés au plugin natif Templates.
+- `Modèles/` — [[Modèle de projet]] et [[Modèle de réunion]], reliés au plugin natif Modèles.
 
 ## Conventions qui font fonctionner le tableau de bord
 
@@ -20,7 +20,7 @@ Bienvenue. Ce vault est un système léger de gestion de projet pour Obsidian : 
 
 1. **Dataview** (requis) — Paramètres → Modules complémentaires → Parcourir → "Dataview". Le tableau de bord est bâti dessus.
 
-Les chronologies Mermaid s'affichent grâce au support Mermaid intégré d'Obsidian — aucun plugin nécessaire. Le plugin natif **Templates** est déjà activé et pointé sur `Modèles/`.
+Les chronologies Mermaid s'affichent grâce au support Mermaid intégré d'Obsidian — aucun plugin nécessaire. Le plugin natif **Modèles** est déjà activé et pointé sur `Modèles/`.
 
 Les versions actuelles d'Obsidian demandent une autorisation une fois par vault avant de dessiner un diagramme Mermaid. Quand une note de projet affiche Afficher les diagrammes Mermaid dans ce coffre ?, acceptez, ou activez Afficher les diagrammes Mermaid dans les notes dans Paramètres, Éditeur.
 
@@ -28,6 +28,6 @@ Les versions actuelles d'Obsidian demandent une autorisation une fois par vault 
 
 1. Activez Dataview et ouvrez le [[Tableau de bord]] en mode lecture. Chaque tableau devrait être rempli.
 2. Ouvrez [[Refonte du site web]] et parcourez-le de haut en bas — frontmatter, jalons, chronologie, réunions. Cette note est le modèle.
-3. Créez votre premier vrai projet : nouvelle note dans `Projets/`, insérez [[Modèle de projet]] (palette de commandes → "Templates: Insérer un modèle"), remplissez le frontmatter.
+3. Créez votre premier vrai projet : nouvelle note dans `Projets/`, insérez [[Modèle de projet]] (palette de commandes → "Modèles: Insérer le modèle"), remplissez le frontmatter.
 4. Après votre prochaine réunion, créez une note dans `Réunions/` depuis [[Modèle de réunion]] et liez-la au projet.
 5. Supprimez les deux projets d'exemple et leurs réunions une fois que vous avez les vôtres.

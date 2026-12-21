@@ -13,13 +13,13 @@ Chaque note porte une ligne `Up:` pointant vers son MOC, pour toujours pouvoir r
 ## Premiers pas
 
 1. Ouvrez [[Home MOC]], choisissez un thème et descendez jusqu'à une note. Remarquez le chemin : accueil → MOC → note → notes sœurs.
-2. Ouvrez la vue graphique. Trois grappes autour de trois pôles — c'est la méthode, rendue visible.
+2. Ouvrez la Vue graphique. Trois grappes autour de trois pôles — c'est la méthode, rendue visible.
 3. Ajoutez une note à vous au thème le plus proche, donnez-lui un lien `Up:` et inscrivez-la dans ce MOC avec une phrase de contexte.
 4. Quand un nouveau thème accumule sept à dix notes en vrac, créez son MOC depuis le [[Modèle de MOC]] et ajoutez-le au [[Home MOC]].
 
 ## Plugins
 
-Aucun nécessaire. Le plugin natif **Templates** est préconfiguré sur le dossier `Modèles` pour créer de nouveaux MOC.
+Aucun nécessaire. Le plugin natif **Modèles** est préconfiguré sur le dossier `Modèles` pour créer de nouveaux MOC.
 
 > [!tip] Les MOC s'écrivent, ils ne se génèrent pas
 > La valeur d'un MOC, c'est la curation : quelles notes ont été retenues, dans quel ordre, avec quel commentaire d'une ligne. Une liste de toutes les notes portant un tag est un résultat de recherche, pas une carte.

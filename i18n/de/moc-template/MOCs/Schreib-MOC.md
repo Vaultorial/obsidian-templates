@@ -6,6 +6,8 @@ tags: [moc, schreiben]
 
 # Schreib-MOC
 
+Up: [[Home MOC]]
+
 Notizen über das Erzeugen und Verbessern von Prosa. Die Anordnung spiegelt die Arbeit selbst: erzeugen, formen, polieren — und unter allem: weiter auftauchen.
 
 ## Erzeugen

@@ -1,6 +1,6 @@
 # MOC-Starterkit
 
-Ein Obsidian-Starter-Vault zum Organisieren von Notizen mit Maps of Content (MOCs). Er kommt voll ausgearbeitet: ein Home-MOC, drei Themen-MOCs (Produktivität, Lernen, Schreiben) und fünfzehn verlinkte Notizen darunter — die Graphansicht öffnen, und der dreistufige Baum ist schon da.
+Ein Obsidian-Starter-Vault zum Organisieren von Notizen mit Maps of Content (MOCs). Er kommt voll ausgearbeitet: ein Home-MOC, drei Themen-MOCs (Produktivität, Lernen, Schreiben) und fünfzehn verlinkte Notizen darunter — die Graph-Ansicht öffnen, und der dreistufige Baum ist schon da.
 
 ## Ordnerstruktur
 
@@ -23,7 +23,7 @@ moc-template/
 1. Den Download entpacken.
 2. Obsidian öffnen → **Ordner als Vault öffnen** → den entpackten Ordner wählen.
 3. Fragt Obsidian nach dem eingeschränkten Modus, anlassen — dieser Vault nutzt keine Community-Plugins.
-4. Das Core-Plugin **Templates** aktivieren (Einstellungen → Obsidian-Erweiterungen), um die MOC-Vorlage zu nutzen.
+4. Das Core-Plugin **Vorlagen** aktivieren (Einstellungen → Obsidian-Erweiterungen), um die MOC-Vorlage zu nutzen.
 
 ## Plugins
 

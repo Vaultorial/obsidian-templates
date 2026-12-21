@@ -7,7 +7,7 @@ Willkommen. Dieser Vault ist ein leichtgewichtiges Projektmanagementsystem für 
 - `Projekte/` — eine Notiz pro Projekt. Das Frontmatter trägt die Felder, die das Dashboard liest (`status`, `owner`, `start`, `due`, `area`); der Textkörper enthält Ziele, eine Meilensteintabelle, eine Gantt-Zeitleiste und Links zu den Besprechungen dieses Projekts.
 - `Besprechungen/` — eine Notiz pro Besprechung, benannt `YYYY-MM-DD Projekt Thema`. Jede verweist im Frontmatter zurück auf ihr Projekt, damit das Dashboard offene Aktionspunkte pro Projekt zusammenfassen kann.
 - [[Dashboard]] — Live-Tabellen: aktive Projekte, Projekte nach Status und nach Verantwortlichem, anstehende Fälligkeiten, jüngste Besprechungen und jeder nicht abgehakte Aktionspunkt über alle Besprechungsnotizen hinweg.
-- `Vorlagen/` — [[Projektvorlage]] und [[Besprechungsvorlage]], an das Core-Templates-Plugin angebunden.
+- `Vorlagen/` — [[Projektvorlage]] und [[Besprechungsvorlage]], an die Obsidian-Erweiterung **Vorlagen** angebunden.
 
 ## Konventionen, die das Dashboard funktionieren lassen
 
@@ -28,6 +28,6 @@ Aktuelle Obsidian-Versionen fragen einmal pro Vault, bevor sie Mermaid-Diagramme
 
 1. Aktiviere Dataview und öffne das [[Dashboard]] in der Leseansicht. Jede Tabelle sollte gefüllt sein.
 2. Öffne [[Website-Redesign]] und überflieg es von oben bis unten — Frontmatter, Meilensteine, Zeitleiste, Besprechungen. Diese Notiz ist das Muster.
-3. Erstelle dein erstes echtes Projekt: neue Notiz in `Projekte/`, füge [[Projektvorlage]] ein (Befehlspalette → "Templates: Vorlage einfügen"), fülle das Frontmatter.
+3. Erstelle dein erstes echtes Projekt: neue Notiz in `Projekte/`, füge [[Projektvorlage]] ein (Befehlspalette → "Vorlagen: Vorlage einfügen"), fülle das Frontmatter.
 4. Erstelle nach deiner nächsten Besprechung eine Notiz in `Besprechungen/` aus [[Besprechungsvorlage]] und verknüpfe sie mit dem Projekt.
 5. Lösche die beiden Beispielprojekte und ihre Besprechungen, sobald du eigene hast.

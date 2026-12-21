@@ -6,6 +6,8 @@ tags: [moc, apprentissage]
 
 # MOC Apprentissage
 
+Up: [[Home MOC]]
+
 Des notes sur le fait de retenir et de comprendre, agencées comme un pipeline : le faire entrer, le garder dedans, l'approfondir, et tenir la bonne posture d'un bout à l'autre.
 
 ## Le garder dedans

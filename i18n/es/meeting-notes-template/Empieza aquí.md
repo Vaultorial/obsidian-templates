@@ -20,12 +20,12 @@ Bienvenido. Este vault es un sistema de notas de reunión para Obsidian: cinco p
 1. **Dataview** (obligatorio) — Preferencias → Complementos comunitarios → Buscar → "Dataview". Da vida al panel.
 2. **Templater** (opcional) — si ya usas Templater, apúntalo a `Plantillas/` y cambia las variables `{{date}}` y `{{title}}` por tus comandos dinámicos preferidos. Las plantillas vienen en sintaxis del core Templates para que funcionen de inmediato.
 
-El plugin core **Templates** ya está activado y apuntando a `Plantillas/`.
+El complemento principal **Plantillas** ya está activado y apuntando a `Plantillas/`.
 
 ## Primeros pasos
 
 1. Activa Dataview y abre el [[Panel de reuniones]] en vista de lectura — cada sección debería poblarse con las seis reuniones de ejemplo.
 2. Abre [[2026-05-04 Arranque del portal de cliente]] para ver una nota rellenada junto a su plantilla.
-3. Antes de tu próxima reunión: crea una nota en `Reuniones/` con el nombre de la fecha y el tema, inserta la plantilla correspondiente (paleta de comandos → "Templates: Insertar plantilla") y rellena el frontmatter.
+3. Antes de tu próxima reunión: crea una nota en `Reuniones/` con el nombre de la fecha y el tema, inserta la plantilla correspondiente (paleta de comandos → "Plantillas: Insertar plantilla") y rellena el frontmatter.
 4. Durante la reunión, escribe solo en notas/decisiones/elementos de acción. Después, dedica un minuto a asignar responsables y fechas a los elementos de acción.
 5. Borra las reuniones de ejemplo cuando tengas algunas propias.

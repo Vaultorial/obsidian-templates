@@ -6,6 +6,8 @@ tags: [moc, productivité]
 
 # MOC Productivité
 
+Up: [[Home MOC]]
+
 Des notes sur la gestion du temps et de l'attention. Agencées depuis *planifier la journée* vers l'extérieur, jusqu'à *protéger l'énergie qui rend les plans tenables*.
 
 ## Planification et structure

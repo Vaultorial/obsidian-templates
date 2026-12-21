@@ -30,7 +30,7 @@ Requis : aucun — la variante native fonctionne immédiatement.
 Facultatifs :
 
 - **Periodic Notes** — ouvrir la note de la semaine en cours en une commande. https://obsidian.md/plugins?id=periodic-notes
-- **Templater** — plages de semaine dynamiques et liens précédent/suivant. https://obsidian.md/plugins?id=templater-obsidian
+- **Templater** — plages de semaine dynamiques et liens précédent/suivant. https://obsidian.md/plugins?id=templater-obsidian Activez ensuite **Trigger Templater on new file creation** dans les réglages de Templater (désactivé par défaut). Sans cela, les balises `<% %>` restent en texte brut dans les nouvelles notes.
 
 ## Licence
 

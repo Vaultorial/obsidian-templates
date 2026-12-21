@@ -23,7 +23,7 @@ kanban-plugin: board
 
 ## Hecho
 
-**Completado**
+**Complete**
 - [x] [[Elegir una plataforma de blogging]]
 - [x] Registrar el nombre de dominio
 - [x] Elegir un tema y fijar la tipografía base

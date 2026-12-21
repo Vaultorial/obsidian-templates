@@ -11,7 +11,7 @@ Ein oder zwei Sätze: was dieses Projekt ist und warum es existiert. Schreib das
 
 ## Nächste Schritte
 
-- [ ] Ersetze dies durch die erste konkrete, sichtbare Aktion #kontext/zuhause 📅 2026-06-30
+- [ ] Ersetze dies durch die erste konkrete, sichtbare Aktion #kontext/zuhause 📅 {{date:YYYY-MM-DD}}
 
 ## Notizen
 

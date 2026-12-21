@@ -20,12 +20,12 @@ Bienvenue. Ce vault est un système de notes de réunion pour Obsidian : cinq mo
 1. **Dataview** (requis) — Paramètres → Modules complémentaires → Parcourir → "Dataview". Alimente le tableau de bord.
 2. **Templater** (optionnel) — si vous utilisez déjà Templater, pointez-le sur `Modèles/` et remplacez les variables `{{date}}` et `{{title}}` par vos commandes dynamiques préférées. Les modèles arrivent en syntaxe Templates natif pour fonctionner d'emblée.
 
-Le plugin natif **Templates** est déjà activé et pointé sur `Modèles/`.
+Le plugin natif **Modèles** est déjà activé et pointé sur `Modèles/`.
 
 ## Premiers pas
 
 1. Activez Dataview et ouvrez le [[Tableau de bord des réunions]] en mode lecture — chaque section devrait être remplie par les six réunions d'exemple.
 2. Ouvrez [[2026-05-04 Lancement du portail client]] pour voir une note remplie à côté de son modèle.
-3. Avant votre prochaine réunion : créez une note dans `Réunions/` nommée avec la date et le sujet, insérez le modèle correspondant (palette de commandes → "Templates: Insérer un modèle") et remplissez le frontmatter.
+3. Avant votre prochaine réunion : créez une note dans `Réunions/` nommée avec la date et le sujet, insérez le modèle correspondant (palette de commandes → "Modèles: Insérer le modèle") et remplissez le frontmatter.
 4. Pendant la réunion, n'écrivez que dans notes/décisions/actions. Après, passez une minute à attribuer un responsable et une date à chaque action.
 5. Supprimez les réunions d'exemple une fois que vous en avez quelques-unes à vous.

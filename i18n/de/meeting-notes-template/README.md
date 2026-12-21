@@ -1,6 +1,6 @@
 # Meeting-Notizen-Paket — Obsidian-Vorlage
 
-Fünf Besprechungsnotiz-Vorlagen für Obsidian — Teammeeting, 1-on-1, Kundengespräch, Daily Stand-up und Retrospektive — mit strukturiertem Frontmatter, einem einheitlichen Layout aus Agenda/Notizen/Entscheidungen/Aktionspunkten und einem Dataview-Dashboard, das jede Besprechung und jeden offenen Aktionspunkt sichtbar macht. Enthält vier ausgefüllte Beispielbesprechungen aus einem einzigen Projekt, damit das Dashboard beim ersten Öffnen funktioniert.
+Fünf Besprechungsnotiz-Vorlagen für Obsidian — Teammeeting, 1-on-1, Kundengespräch, Daily Stand-up und Retrospektive — mit strukturiertem Frontmatter, einem einheitlichen Layout aus Agenda/Notizen/Entscheidungen/Aktionspunkten und einem Dataview-Dashboard, das jede Besprechung und jeden offenen Aktionspunkt sichtbar macht. Enthält sechs ausgefüllte Beispielbesprechungen aus einem einzigen Projekt, damit das Dashboard beim ersten Öffnen funktioniert.
 
 Aktionspunkte verwenden die Datumssyntax des Tasks-Plugins (`- [ ] Verantwortlich — Aktion 📅 2026-06-15`), sodass sie sich direkt in einen GTD-Vault mit dem Tasks-Plugin übernehmen lassen.
 

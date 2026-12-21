@@ -28,7 +28,7 @@ Die Mitschrift-Variante ergänzt das Frontmatter `course`, `professor` und `date
 
 ## Plugins
 
-- **Erforderlich:** keine. Nur das Core-Plugin Templates (auf den Ordner `Vorlagen` vorkonfiguriert).
+- **Erforderlich:** keine. Nur das Core-Plugin Vorlagen (auf den Ordner `Vorlagen` vorkonfiguriert).
 - **Optional:** keine.
 
 ## Lizenz

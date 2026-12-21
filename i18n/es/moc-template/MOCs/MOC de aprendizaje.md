@@ -6,6 +6,8 @@ tags: [moc, aprendizaje]
 
 # MOC de aprendizaje
 
+Up: [[MOC de inicio]]
+
 Notas sobre retener y entender, ordenadas como una tubería: meterlo dentro, mantenerlo dentro, profundizarlo y sostener la postura adecuada en todo momento.
 
 ## Mantenerlo dentro

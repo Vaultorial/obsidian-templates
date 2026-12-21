@@ -16,7 +16,7 @@ student-vault/
 
 ## How it works
 
-Notes carry `due` and `type` fields in their frontmatter. `Dashboard.md` queries across the whole vault: a deadlines table (anything with a future `due`), an exams table (`type: exam`), and a per-course breakdown. Edit a date in any note and the dashboard reflects it immediately. Add a course by copying a course folder; add a term with a new `YYYY Season/` folder.
+Notes carry `due` and `type` fields in their frontmatter. `Dashboard.md` queries the `2026 Spring/` term folder: a deadlines table (anything with a future `due`), an exams table (`type: exam`), and a per-course breakdown. Edit a date in any note and the dashboard reflects it immediately. Add a course by copying a course folder; add a term with a new `YYYY Season/` folder and add it to the `FROM` line of each query in `Dashboard.md`, for example `FROM "2026 Spring" or "2026 Fall"`.
 
 ## Installation
 

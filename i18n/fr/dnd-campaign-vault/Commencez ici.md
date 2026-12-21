@@ -10,7 +10,7 @@ Bienvenue, MJ. Ce vault est un système de gestion de campagne pour les jeux de 
 - `Rencontres/` — des rencontres préparées avec blocs de statistiques originaux, notes de terrain et tactiques. `status: prêt` veut dire jouable ce soir ; `status: joué` garde l'archive.
 - `PJ/` — une note par personnage joueur : la copie de table des liens, des objectifs et des accroches de campagne qui s'y rattachent.
 - `Contexte/` — les pièces mobiles du monde (factions, histoire) sur lesquelles plusieurs notes doivent s'accorder.
-- `Modèles/` — un modèle par type d'entité, branché sur le plugin natif Templates.
+- `Modèles/` — un modèle par type d'entité, branché sur le plugin natif Modèles.
 - [[Écran du MJ]] — le tableau de bord. Des requêtes Dataview rassemblent les PNJ par lieu, les séances récentes, les rencontres prêtes et la liste du groupe.
 
 ## Plugins à activer
@@ -19,7 +19,7 @@ Bienvenue, MJ. Ce vault est un système de gestion de campagne pour les jeux de 
 2. **Leaflet** (optionnel) — dès que vous ajoutez des images de carte au vault, un bloc de code `leaflet` les transforme en cartes navigables à marqueurs. Rien dans le vault n'en dépend.
 3. **Initiative Tracker** (optionnel) — tient l'ordre d'initiative dans la barre latérale ; se marie bien avec les notes de rencontre.
 
-Le plugin natif **Templates** est déjà activé et pointé sur `Modèles/`.
+Le plugin natif **Modèles** est déjà activé et pointé sur `Modèles/`.
 
 ## Premiers pas
 

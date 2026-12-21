@@ -24,11 +24,11 @@ La variante Notes de cours ajoute le frontmatter `course`, `professor` et `date`
 1. Décompressez le téléchargement.
 2. Ouvrez Obsidian → **Ouvrir un dossier comme coffre** → sélectionnez le dossier décompressé.
 3. Gardez le mode restreint si on vous le demande — il n'y a aucun plugin communautaire ici.
-4. Ouvrez une note dans `Notes/` en vue de lecture ; vous devriez voir deux colonnes. Sinon, activez le snippet **cornell** dans Paramètres → Apparence → Extraits de CSS.
+4. Ouvrez une note dans `Notes/` en Mode lecture ; vous devriez voir deux colonnes. Sinon, activez le snippet **cornell** dans Paramètres → Apparence → Extraits de CSS.
 
 ## Plugins
 
-- **Requis :** aucun. Seulement le plugin natif Templates (préconfiguré sur le dossier `Modèles`).
+- **Requis :** aucun. Seulement le plugin natif Modèles (préconfiguré sur le dossier `Modèles`).
 - **Facultatifs :** aucun.
 
 ## Licence

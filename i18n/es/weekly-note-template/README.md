@@ -21,7 +21,7 @@ weekly-note-template/
 3. Confía en el vault cuando te lo pregunte (solo trae ajustes en JSON plano).
 4. Abre `Empieza aquí.md`.
 
-Si prefieres usarlo dentro de un vault existente, copia las carpetas `Semanal/` y `Plantillas/` y define `Plantillas` como tu carpeta de plantillas (Ajustes → Plantillas).
+Si prefieres usarlo dentro de un vault existente, copia las carpetas `Semanal/` y `Plantillas/` y define `Plantillas` como tu carpeta de plantillas (Preferencias → Plantillas).
 
 ## Plugins
 
@@ -30,7 +30,7 @@ Obligatorios: ninguno — la variante core funciona desde el primer momento.
 Opcionales:
 
 - **Periodic Notes** — acceso con un comando a la nota de la semana en curso. https://obsidian.md/plugins?id=periodic-notes
-- **Templater** — rangos de semana dinámicos y enlaces a la semana anterior/siguiente. https://obsidian.md/plugins?id=templater-obsidian
+- **Templater** — rangos de semana dinámicos y enlaces a la semana anterior/siguiente. https://obsidian.md/plugins?id=templater-obsidian Después activa **Trigger Templater on new file creation** en los ajustes de Templater (viene desactivado). Sin eso, las etiquetas `<% %>` se quedan como texto en las notas nuevas.
 
 ## Licencia
 

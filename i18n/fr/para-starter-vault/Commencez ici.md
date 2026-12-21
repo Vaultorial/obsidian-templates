@@ -19,9 +19,9 @@ Tout ce que vous capturez atterrit dans l'un des cinq dossiers, classés du plus
 
 1. Ouvrez [[Voyage au Japon juin 2026]] et [[Lancement du site personnel]] pour voir comment une note de projet relie ses notes enfants.
 2. Lisez [[Extrait - l'essentiel du batch cooking]] dans la boîte de réception — la note déroule la décision de classement en temps réel.
-3. Créez votre premier projet : dupliquez la structure avec le modèle `Modèles/Projet.md` (insérez-le via la commande Templates).
+3. Créez votre premier projet : dupliquez la structure avec le modèle `Modèles/Projet.md` (insérez-le avec la commande "Modèles: Insérer le modèle").
 4. Une fois à l'aise, remplacez les projets d'exemple par les vôtres et déplacez ceux-ci vers `04 Archives` — ou supprimez-les carrément.
 
 ## Plugins
 
-Aucun plugin communautaire requis. Activez le **plugin natif Templates** s'il ne l'est pas déjà (Paramètres → Modules principaux → Modèles) ; il pointe déjà vers le dossier `Modèles`. Les trois modèles couvrent projets, domaines et ressources.
+Aucun plugin communautaire requis. Activez le **plugin natif Modèles** s'il ne l'est pas déjà (Paramètres → Modules principaux → Modèles) ; il pointe déjà vers le dossier `Modèles`. Les trois modèles couvrent projets, domaines et ressources.

@@ -16,7 +16,7 @@ student-vault/
 
 ## Wie es funktioniert
 
-Notizen tragen die Felder `due` und `type` in ihrem Frontmatter. `Dashboard.md` fragt den ganzen Vault ab: eine Fristentabelle (alles mit einem zukünftigen `due`), eine Prüfungstabelle (`type: exam`) und eine Aufschlüsselung pro Kurs. Ändere ein Datum in einer Notiz, und das Dashboard spiegelt es sofort. Füge einen Kurs durch Kopieren eines Kursordners hinzu; füge ein Semester mit einem neuen `Saison JJJJ/`-Ordner hinzu.
+Notizen tragen die Felder `due` und `type` in ihrem Frontmatter. `Dashboard.md` fragt den Semesterordner `Frühjahr 2026/` ab: eine Fristentabelle (alles mit einem zukünftigen `due`), eine Prüfungstabelle (`type: exam`) und eine Aufschlüsselung pro Kurs. Ändere ein Datum in einer Notiz, und das Dashboard spiegelt es sofort. Füge einen Kurs durch Kopieren eines Kursordners hinzu; füge ein Semester mit einem neuen `Saison JJJJ/`-Ordner hinzu.
 
 ## Installation
 

@@ -21,7 +21,7 @@ La convention qui fait tout tenir : **chaque tâche actionnable porte une éché
 
 1. Ouvrez [[Accueil (simple)]] et promenez-vous dans le vault d'exemple pour en saisir la forme.
 2. Installez et activez **Dataview** (liens dans le README), puis ouvrez [[Accueil]] — les requêtes prennent vie sur les mêmes notes.
-3. Installez **Homepage** et choisissez dans ses réglages `Accueil` comme page d'ouverture (ou `Accueil (simple)` si vous restez sans plugins). C'est tout l'intérêt du vault : chaque session commence au tableau de bord.
+3. Installez **Homepage**. Le vault est déjà configuré pour ouvrir `Accueil` au lancement ; si vous restez sans plugins, remplacez-la dans ses réglages par `Accueil (simple)`. C'est tout l'intérêt du vault : chaque session commence au tableau de bord.
 4. Appropriez-vous le tableau de bord : ajoutez une note de projet dans `Projets/` avec deux ou trois tâches datées et regardez-la émerger dans **À venir**.
 5. Quand les notes d'exemple auront rempli leur office, supprimez-les — les requêtes s'en moquent, elles lisent ce que contiennent les dossiers.
 

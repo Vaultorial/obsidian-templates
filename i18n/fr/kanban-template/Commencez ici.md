@@ -16,17 +16,17 @@ Bienvenue. Ce vault est un montage Kanban minimal et fonctionnel pour Obsidian :
 Une carte sur le tableau devrait rester une seule ligne. Dès qu'une carte a besoin de sous-tâches, de recherche, de brouillons ou de liens, faites-la monter en grade :
 
 1. Ouvrez le menu contextuel de la carte (clic droit sur la carte, ou le menu à trois points dessus).
-2. Choisissez **Nouvelle note depuis la carte**. Le plugin crée une note nommée d'après la carte et remplace le texte de la carte par un lien vers elle.
+2. Choisissez **New note from card** (le plugin Kanban n'est pas traduit en français, ses menus restent en anglais). Le plugin crée une note nommée d'après la carte et remplace le texte de la carte par un lien vers elle.
 3. La carte continue de se déplacer sur le tableau comme marqueur d'état ; la réflexion vit dans la note.
 
 Quatre cartes du tableau d'exemple sont déjà passées par là — [[Choisir une plateforme de blog]], [[Concevoir la mise en page de la page d'accueil]], [[Rédiger l'annonce de lancement]] et [[Configurer l'analytique et la search console]]. Ouvrez-les pour voir le schéma : une courte ligne de contexte, le contenu de travail et un lien de retour vers le [[Tableau de projet]].
 
-Par défaut, les nouvelles notes atterrissent à la racine du vault ; ce vault les garde dans `Cartes/`. Réglez cela dans les paramètres du tableau (menu du tableau → **Open board settings** → dossier de notes) ou glissez simplement les notes dans `Cartes/` après coup.
+Par défaut, le plugin range les nouvelles notes à la racine du vault. Pour les garder dans `Cartes/`, ouvrez le menu du tableau → **Open board settings** et indiquez `Cartes` dans **Note folder**, ou glissez les notes dans `Cartes/` après coup.
 
 ## Premiers pas
 
 1. Activez le plugin Kanban et ouvrez [[Tableau de projet]].
 2. Glissez une carte de À faire vers En cours. Cochez-en une dans Revue vers Terminé.
-3. Ajoutez une carte à vous (cliquez sur **Ajouter une carte** au bas d'une colonne).
+3. Ajoutez une carte à vous (cliquez sur **Add a card** au bas d'une colonne).
 4. Faites monter une carte en note pour prendre le pouls du flux de travail.
 5. Quand l'exemple a rempli son rôle, modifiez le tableau sur place ou archivez les cartes et repartez de vos propres colonnes à zéro.

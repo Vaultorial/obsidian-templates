@@ -1,6 +1,6 @@
 # Pack de notas de reunión — plantilla de Obsidian
 
-Cinco plantillas de notas de reunión para Obsidian — reunión de equipo, 1-on-1, llamada con cliente, daily standup y retrospectiva — con frontmatter estructurado, una disposición consistente de agenda/notas/decisiones/elementos de acción, y un panel Dataview que aflora cada reunión y cada elemento de acción abierto. Incluye cuatro reuniones de ejemplo rellenadas de un mismo proyecto para que el panel funcione en el primer abrir.
+Cinco plantillas de notas de reunión para Obsidian — reunión de equipo, 1-on-1, llamada con cliente, daily standup y retrospectiva — con frontmatter estructurado, una disposición consistente de agenda/notas/decisiones/elementos de acción, y un panel Dataview que aflora cada reunión y cada elemento de acción abierto. Incluye seis reuniones de ejemplo rellenadas de un mismo proyecto para que el panel funcione en el primer abrir.
 
 Los elementos de acción usan la sintaxis de fecha del plugin Tasks (`- [ ] Responsable — acción 📅 2026-06-15`), así que pueden trasladarse directamente a un vault GTD con el plugin Tasks.
 
@@ -39,7 +39,7 @@ meeting-notes-template/
 
 **Opcionales**
 
-- Templater — https://obsidian.md/plugins?id=templater-obsidian (cambia las variables del core Templates por dinámicas si ya lo usas)
+- Templater — https://obsidian.md/plugins?id=templater-obsidian (cambia las variables del complemento Plantillas por dinámicas si ya lo usas)
 
 ## Licencia
 

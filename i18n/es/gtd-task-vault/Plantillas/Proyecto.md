@@ -11,7 +11,7 @@ Una o dos frases: qué es este proyecto y por qué existe. Escribe el campo `out
 
 ## Próximas acciones
 
-- [ ] Sustituye esto por la primera acción física y visible #contexto/casa 📅 2026-06-30
+- [ ] Sustituye esto por la primera acción física y visible #contexto/casa 📅 {{date:YYYY-MM-DD}}
 
 ## Notas
 

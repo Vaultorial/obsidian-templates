@@ -29,7 +29,7 @@ Ouvrez ensuite l'[[Index]] et tirez le fil qui vous appelle.
 
 ## Plugins
 
-Fonctionne sans aucun plugin. Le plugin natif **Templates** est déjà configuré sur le dossier `Modèles`. En option, installez **Templater** (plugin communautaire, déjà autorisé dans la configuration de ce vault) pour que le modèle de note permanente appose lui-même son identifiant horodaté — sans lui, vous tapez simplement l'identifiant à la main.
+Fonctionne sans aucun plugin. Le plugin natif **Modèles** est déjà configuré sur le dossier `Modèles`. En option, installez **Templater** (plugin communautaire, déjà autorisé dans la configuration de ce vault) pour que le modèle de note permanente appose lui-même son identifiant horodaté — sans lui, vous tapez simplement l'identifiant à la main.
 
 > [!tip] La seule règle qui compte
 > Une note permanente doit tenir debout toute seule : une idée, dite dans vos mots, liée à au moins une autre note. Tout le reste de la méthode est négociable.

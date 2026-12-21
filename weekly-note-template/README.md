@@ -30,7 +30,7 @@ Required: none — the core variant works immediately.
 Optional:
 
 - **Periodic Notes** — one-command access to the current week's note. https://obsidian.md/plugins?id=periodic-notes
-- **Templater** — dynamic week ranges and prev/next links. https://obsidian.md/plugins?id=templater-obsidian
+- **Templater** — dynamic week ranges and prev/next links. https://obsidian.md/plugins?id=templater-obsidian Then turn on **Trigger Templater on new file creation** in Templater's settings (it is off by default). Without it, the `<% %>` tags stay as plain text in new notes.
 
 ## License
 

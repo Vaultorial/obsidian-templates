@@ -22,7 +22,7 @@ daily-planner-template/
 3. Faites confiance au vault quand il vous le demande (il ne contient que des réglages JSON simples).
 4. Ouvrez `Commencez ici.md`, puis créez la note du jour depuis l'icône calendrier du bandeau latéral.
 
-Pour l'utiliser dans un vault existant, copiez-y `Planificateur/` et `Modèles/` et pointez Daily notes vers le dossier `Planificateur`, format `YYYY-MM-DD`, modèle `Modèles/Planificateur quotidien`.
+Pour l'utiliser dans un vault existant, copiez-y `Planificateur/` et `Modèles/` et pointez Daily notes vers le dossier `Planificateur`, format `YYYY-MM-DD`, modèle `Modèles/Planificateur quotidien`. Si ce vault utilise Day Planner, passez son réglage Planner Heading Text à « Planning du jour », car par défaut il ne lit que le titre « Day planner ».
 
 ## Plugins
 

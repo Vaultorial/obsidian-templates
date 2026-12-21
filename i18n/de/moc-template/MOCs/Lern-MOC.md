@@ -6,6 +6,8 @@ tags: [moc, lernen]
 
 # Lern-MOC
 
+Up: [[Home MOC]]
+
 Notizen über Behalten und Verstehen, geordnet als Pipeline: hineinbekommen, drinbehalten, vertiefen und die richtige Haltung durchgehend wahren.
 
 ## Drinbehalten

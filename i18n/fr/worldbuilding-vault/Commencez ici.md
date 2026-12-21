@@ -14,7 +14,7 @@ Bienvenue. Ce vault est un système de worldbuilding pour écrivains et meneurs 
 - `Cartes/` — vide à dessein ; la note à l'intérieur explique comment ajouter vos cartes.
 - [[Index du monde]] — le MOC maître : toutes les entités depuis une seule page, plus des synthèses Dataview.
 - [[Chronologie]] — la frise, requêtée et racontée.
-- `Modèles/` — un modèle par type d'entité, branché sur le plugin natif Templates.
+- `Modèles/` — un modèle par type d'entité, branché sur le plugin natif Modèles.
 
 ## La méthode : les relations dans le frontmatter
 
@@ -27,7 +27,7 @@ Les dates suivent le calendrier propre du monde — années du Comput des Marée
 1. **Dataview** (requis) — alimente les synthèses de l'[[Index du monde]] et de la [[Chronologie]].
 2. **Timelines (Revamped)** (optionnel) — dessine des frises visuelles à partir de plages balisées si vous voulez plus que le tableau requêté. Le vault fonctionne entièrement sans lui.
 
-Le plugin natif **Templates** est déjà activé et pointé sur `Modèles/`.
+Le plugin natif **Modèles** est déjà activé et pointé sur `Modèles/`.
 
 ## Premiers pas
 

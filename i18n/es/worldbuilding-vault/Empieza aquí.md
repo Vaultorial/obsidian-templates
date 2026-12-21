@@ -14,7 +14,7 @@ Bienvenido. Este vault es un sistema de worldbuilding para escritores y director
 - `Mapas/` — vacía a propósito; la nota de dentro explica cómo añadir tus mapas.
 - [[Índice del mundo]] — el MOC maestro: todas las entidades desde una página, más resúmenes de Dataview.
 - [[Cronología]] — la línea del tiempo, consultada y narrada.
-- `Plantillas/` — una plantilla por tipo de entidad, conectadas al plugin core Templates.
+- `Plantillas/` — una plantilla por tipo de entidad, conectadas al complemento principal Plantillas.
 
 ## El método: relaciones en el frontmatter
 
@@ -27,7 +27,7 @@ Las fechas usan el calendario propio del mundo — años del Cómputo de las Mar
 1. **Dataview** (obligatorio) — mueve los resúmenes de [[Índice del mundo]] y [[Cronología]].
 2. **Timelines (Revamped)** (opcional) — dibuja líneas temporales visuales a partir de tramos etiquetados si quieres algo más que la tabla consultada. El vault funciona entero sin él.
 
-El plugin core **Templates** ya está activado y apuntando a `Plantillas/`.
+El complemento principal **Plantillas** ya está activado y apuntando a `Plantillas/`.
 
 ## Primeros pasos
 

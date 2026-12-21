@@ -21,7 +21,7 @@ La convención que lo sostiene todo: **cada tarea accionable lleva una fecha lí
 
 1. Abre [[Inicio (simple)]] y pasea por el vault de ejemplo para hacerte con su forma.
 2. Instala y activa **Dataview** (enlaces en el README) y abre [[Inicio]] — las consultas cobran vida sobre las mismas notas.
-3. Instala **Homepage** y elige en sus ajustes `Inicio` como página de arranque (o `Inicio (simple)` si te quedas sin plugins). Esa es la gracia del vault: cada sesión empieza en el panel.
+3. Instala **Homepage**. El vault ya trae `Inicio` configurada como página de arranque; si te quedas sin plugins, cámbiala en sus ajustes por `Inicio (simple)`. Esa es la gracia del vault: cada sesión empieza en el panel.
 4. Haz tuyo el panel: añade una nota de proyecto en `Proyectos/` con dos o tres tareas con fecha y mírala asomar en **Próximos días**.
 5. Cuando las notas de ejemplo hayan cumplido, bórralas — a las consultas les da igual, leen lo que haya en las carpetas.
 

@@ -11,7 +11,7 @@ One or two sentences: what this project is and why it exists. Write the `outcome
 
 ## Next actions
 
-- [ ] Replace this with the first physical, visible action #context/home 📅 2026-06-30
+- [ ] Replace this with the first physical, visible action #context/home 📅 {{date:YYYY-MM-DD}}
 
 ## Notes
 

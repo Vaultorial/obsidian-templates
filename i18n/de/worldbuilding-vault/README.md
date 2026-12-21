@@ -1,6 +1,6 @@
 # Worldbuilding-Vault — Obsidian-Vorlage
 
-Ein Worldbuilding-System für Romanautoren, Spielleitungen und Settingbastler, gebaut auf relationalem Frontmatter: Jeder Ort, Charakter, jede Fraktion und jedes Ereignis erklärt seine Verbindungen, sodass die Graphenansicht die wahre Gestalt der Welt zeigt und Dataview Indizes und Zeitleisten zusammensetzt. Vollständig demonstriert mit **Die Gezeitenhöfe** — einem originalen niedermagischen Setting aus zwei Dutzend dicht verknüpften Notizen: sechs Orte, sieben Charaktere, drei Fraktionen, eine Kultur, ein Glaube, ein umstrittener Gegenstand und eine Chronologie aus fünf Ereignissen, die auf eine Krise zuläuft.
+Ein Worldbuilding-System für Romanautoren, Spielleitungen und Settingbastler, gebaut auf relationalem Frontmatter: Jeder Ort, Charakter, jede Fraktion und jedes Ereignis erklärt seine Verbindungen, sodass die Graph-Ansicht die wahre Gestalt der Welt zeigt und Dataview Indizes und Zeitleisten zusammensetzt. Vollständig demonstriert mit **Die Gezeitenhöfe** — einem originalen niedermagischen Setting aus zwei Dutzend dicht verknüpften Notizen: sechs Orte, sieben Charaktere, drei Fraktionen, eine Kultur, ein Glaube, ein umstrittener Gegenstand und eine Chronologie aus fünf Ereignissen, die auf eine Krise zuläuft.
 
 ## Struktur
 

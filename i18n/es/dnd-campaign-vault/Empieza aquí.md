@@ -10,7 +10,7 @@ Bienvenido, DM. Este vault es un sistema de gestión de campañas para juegos de
 - `Encuentros/` — encuentros preparados con bloques de estadísticas originales, notas de terreno y tácticas. `status: preparado` significa jugable esta noche; `status: jugado` conserva el registro.
 - `PJ/` — una nota por personaje jugador: la copia de mesa de vínculos, metas y los ganchos de campaña que llevan atados.
 - `Trasfondo/` — las piezas móviles del mundo (facciones, historia) en las que más de una nota tiene que estar de acuerdo.
-- `Plantillas/` — una plantilla por tipo de entidad, conectadas al plugin core Templates.
+- `Plantillas/` — una plantilla por tipo de entidad, conectadas al complemento principal Plantillas.
 - [[Pantalla del DM]] — el panel de mando. Consultas de Dataview que reúnen PNJ por lugar, sesiones recientes, encuentros preparados y la lista del grupo.
 
 ## Plugins que activar
@@ -19,7 +19,7 @@ Bienvenido, DM. Este vault es un sistema de gestión de campañas para juegos de
 2. **Leaflet** (opcional) — en cuanto añadas imágenes de mapas al vault, un bloque de código `leaflet` las convierte en mapas navegables con marcadores. Nada del vault depende de él.
 3. **Initiative Tracker** (opcional) — lleva el orden de turnos en la barra lateral; casa bien con las notas de encuentro.
 
-El plugin core **Templates** ya está activado y apuntando a `Plantillas/`.
+El complemento principal **Plantillas** ya está activado y apuntando a `Plantillas/`.
 
 ## Primeros pasos
 

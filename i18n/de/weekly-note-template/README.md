@@ -30,7 +30,7 @@ Erforderlich: keine — die Core-Variante funktioniert sofort.
 Optional:
 
 - **Periodic Notes** — die Notiz der aktuellen Woche per Befehl öffnen. https://obsidian.md/plugins?id=periodic-notes
-- **Templater** — dynamische Wochenbereiche und Zurück-/Weiter-Links. https://obsidian.md/plugins?id=templater-obsidian
+- **Templater** — dynamische Wochenbereiche und Zurück-/Weiter-Links. https://obsidian.md/plugins?id=templater-obsidian Aktiviere danach in den Templater-Einstellungen **Trigger Templater on new file creation** (standardmäßig aus). Sonst bleiben die `<% %>`-Tags in neuen Notizen als reiner Text stehen.
 
 ## Lizenz
 

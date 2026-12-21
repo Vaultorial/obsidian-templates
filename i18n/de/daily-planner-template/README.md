@@ -22,7 +22,7 @@ daily-planner-template/
 3. Dem Vault beim ersten Öffnen vertrauen (er enthält nur einfache JSON-Einstellungen).
 4. `Hier starten.md` öffnen, dann die heutige Notiz über das Kalender-Symbol anlegen.
 
-Für die Nutzung in einem bestehenden Vault die Ordner `Planer/` und `Vorlagen/` hineinkopieren und Daily notes auf den Ordner `Planer`, Format `YYYY-MM-DD`, Vorlage `Vorlagen/Tagesplaner` zeigen lassen.
+Für die Nutzung in einem bestehenden Vault die Ordner `Planer/` und `Vorlagen/` hineinkopieren und Daily notes auf den Ordner `Planer`, Format `YYYY-MM-DD`, Vorlage `Vorlagen/Tagesplaner` zeigen lassen. Nutzt dieser Vault Day Planner, dort die Einstellung Planner Heading Text auf „Tagesplan“ ändern, denn standardmäßig liest das Plugin nur die Überschrift „Day planner“.
 
 ## Plugins
 

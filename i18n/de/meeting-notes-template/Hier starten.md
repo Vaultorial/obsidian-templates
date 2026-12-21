@@ -26,6 +26,6 @@ Das Core-Plugin **Vorlagen** ist bereits aktiviert und auf `Vorlagen/` gerichtet
 
 1. Aktiviere Dataview und öffne das [[Besprechungs-Dashboard]] in der Leseansicht — jeder Abschnitt sollte durch die sechs Beispielbesprechungen gefüllt sein.
 2. Öffne [[2026-05-04 Kickoff Kundenportal]], um eine ausgefüllte Notiz neben ihrer Vorlage zu sehen.
-3. Vor deiner nächsten Besprechung: Erstelle eine Notiz in `Besprechungen/`, benannt mit Datum und Thema, füge die passende Vorlage ein (Befehlspalette → "Templates: Vorlage einfügen") und fülle das Frontmatter.
+3. Vor deiner nächsten Besprechung: Erstelle eine Notiz in `Besprechungen/`, benannt mit Datum und Thema, füge die passende Vorlage ein (Befehlspalette → "Vorlagen: Vorlage einfügen") und fülle das Frontmatter.
 4. Während der Besprechung nur in Notizen/Entscheidungen/Aktionspunkte schreiben. Danach eine Minute investieren, um jedem Aktionspunkt einen Verantwortlichen und ein Datum zu geben.
 5. Lösche die Beispielbesprechungen, sobald du ein paar eigene hast.

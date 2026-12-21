@@ -33,7 +33,7 @@ Erforderlich: keine.
 
 Optional:
 
-- **Templater** — dynamische Daten und Links zum Vortag/Folgetag für die Templater-Variante. https://obsidian.md/plugins?id=templater-obsidian
+- **Templater** — dynamische Daten und Links zum Vortag/Folgetag für die Templater-Variante. https://obsidian.md/plugins?id=templater-obsidian Aktiviere danach in den Templater-Einstellungen **Trigger Templater on new file creation** (standardmäßig aus). Sonst bleiben die `<% %>`-Tags in neuen Notizen als reiner Text stehen.
 
 ## Lizenz
 

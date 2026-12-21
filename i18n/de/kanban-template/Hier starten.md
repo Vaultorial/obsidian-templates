@@ -16,17 +16,17 @@ Willkommen. Dieser Vault ist ein minimales, funktionierendes Kanban-Setup für O
 Eine Karte auf dem Board sollte ein Einzeiler bleiben. Sobald eine Karte Unteraufgaben, Recherche, Entwürfe oder Links braucht, befördere sie:
 
 1. Öffne das Kontextmenü der Karte (Rechtsklick auf die Karte oder das Drei-Punkte-Menü daran).
-2. Wähle **Neue Notiz aus Karte**. Das Plugin erstellt eine nach der Karte benannte Notiz und ersetzt den Kartentext durch einen Link darauf.
+2. Wähle **Neue Notiz aus Karte erstellen**. Das Plugin erstellt eine nach der Karte benannte Notiz und ersetzt den Kartentext durch einen Link darauf.
 3. Die Karte wandert weiter über das Board als Statusmarker; das Denken lebt in der Notiz.
 
 Vier Karten auf dem Beispiel-Board haben das schon durchlaufen — [[Eine Blogging-Plattform wählen]], [[Das Homepage-Layout entwerfen]], [[Die Launch-Ankündigung schreiben]] und [[Analytics und Search Console einrichten]]. Öffne sie, um das Muster zu sehen: eine kurze Kontextzeile, der Arbeitsinhalt und ein Link zurück zum [[Projekt-Board]].
 
-Standardmäßig landen neue Notizen im Vault-Stammverzeichnis; dieser Vault hält sie in `Karten/`. Stell das in den Board-Einstellungen ein (Board-Menü → **Öffne Board-Einstellungen** → Notizordner) oder zieh die Notizen einfach nachträglich in `Karten/`.
+Standardmäßig legt das Plugin neue Notizen im Vault-Stammverzeichnis ab. Damit sie in `Karten/` landen, öffne das Board-Menü → **Öffne Board-Einstellungen** und trage bei **Notiz Ordner** `Karten` ein, oder zieh die Notizen nachträglich in `Karten/`.
 
 ## Erste Schritte
 
 1. Aktiviere das Kanban-Plugin und öffne [[Projekt-Board]].
 2. Zieh eine Karte von Backlog nach In Arbeit. Hake eine in Review ab nach Erledigt.
-3. Füge eine eigene Karte hinzu (klick auf **Karte hinzufügen** am Ende einer Spalte).
+3. Füge eine eigene Karte hinzu (klick auf **Füge eine Karte hinzu** am Ende einer Spalte).
 4. Befördere eine Karte zu einer Notiz, um ein Gefühl für den Workflow zu bekommen.
 5. Wenn das Beispiel seinen Zweck erfüllt hat, bearbeite das Board direkt oder archiviere die Karten und beginne deine eigenen Spalten von Grund auf.

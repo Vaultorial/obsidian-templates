@@ -1,6 +1,6 @@
 # D&D-Kampagnen-Vault — Obsidian-Vorlage
 
-Ein Kampagnen-Verwaltungs-Vault für Tischrollenspiele, die mit der fünften Edition kompatibel sind, gebaut um Dataview-Dashboards und eine Eine-Notiz-pro-Entität-Struktur. Er kommt geladen mit **Die Verschwörung der Salzstraße**, einer kompletten originalen Mini-Kampagne — drei erzählte Sitzungen, acht NSC, vier verlinkte Orte, drei Begegnungen mit originalen Werteblöcken, drei Spielercharaktere und stützender Hintergrund — sodass jede Abfrage, jeder Link und jeder Arbeitsablauf mit echten Spieldaten demonstriert ist. Graphenansicht öffnen: Ein Kampagnen-Vault sollte wie ein Netz aussehen, und dieser tut es.
+Ein Kampagnen-Verwaltungs-Vault für Tischrollenspiele, die mit der fünften Edition kompatibel sind, gebaut um Dataview-Dashboards und eine Eine-Notiz-pro-Entität-Struktur. Er kommt geladen mit **Die Verschwörung der Salzstraße**, einer kompletten originalen Mini-Kampagne — drei erzählte Sitzungen, acht NSC, vier verlinkte Orte, drei Begegnungen mit originalen Werteblöcken, drei Spielercharaktere und stützender Hintergrund — sodass jede Abfrage, jeder Link und jeder Arbeitsablauf mit echten Spieldaten demonstriert ist. Graph-Ansicht öffnen: Ein Kampagnen-Vault sollte wie ein Netz aussehen, und dieser tut es.
 
 Alle Inhalte sind original. Der Vault ist regelkompatibel mit 5e, enthält aber keinen Text aus einem veröffentlichten Regelwerk.
 

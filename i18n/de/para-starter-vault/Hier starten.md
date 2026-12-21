@@ -19,7 +19,7 @@ Alles Erfasste landet in einem von fünf Ordnern, sortiert danach, wie handlungs
 
 1. [[Japanreise Juni 2026]] und [[Launch der eigenen Website]] öffnen, um zu sehen, wie eine Projektnotiz ihre Unternotizen zusammenhält.
 2. [[Clipping - Erkenntnisse zum Batch Cooking]] in der Inbox lesen — die Notiz geht die Ablageentscheidung in Echtzeit durch.
-3. Das erste eigene Projekt anlegen: die Struktur mit der Vorlage in `Vorlagen/Projekt.md` duplizieren (per Templates-Befehl einfügen).
+3. Das erste eigene Projekt anlegen: die Struktur mit der Vorlage in `Vorlagen/Projekt.md` duplizieren (mit dem Befehl "Vorlagen: Vorlage einfügen").
 4. Sobald alles vertraut ist, die Beispielprojekte durch eigene ersetzen und diese nach `04 Archiv` verschieben — oder schlicht löschen.
 
 ## Plugins

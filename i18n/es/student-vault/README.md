@@ -16,7 +16,7 @@ student-vault/
 
 ## Cómo funciona
 
-Las notas llevan los campos `due` y `type` en su frontmatter. `Panel.md` consulta todo el vault: una tabla de entregas (cualquier cosa con un `due` futuro), una tabla de exámenes (`type: exam`) y un desglose por asignatura. Edita una fecha en cualquier nota y el panel lo refleja al instante. Añade una asignatura copiando una carpeta de asignatura; añade un cuatrimestre con una carpeta `Estación AAAA/` nueva.
+Las notas llevan los campos `due` y `type` en su frontmatter. `Panel.md` consulta la carpeta de cuatrimestre `Primavera 2026/`: una tabla de entregas (cualquier cosa con un `due` futuro), una tabla de exámenes (`type: exam`) y un desglose por asignatura. Edita una fecha en cualquier nota y el panel lo refleja al instante. Añade una asignatura copiando una carpeta de asignatura; añade un cuatrimestre con una carpeta `Estación AAAA/` nueva.
 
 ## Instalación
 

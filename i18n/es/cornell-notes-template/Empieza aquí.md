@@ -12,7 +12,7 @@ Cada nota Cornell se construye con tres callouts:
 
 El snippet CSS incluido (`cornell`, ya activado en los ajustes de apariencia de este vault) flota el callout de pistas a la izquierda, coloca el de apuntes a su lado y despeja el resumen debajo — la página Cornell clásica. En ventanas estrechas se pliega con elegancia a bloques apilados. Si las columnas se ven apiladas en una ventana ancha, revisa Preferencias → Apariencia → Fragmentos de CSS y comprueba que **cornell** está activo.
 
-## Vela rellena
+## Así queda rellena
 
 En `Apuntes/` viven tres notas de clase completas:
 
@@ -32,9 +32,9 @@ Abre una primero en vista de lectura para ver la disposición haciendo su trabaj
 ## Primeros pasos
 
 1. Lee una nota de ejemplo y luego su Markdown en bruto (cambia a vista de edición) para ver lo poca sintaxis que hay.
-2. Crea una nota desde `Plantillas/Apuntes de clase (Cornell).md` — el plugin core Templates ya viene configurado — y toma en ella tus próximos apuntes.
+2. Crea una nota desde `Plantillas/Apuntes de clase (Cornell).md` — el complemento principal Plantillas ya viene configurado — y toma en ella tus próximos apuntes.
 3. Usa `Plantillas/Nota Cornell.md` para material que no sea de clase: reuniones, lecturas, charlas.
 
 ## Plugins
 
-Ninguno obligatorio, ninguno sugerido. Solo el core **Templates**, ya apuntando a la carpeta `Plantillas`.
+Ninguno obligatorio, ninguno sugerido. Solo el complemento principal **Plantillas**, ya apuntando a la carpeta `Plantillas`.

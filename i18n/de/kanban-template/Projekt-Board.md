@@ -23,7 +23,7 @@ kanban-plugin: board
 
 ## Erledigt
 
-**Fertig**
+**Fertiggestellt**
 - [x] [[Eine Blogging-Plattform wählen]]
 - [x] Den Domainnamen registrieren
 - [x] Ein Theme wählen und die Basistypografie festlegen

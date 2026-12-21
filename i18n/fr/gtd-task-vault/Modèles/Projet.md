@@ -11,7 +11,7 @@ Une ou deux phrases : ce qu'est ce projet et pourquoi il existe. Écrivez le cha
 
 ## Prochaines actions
 
-- [ ] Remplacez ceci par la première action concrète et visible #contexte/maison 📅 2026-06-30
+- [ ] Remplacez ceci par la première action concrète et visible #contexte/maison 📅 {{date:YYYY-MM-DD}}
 
 ## Notes
 

@@ -33,7 +33,7 @@ Obligatorios: ninguno.
 
 Opcionales:
 
-- **Templater** — fechas dinámicas y enlaces al día anterior/siguiente en la variante de Templater. https://obsidian.md/plugins?id=templater-obsidian
+- **Templater** — fechas dinámicas y enlaces al día anterior/siguiente en la variante de Templater. https://obsidian.md/plugins?id=templater-obsidian Después activa **Trigger Templater on new file creation** en los ajustes de Templater (viene desactivado). Sin eso, las etiquetas `<% %>` se quedan como texto en las notas nuevas.
 
 ## Licencia
 

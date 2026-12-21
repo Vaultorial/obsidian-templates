@@ -7,7 +7,7 @@ Bienvenido. Este vault es un sistema ligero de gestión de proyectos para Obsidi
 - `Proyectos/` — una nota por proyecto. El frontmatter lleva los campos que lee el panel (`status`, `owner`, `start`, `due`, `area`); el cuerpo contiene objetivos, una tabla de hitos, una línea de tiempo Gantt y enlaces a las reuniones de ese proyecto.
 - `Reuniones/` — una nota por reunión, con el nombre `YYYY-MM-DD Proyecto Tema`. Cada una enlaza de vuelta a su proyecto en el frontmatter, para que el panel pueda agregar los elementos de acción abiertos por proyecto.
 - [[Panel]] — tablas en vivo: proyectos activos, proyectos por estado y por responsable, próximos vencimientos, reuniones recientes y todos los elementos de acción sin marcar de todas las notas de reunión.
-- `Plantillas/` — [[Plantilla de proyecto]] y [[Plantilla de reunión]], conectadas al plugin core Templates.
+- `Plantillas/` — [[Plantilla de proyecto]] y [[Plantilla de reunión]], conectadas al complemento principal Plantillas.
 
 ## Convenciones que hacen funcionar el panel
 
@@ -20,7 +20,7 @@ Bienvenido. Este vault es un sistema ligero de gestión de proyectos para Obsidi
 
 1. **Dataview** (obligatorio) — Preferencias → Complementos comunitarios → Buscar → "Dataview". El panel se construye sobre él.
 
-Las líneas de tiempo Mermaid se renderizan con el soporte Mermaid integrado de Obsidian — sin plugin. El plugin core **Templates** ya está activado y apuntando a `Plantillas/`.
+Las líneas de tiempo Mermaid se renderizan con el soporte Mermaid integrado de Obsidian — sin plugin. El complemento principal **Plantillas** ya está activado y apuntando a `Plantillas/`.
 
 Las versiones actuales de Obsidian piden permiso una vez por vault antes de dibujar diagramas Mermaid. Cuando una nota de proyecto muestre ¿Mostrar diagramas Mermaid en esta bóveda?, acepta, o activa Mostrar diagramas Mermaid en las notas en Preferencias, Editor.
 
@@ -28,6 +28,6 @@ Las versiones actuales de Obsidian piden permiso una vez por vault antes de dibu
 
 1. Activa Dataview y abre el [[Panel]] en vista de lectura. Cada tabla debería poblarse.
 2. Abre [[Rediseño de la web]] y léelo de arriba abajo — frontmatter, hitos, línea de tiempo, reuniones. Esa nota es el patrón.
-3. Crea tu primer proyecto real: nota nueva en `Proyectos/`, inserta [[Plantilla de proyecto]] (paleta de comandos → "Templates: Insertar plantilla"), rellena el frontmatter.
+3. Crea tu primer proyecto real: nota nueva en `Proyectos/`, inserta [[Plantilla de proyecto]] (paleta de comandos → "Plantillas: Insertar plantilla"), rellena el frontmatter.
 4. Tras tu próxima reunión, crea una nota en `Reuniones/` desde [[Plantilla de reunión]] y enlázala al proyecto.
 5. Borra los dos proyectos de ejemplo y sus reuniones cuando tengas los tuyos.

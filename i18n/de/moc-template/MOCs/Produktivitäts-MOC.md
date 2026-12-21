@@ -6,6 +6,8 @@ tags: [moc, produktivität]
 
 # Produktivitäts-MOC
 
+Up: [[Home MOC]]
+
 Notizen über das Steuern von Zeit und Aufmerksamkeit. Geordnet von *den Tag planen* nach außen bis *die Energie schützen, die Pläne überlebbar macht*.
 
 ## Planung und Struktur

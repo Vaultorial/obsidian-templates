@@ -1,6 +1,6 @@
 # Pack de notes de réunion — modèle Obsidian
 
-Trois modèles de notes de réunion à toute épreuve pour Obsidian — réunion d'équipe, 1-on-1 et appel client — avec un frontmatter structuré, une disposition cohérente ordre du jour/notes/décisions/actions, et un tableau de bord Dataview qui fait remonter chaque réunion et chaque action ouverte. Inclut quatre réunions d'exemple remplies issues d'un même projet pour que le tableau de bord fonctionne dès la première ouverture.
+Cinq modèles de notes de réunion pour Obsidian — réunion d'équipe, 1-on-1, appel client, daily standup et rétrospective — avec un frontmatter structuré, une disposition cohérente ordre du jour/notes/décisions/actions, et un tableau de bord Dataview qui fait remonter chaque réunion et chaque action ouverte. Inclut six réunions d'exemple remplies issues d'un même projet pour que le tableau de bord fonctionne dès la première ouverture.
 
 Les actions utilisent la syntaxe de date du plugin Tasks (`- [ ] Responsable — action 📅 2026-06-15`), de sorte qu'elles peuvent être reprises directement dans un vault GTD avec le plugin Tasks.
 

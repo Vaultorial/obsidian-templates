@@ -1,6 +1,6 @@
 # Hier starten
 
-Willkommen. Dieser Vault führt Maps of Content (MOCs) vor — die mittlere Schicht zwischen "ein riesiger Index" und "gar keine Struktur". Er kommt mit einem Home-MOC, drei Themen-MOCs und fünfzehn echten Notizen darunter, sodass die Graphansicht bereits die Form zeigt, die die Methode hervorbringt.
+Willkommen. Dieser Vault führt Maps of Content (MOCs) vor — die mittlere Schicht zwischen "ein riesiger Index" und "gar keine Struktur". Er kommt mit einem Home-MOC, drei Themen-MOCs und fünfzehn echten Notizen darunter, sodass die Graph-Ansicht bereits die Form zeigt, die die Methode hervorbringt.
 
 ## Die drei Ebenen
 
@@ -13,7 +13,7 @@ Jede Notiz trägt eine `Up:`-Zeile, die auf ihr MOC zeigt, damit man immer wiede
 ## Erste Schritte
 
 1. [[Home MOC]] öffnen, ein Thema wählen und es bis zu einer Notiz hinabsteigen. Auf den Pfad achten: Home → MOC → Notiz → Schwesternotizen.
-2. Die Graphansicht öffnen. Drei Cluster um drei Knoten — das ist die Methode, sichtbar gemacht.
+2. Die Graph-Ansicht öffnen. Drei Cluster um drei Knoten — das ist die Methode, sichtbar gemacht.
 3. Eine eigene Notiz dem nächstliegenden Thema hinzufügen, ihr einen `Up:`-Link geben und sie mit einer Kontextphrase ins MOC eintragen.
 4. Wenn ein neues Thema sieben bis zehn lose Notizen ansammelt, sein MOC aus der [[MOC-Vorlage]] erstellen und ins [[Home MOC]] eintragen.
 

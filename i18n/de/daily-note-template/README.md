@@ -31,7 +31,7 @@ Erforderlich: keine — die Core-Variante funktioniert sofort.
 
 Optional:
 
-- **Templater** — dynamische Daten und Links zum Vortag/Folgetag. https://obsidian.md/plugins?id=templater-obsidian
+- **Templater** — dynamische Daten und Links zum Vortag/Folgetag. https://obsidian.md/plugins?id=templater-obsidian Aktiviere danach in den Templater-Einstellungen **Trigger Templater on new file creation** (standardmäßig aus). Sonst bleiben die `<% %>`-Tags in neuen Notizen als reiner Text stehen.
 
 ## Lizenz
 

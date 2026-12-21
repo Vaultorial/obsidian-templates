@@ -25,7 +25,7 @@ habit-tracker/
 3. Confía en el vault cuando te lo pregunte (solo trae ajustes en JSON plano).
 4. Abre `Empieza aquí.md`.
 
-Si prefieres usarlo dentro de un vault existente, copia `Hábitos/` y `Plantillas/` y define `Plantillas` como tu carpeta de plantillas (Ajustes → Plantillas).
+Si prefieres usarlo dentro de un vault existente, copia `Hábitos/` y `Plantillas/` y define `Plantillas` como tu carpeta de plantillas (Preferencias → Plantillas).
 
 ## Plugins
 

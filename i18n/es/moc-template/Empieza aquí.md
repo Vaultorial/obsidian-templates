@@ -19,7 +19,7 @@ Cada nota lleva una línea `Up:` que apunta a su MOC, para poder volver a salir 
 
 ## Plugins
 
-Ninguno necesario. El plugin core **Templates** viene configurado a la carpeta `Plantillas` para crear MOC nuevos.
+Ninguno necesario. El complemento principal **Plantillas** viene configurado a la carpeta `Plantillas` para crear MOC nuevos.
 
 > [!tip] Los MOC se escriben, no se generan
 > El valor de un MOC es la curación: qué notas entraron, en qué orden, con qué comentario de una línea. Una lista de todas las notas con una etiqueta es un resultado de búsqueda, no un mapa.
