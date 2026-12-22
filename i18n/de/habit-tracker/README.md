@@ -33,7 +33,7 @@ Erforderlich: keine — die Monatsraster sind reine Markdown-Tabellen.
 
 Optional:
 
-- **Dataview** — treibt das Habit-Dashboard an (für die Streaks muss die Einstellung *JavaScript queries* aktiviert sein). https://obsidian.md/plugins?id=dataview
+- **Dataview** — treibt das Habit-Dashboard an (für die Streaks muss die Einstellung *Enable JavaScript queries* aktiviert sein). https://obsidian.md/plugins?id=dataview
 
 ## Lizenz
 

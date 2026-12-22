@@ -31,7 +31,7 @@ The **Templates** core plugin is already enabled and pointed at the `Templates/`
 
 ## First steps
 
-1. Enable the Tasks plugin, then open [[Dashboard]] in reading view. Every section should be populated by the sample data.
+1. Enable the Tasks plugin, then open [[Dashboard]] in reading view. Most sections list sample tasks. **Due today** and **Coming up** stay empty until you add your own, because the sample dates have already passed.
 2. Capture a few real to-dos into [[00 Inbox]] as plain `- [ ]` checkboxes. Capture is meant to be fast and messy.
 3. Process the inbox: anything under two minutes, do now. Single actions move to [[01 Next Actions]] with a context tag and, if it matters, a due date (`📅 2026-06-15`). Multi-step outcomes become a note in `Projects/` — use the [[Project]] template.
 4. Once a week, do a review: clear the inbox to zero, scan every project for a stalled next action, and chase anything in [[02 Waiting For]].

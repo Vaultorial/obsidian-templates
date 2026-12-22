@@ -1,0 +1,95 @@
+{
+	"nodes": [
+		{
+			"id": "s008",
+			"type": "group",
+			"label": "Preguntas de examen",
+			"x": 380,
+			"y": 40,
+			"width": 420,
+			"height": 300,
+			"color": "2"
+		},
+		{
+			"id": "s001",
+			"type": "text",
+			"text": "# Tema\nArrastra una nota aquí o cambia esta tarjeta por una.",
+			"x": -200,
+			"y": -140,
+			"width": 400,
+			"height": 280,
+			"color": "6"
+		},
+		{
+			"id": "s002",
+			"type": "text",
+			"text": "## Subtema",
+			"x": -620,
+			"y": -380,
+			"width": 320,
+			"height": 120,
+			"color": "5"
+		},
+		{
+			"id": "s003",
+			"type": "text",
+			"text": "## Subtema",
+			"x": 300,
+			"y": -380,
+			"width": 320,
+			"height": 120,
+			"color": "5"
+		},
+		{
+			"id": "s004",
+			"type": "text",
+			"text": "## Subtema",
+			"x": -160,
+			"y": 260,
+			"width": 320,
+			"height": 120,
+			"color": "5"
+		},
+		{
+			"id": "s009",
+			"type": "text",
+			"text": "Pregunta",
+			"x": 400,
+			"y": 100,
+			"width": 380,
+			"height": 90
+		},
+		{
+			"id": "s010",
+			"type": "text",
+			"text": "Pregunta",
+			"x": 400,
+			"y": 210,
+			"width": 380,
+			"height": 90
+		}
+	],
+	"edges": [
+		{
+			"id": "s005",
+			"fromNode": "s002",
+			"fromSide": "right",
+			"toNode": "s001",
+			"toSide": "left"
+		},
+		{
+			"id": "s006",
+			"fromNode": "s003",
+			"fromSide": "left",
+			"toNode": "s001",
+			"toSide": "right"
+		},
+		{
+			"id": "s007",
+			"fromNode": "s004",
+			"fromSide": "top",
+			"toNode": "s001",
+			"toSide": "bottom"
+		}
+	]
+}

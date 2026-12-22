@@ -1,0 +1,11 @@
+{
+  "data_version": 2,
+  "templates_folder": "Templates",
+  "trigger_on_file_creation_mode": "folder",
+  "auto_jump_to_cursor": true,
+  "folder_templates": [
+    { "folder": "Daily", "template": "Templates/02 Daily note.md" },
+    { "folder": "Weekly", "template": "Templates/03 Weekly note.md" },
+    { "folder": "Meetings", "template": "Templates/06 Meeting.md" }
+  ]
+}

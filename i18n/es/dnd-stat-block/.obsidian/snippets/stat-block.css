@@ -1,0 +1,50 @@
+/* Classic look for [!statblock] callouts. Works in light and dark themes. */
+.callout[data-callout="statblock"] {
+  --callout-color: 122, 32, 13;
+  --callout-icon: lucide-swords;
+  --sb-ink: #2b1d14;
+  --sb-red: #7a200d;
+  background: #fdf1dc;
+  color: var(--sb-ink);
+  border: 1px solid #d9c49a;
+  border-top: 4px solid #c9a227;
+  border-bottom: 4px solid #c9a227;
+  border-radius: 2px;
+  padding: 14px 18px;
+  max-width: 640px;
+  mix-blend-mode: normal;
+}
+.callout[data-callout="statblock"] .callout-title {
+  color: var(--sb-red);
+  font-size: 1.5em;
+  font-variant: small-caps;
+  font-weight: 700;
+  padding-bottom: 0;
+}
+.callout[data-callout="statblock"] .callout-icon { display: none; }
+.callout[data-callout="statblock"] .callout-content { color: var(--sb-ink); font-size: 0.95em; }
+.callout[data-callout="statblock"] .callout-content p { margin: 0.35em 0; }
+.callout[data-callout="statblock"] :is(strong, em) { color: inherit; }
+.callout[data-callout="statblock"] hr {
+  border: none;
+  height: 3px;
+  margin: 0.6em 0;
+  background: linear-gradient(to right, var(--sb-red), rgba(122, 32, 13, 0));
+}
+.callout[data-callout="statblock"] h4 {
+  color: var(--sb-red);
+  font-size: 1.2em;
+  font-variant: small-caps;
+  font-weight: 600;
+  border-bottom: 1px solid var(--sb-red);
+  margin: 0.9em 0 0.4em;
+}
+.callout[data-callout="statblock"] table { width: 100%; margin: 0; background: transparent; }
+.callout[data-callout="statblock"] :is(th, td) {
+  border: none !important;
+  background: transparent !important;
+  color: var(--sb-red);
+  text-align: center;
+  padding: 2px 4px;
+}
+.callout[data-callout="statblock"] th { font-weight: 700; }

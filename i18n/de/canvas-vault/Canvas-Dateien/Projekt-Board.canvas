@@ -1,0 +1,101 @@
+{
+	"nodes": [
+		{
+			"id": "b003",
+			"type": "group",
+			"label": "Erledigt",
+			"x": 800,
+			"y": 0,
+			"width": 360,
+			"height": 680,
+			"color": "4"
+		},
+		{
+			"id": "b002",
+			"type": "group",
+			"label": "In Arbeit",
+			"x": 400,
+			"y": 0,
+			"width": 360,
+			"height": 680,
+			"color": "3"
+		},
+		{
+			"id": "b001",
+			"type": "group",
+			"label": "Zu erledigen",
+			"x": 0,
+			"y": 0,
+			"width": 360,
+			"height": 680
+		},
+		{
+			"id": "b004",
+			"type": "text",
+			"text": "**Texte für die Startseite schreiben**\nZuerst in [[Website-Relaunch]] entwerfen.",
+			"x": 20,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "b005",
+			"type": "text",
+			"text": "**Kundenlogos sammeln**\nVor der Nutzung um Erlaubnis bitten.",
+			"x": 20,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "b006",
+			"type": "text",
+			"text": "**Analytics einrichten**",
+			"x": 20,
+			"y": 340,
+			"width": 320,
+			"height": 70
+		},
+		{
+			"id": "b007",
+			"type": "text",
+			"text": "**Neue Navigation entwerfen**\nDrei Varianten, am Donnerstag eine auswählen.",
+			"x": 420,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "3"
+		},
+		{
+			"id": "b008",
+			"type": "file",
+			"file": "Projekte/Website-Relaunch.md",
+			"x": 420,
+			"y": 200,
+			"width": 320,
+			"height": 280,
+			"color": "3"
+		},
+		{
+			"id": "b009",
+			"type": "text",
+			"text": "**Sitemap abstimmen**\nIm Kickoff-Termin freigegeben.",
+			"x": 820,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "b010",
+			"type": "text",
+			"text": "**Schriften auswählen**",
+			"x": 820,
+			"y": 200,
+			"width": 320,
+			"height": 70
+		}
+	],
+	"edges": []
+}

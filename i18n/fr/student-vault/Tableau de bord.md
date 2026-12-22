@@ -7,12 +7,12 @@ tags: [dashboard]
 
 Construit par Dataview à partir du frontmatter de chaque note. Tout ce qui a une date `due` apparaît ci-dessous automatiquement — rien ici n'est maintenu à la main.
 
-## Échéances à venir
+## Échéances en cours
 
 ```dataview
 TABLE course AS "Matière", type AS "Type", due AS "Échéance"
 FROM "Printemps 2026"
-WHERE due AND due >= date(today)
+WHERE due AND !done
 SORT due ASC
 ```
 
@@ -42,5 +42,6 @@ FROM "Printemps 2026"
 SORT course ASC, due ASC
 ```
 
-> [!note] Tableaux vides ?
-> Dataview n'est pas encore activé — voir [[Commencez ici]] pour la configuration. Les éléments en retard disparaissent d'eux-mêmes du tableau des échéances ; le tableau par matière en bas continue de tout montrer.
+> [!note] À propos des dates
+> Le tableau des échéances garde chaque note qui a une date `due` jusqu'à ce que vous cochiez `done` dans ses propriétés. Les notes d'exemple datent du printemps 2026, leurs dates sont donc passées : changez-les, ou supprimez ces notes quand vous ajoutez les vôtres.
+> Si tous les tableaux sont vides, Dataview n'est pas encore activé : voir [[Commencez ici]].

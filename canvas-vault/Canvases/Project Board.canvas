@@ -1,0 +1,101 @@
+{
+	"nodes": [
+		{
+			"id": "b003",
+			"type": "group",
+			"label": "Done",
+			"x": 800,
+			"y": 0,
+			"width": 360,
+			"height": 680,
+			"color": "4"
+		},
+		{
+			"id": "b002",
+			"type": "group",
+			"label": "Doing",
+			"x": 400,
+			"y": 0,
+			"width": 360,
+			"height": 680,
+			"color": "3"
+		},
+		{
+			"id": "b001",
+			"type": "group",
+			"label": "To do",
+			"x": 0,
+			"y": 0,
+			"width": 360,
+			"height": 680
+		},
+		{
+			"id": "b004",
+			"type": "text",
+			"text": "**Write the homepage copy**\nDraft in [[Website redesign]] first.",
+			"x": 20,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "b005",
+			"type": "text",
+			"text": "**Collect client logos**\nAsk for permission before using them.",
+			"x": 20,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "b006",
+			"type": "text",
+			"text": "**Set up analytics**",
+			"x": 20,
+			"y": 340,
+			"width": 320,
+			"height": 70
+		},
+		{
+			"id": "b007",
+			"type": "text",
+			"text": "**Design the new navigation**\nThree options, pick one on Thursday.",
+			"x": 420,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "3"
+		},
+		{
+			"id": "b008",
+			"type": "file",
+			"file": "Projects/Website redesign.md",
+			"x": 420,
+			"y": 200,
+			"width": 320,
+			"height": 280,
+			"color": "3"
+		},
+		{
+			"id": "b009",
+			"type": "text",
+			"text": "**Agree the sitemap**\nSigned off in the kickoff call.",
+			"x": 820,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "b010",
+			"type": "text",
+			"text": "**Choose fonts**",
+			"x": 820,
+			"y": 200,
+			"width": 320,
+			"height": 70
+		}
+	],
+	"edges": []
+}

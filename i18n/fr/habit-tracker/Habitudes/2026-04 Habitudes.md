@@ -44,7 +44,7 @@ Notez `✓` quand c'est tenu, `·` quand c'est manqué. Les totaux se remplissen
 
 ## Bilan du mois
 
-Premier mois complet de suivi. La forme saute aux yeux dans la grille : le rush du projet (du 13 au 17) a emporté le coucher et le journal en même temps, et le zéro sucre meurt le week-end — tous les samedis, et tous les dimanches sauf le 19. La marche a survécu à tout, elle reste donc l'habitude d'ancrage. Je ne cours pas après les mois parfaits ; je cours après les mois honnêtes.
+Premier mois complet de suivi. La forme saute aux yeux dans la grille : le rush du projet (du 13 au 17) a emporté le coucher toute la semaine et le journal les quatre premiers jours, et le zéro sucre meurt le week-end — tous les samedis, et tous les dimanches sauf le 19. La marche et la lecture ont le mieux tenu, 24 jours sur 30, et la marche reste l'habitude d'ancrage. Je ne cours pas après les mois parfaits ; je cours après les mois honnêtes.
 
 > [!note]
 > Le détail jour par jour vit dans `Habitudes/Journal quotidien` (une petite note par jour) — c'est ce que lit le [[Tableau de bord des habitudes]]. Ce tableau est la vue lisible des mêmes données.

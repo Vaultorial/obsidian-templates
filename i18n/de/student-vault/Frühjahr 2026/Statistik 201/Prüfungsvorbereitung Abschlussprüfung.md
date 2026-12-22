@@ -3,6 +3,7 @@ course: Statistik 201
 type: exam
 topic: Abschluss (deskriptive Statistik, Wahrscheinlichkeit, Verteilungen)
 due: 2026-05-18
+done: false
 tags: [exam, statistik]
 ---
 

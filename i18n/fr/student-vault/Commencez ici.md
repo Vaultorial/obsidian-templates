@@ -16,7 +16,7 @@ Les notes d'exemple sont délibérément remplies de matière correcte et géné
 2. Ouvrez le [[Tableau de bord]] et confirmez que les tableaux des échéances et des examens s'affichent.
 3. Créez un dossier de matière pour l'une de vos vraies matières dans `Printemps 2026/` (ou un nouveau dossier de semestre : ajoutez-le alors à la ligne `FROM` de chaque requête du [[Tableau de bord]], par exemple `FROM "Printemps 2026" or "Automne 2026"`).
 4. Prenez votre prochain cours dans une copie de `Modèles/Note de cours.md` (plugin natif Modèles, déjà configuré). Mettez une date `due` sur tout ce qui a une échéance et cela apparaît sur le tableau de bord.
-5. Optionnel : installez **Calendar** pour une vue mensuelle à côté de vos notes quotidiennes.
+5. Optionnel : installez **Calendar** pour voir vos notes quotidiennes par mois. Elles sont désactivées dans ce vault : activez-les d'abord dans Paramètres → Modules principaux → Notes quotidiennes.
 
 ## Les types de notes
 

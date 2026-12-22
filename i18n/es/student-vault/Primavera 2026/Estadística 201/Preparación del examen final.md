@@ -3,6 +3,7 @@ course: Estadística 201
 type: exam
 topic: Final (estadística descriptiva, probabilidad, distribuciones)
 due: 2026-05-18
+done: false
 tags: [exam, estadistica]
 ---
 

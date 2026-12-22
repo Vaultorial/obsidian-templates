@@ -1,15 +1,16 @@
 ---
 course: Biologie 101
 type: exam
-topic: Mi-session (cellules, génétique, photosynthèse)
+topic: Mi-session (cellules, génétique, respiration cellulaire)
 due: 2026-03-16
+done: false
 tags: [exam, biologie]
 ---
 
 # Préparation de l'examen de mi-session
 
 **Date de l'examen :** 2026-03-16 (sur le [[Tableau de bord]] via le champ `due`).
-**Couvre :** cours 1–5, focus sur cellules, génétique et énergie.
+**Couvre :** cours 1–3, focus sur cellules, génétique et énergie.
 
 ## Liste de contrôle des sujets
 
@@ -19,7 +20,7 @@ tags: [exam, biologie]
 - [x] Structure de l'ADN et appariement des bases ([[Cours 02 - ADN et gènes]])
 - [ ] Transcription vs. traduction — ce qui se passe où
 - [ ] Flux ADN → ARN → protéine, expliqué à voix haute
-- [ ] Aperçu de la photosynthèse — entrées, sorties, deux étapes
+- [ ] Respiration cellulaire — entrées, sorties et lieu de chaque étape ([[Cours 03 - La respiration cellulaire]])
 
 ## Comment je révise ça
 

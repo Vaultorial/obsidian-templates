@@ -13,7 +13,7 @@ Every note carries an `Up:` line pointing to its MOC, so you can always climb ba
 ## First steps
 
 1. Open [[Home MOC]], pick a topic, and follow it down to a note. Notice the path: home → MOC → note → sibling notes.
-2. Open the graph view. Three clusters around three hubs — that is the method, visible.
+2. Open the graph view. The three topic MOCs are the big nodes, and the cross-links between notes tie them together — that is the method, visible.
 3. Add a note of your own to whichever topic is closest, give it an `Up:` link, and add it to that MOC with a phrase of context.
 4. When some new topic accumulates seven to ten loose notes, create its MOC from [[MOC Template]] and add it to [[Home MOC]].
 

@@ -14,7 +14,7 @@ zettelkasten-starter-vault/
 └── Vorlagen/          ← Vorlagen für flüchtige, Literatur- und permanente Notizen
 ```
 
-Permanente Notizen heißen `YYYYMMDDHHMM Titel.md` (zum Beispiel `202605141030 Notizen in eigenen Worten schreiben.md`). Die ID macht jede Notiz eindeutig adressierbar und hält Dateinamen stabil, auch wenn Titel sich weiterentwickeln.
+Permanente Notizen heißen `YYYYMMDDHHMM Titel.md` (zum Beispiel `202605141030 Notizen in eigenen Worten schreiben.md`). Die ID macht jede Notiz einmalig, und du erkennst sie auch dann wieder, wenn sich ihr Titel ändert.
 
 ## Installation
 
@@ -26,7 +26,7 @@ Permanente Notizen heißen `YYYYMMDDHHMM Titel.md` (zum Beispiel `202605141030 N
 ## Plugins
 
 - **Erforderlich:** keine — der Vault funktioniert ab Werk mit Core-Plugins.
-- **Optional:** Templater — https://obsidian.md/plugins?id=templater-obsidian — füllt die `YYYYMMDDHHMM`-ID und die Daten in den Vorlagen selbst aus. Ohne es die ID von Hand tippen.
+- **Optional:** Templater — https://obsidian.md/plugins?id=templater-obsidian — füllt die `YYYYMMDDHHMM`-ID und das Datum in der Vorlage für permanente Notizen aus. Ohne Templater trägst du beides von Hand ein.
 
 ## Lizenz
 

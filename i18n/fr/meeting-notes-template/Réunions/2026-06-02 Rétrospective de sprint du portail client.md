@@ -12,7 +12,7 @@ attendees:
 
 ## Ce qui a bien marché
 
-- Le jeu de sinistres synthétiques a rendu la démo crédible ; Helen a demandé s'il s'agissait de données de production.
+- Faire la démo avec des sinistres synthétiques au lieu d'attendre a gardé le rythme du sprint, même si Helen a remarqué qu'ils n'étaient pas réels.
 - Priya a coprésenté et a répondu à toutes les questions sur la chronologie.
 
 ## Ce qui n'a pas marché

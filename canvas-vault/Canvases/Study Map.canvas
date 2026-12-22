@@ -1,0 +1,121 @@
+{
+	"nodes": [
+		{
+			"id": "s010",
+			"type": "group",
+			"label": "Exam questions",
+			"x": 960,
+			"y": -520,
+			"width": 460,
+			"height": 380,
+			"color": "2"
+		},
+		{
+			"id": "s001",
+			"type": "file",
+			"file": "Notes/Photosynthesis.md",
+			"x": -230,
+			"y": -200,
+			"width": 460,
+			"height": 420,
+			"color": "6"
+		},
+		{
+			"id": "s002",
+			"type": "file",
+			"file": "Notes/Light-dependent reactions.md",
+			"x": -820,
+			"y": -520,
+			"width": 420,
+			"height": 320,
+			"color": "5"
+		},
+		{
+			"id": "s003",
+			"type": "file",
+			"file": "Notes/Calvin cycle.md",
+			"x": 400,
+			"y": -520,
+			"width": 420,
+			"height": 320,
+			"color": "5"
+		},
+		{
+			"id": "s004",
+			"type": "file",
+			"file": "Notes/Chloroplast.md",
+			"x": -210,
+			"y": 380,
+			"width": 420,
+			"height": 280,
+			"color": "4"
+		},
+		{
+			"id": "s011",
+			"type": "text",
+			"text": "Where in the chloroplast does each stage take place?",
+			"x": 980,
+			"y": -460,
+			"width": 420,
+			"height": 90
+		},
+		{
+			"id": "s012",
+			"type": "text",
+			"text": "What do the light-dependent reactions pass to the Calvin cycle?",
+			"x": 980,
+			"y": -355,
+			"width": 420,
+			"height": 90
+		},
+		{
+			"id": "s013",
+			"type": "text",
+			"text": "Why does the Calvin cycle stop in the dark after a while?",
+			"x": 980,
+			"y": -250,
+			"width": 420,
+			"height": 90
+		}
+	],
+	"edges": [
+		{
+			"id": "s005",
+			"fromNode": "s002",
+			"fromSide": "right",
+			"toNode": "s001",
+			"toSide": "left"
+		},
+		{
+			"id": "s006",
+			"fromNode": "s003",
+			"fromSide": "left",
+			"toNode": "s001",
+			"toSide": "right"
+		},
+		{
+			"id": "s007",
+			"fromNode": "s002",
+			"fromSide": "bottom",
+			"toNode": "s004",
+			"toSide": "left",
+			"label": "happen in"
+		},
+		{
+			"id": "s008",
+			"fromNode": "s002",
+			"fromSide": "top",
+			"toNode": "s003",
+			"toSide": "top",
+			"label": "feed ATP and NADPH to"
+		},
+		{
+			"id": "s009",
+			"fromNode": "s003",
+			"fromSide": "bottom",
+			"toNode": "s004",
+			"toSide": "right",
+			"label": "happens in"
+		}
+	]
+}

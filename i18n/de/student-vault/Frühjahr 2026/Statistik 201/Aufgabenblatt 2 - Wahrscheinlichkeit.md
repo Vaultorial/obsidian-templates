@@ -3,6 +3,7 @@ course: Statistik 201
 type: assignment
 topic: Aufgabenblatt Wahrscheinlichkeit
 due: 2026-02-25
+done: false
 tags: [assignment, statistik]
 ---
 

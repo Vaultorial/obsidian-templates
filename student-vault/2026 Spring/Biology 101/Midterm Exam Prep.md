@@ -1,15 +1,16 @@
 ---
 course: Biology 101
 type: exam
-topic: Midterm (cells, genetics, photosynthesis)
+topic: Midterm (cells, genetics, cellular respiration)
 due: 2026-03-16
+done: false
 tags: [exam, biology]
 ---
 
 # Midterm Exam Prep
 
 **Exam date:** 2026-03-16 (on the [[Dashboard]] via the `due` field).
-**Covers:** lectures 1–5, focus on cells, genetics and energy.
+**Covers:** lectures 1–3, focus on cells, genetics and energy.
 
 ## Topic checklist
 
@@ -19,7 +20,7 @@ tags: [exam, biology]
 - [x] DNA structure and base pairing ([[Lecture 02 - DNA and Genes]])
 - [ ] Transcription vs. translation — what happens where
 - [ ] DNA → RNA → protein flow, explained out loud
-- [ ] Photosynthesis overview — inputs, outputs, two stages
+- [ ] Cellular respiration — inputs, outputs, where each stage happens ([[Lecture 03 - Cellular Respiration]])
 
 ## How I'm studying this
 

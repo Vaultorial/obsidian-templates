@@ -7,12 +7,12 @@ tags: [dashboard]
 
 Built by Dataview from the frontmatter of every note. Anything with a `due` date appears below automatically — nothing here is maintained by hand.
 
-## Upcoming deadlines
+## Open deadlines
 
 ```dataview
 TABLE course AS "Course", type AS "Type", due AS "Due"
 FROM "2026 Spring"
-WHERE due AND due >= date(today)
+WHERE due AND !done
 SORT due ASC
 ```
 
@@ -42,5 +42,6 @@ FROM "2026 Spring"
 SORT course ASC, due ASC
 ```
 
-> [!note] Tables empty?
-> Dataview is not enabled yet — see [[Start Here]] for setup. Past-due items drop off the deadlines table on their own; the per-course table at the bottom keeps showing everything.
+> [!note] About the dates
+> The deadlines table keeps every note with a `due` date until you tick `done` in its properties. The sample notes are from spring 2026, so their dates have passed: change them, or delete those notes once you add your own.
+> If every table is empty, Dataview is not enabled yet. See [[Start Here]] for setup.

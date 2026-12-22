@@ -12,9 +12,9 @@ attendees:
 
 ## Ayer
 
-- Sarah: reordenó el backlog para que la API de subida llegue antes que la interfaz de subida.
+- Sarah: confirmó con Marcus que la API de subida llega antes que la interfaz de subida.
 - Priya: integrado el componente de cronología del estado del siniestro.
-- Marcus: el generador de siniestros sintéticos produce 200 siniestros con historiales de eventos realistas.
+- Marcus: cargado el primer lote de 200 siniestros sintéticos, todos con el mismo historial de eventos.
 
 ## Hoy
 

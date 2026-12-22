@@ -12,7 +12,7 @@ attendees:
 
 ## What went well
 
-- The synthetic claims set made the demo feel real; Helen asked whether it was production data.
+- Demoing on synthetic claims instead of waiting kept the sprint moving, even if Helen noticed they were not real.
 - Priya co-presented and handled every question on the timeline.
 
 ## What did not

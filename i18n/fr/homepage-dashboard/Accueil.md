@@ -23,6 +23,8 @@ SORT due ASC
 
 ## À venir (7 prochains jours)
 
+Vide quand rien n'arrive à échéance cette semaine. Les tâches d'exemple datent de juin 2026 : pour l'instant, elles sont toutes en retard, sous **Aujourd'hui**.
+
 ```dataview
 TASK
 FROM "Projets" OR "Domaines"

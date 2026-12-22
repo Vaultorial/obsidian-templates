@@ -33,7 +33,7 @@ Obligatorios: ninguno — las cuadrículas mensuales son tablas Markdown normale
 
 Opcionales:
 
-- **Dataview** — alimenta el Panel de hábitos (las rachas necesitan su ajuste de *consultas JavaScript* activado). https://obsidian.md/plugins?id=dataview
+- **Dataview** — alimenta el Panel de hábitos (las rachas necesitan su ajuste *Enable JavaScript queries* activado). https://obsidian.md/plugins?id=dataview
 
 ## Licencia
 

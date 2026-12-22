@@ -1,0 +1,11 @@
+{
+  "types": {
+    "date": "date",
+    "created": "datetime",
+    "start": "date",
+    "end": "date",
+    "rating": "number",
+    "attendees": "multitext",
+    "session": "number"
+  }
+}

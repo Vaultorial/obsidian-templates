@@ -4,6 +4,7 @@ type: reading
 source: "Libro de texto del curso, Capítulo 5: Introducción a la probabilidad"
 topic: Fundamentos de la probabilidad
 due: 2026-02-16
+done: false
 tags: [reading, estadistica]
 ---
 

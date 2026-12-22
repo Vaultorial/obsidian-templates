@@ -4,6 +4,7 @@ type: reading
 source: "Course textbook, Chapter 5: Introduction to Probability"
 topic: Probability foundations
 due: 2026-02-16
+done: false
 tags: [reading, statistics]
 ---
 

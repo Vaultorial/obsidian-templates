@@ -17,7 +17,7 @@ cornell-notes-template/
 
 Cada nota usa tres callouts — `[!cue]`, `[!notes]`, `[!summary]` — y el snippet `cornell.css` los dispone como la página Cornell clásica: columna de pistas flotada (32 %), apuntes al lado, resumen despejado debajo, plegándose a bloques apilados en ventanas estrechas. El snippet viene preactivado vía `appearance.json`; se puede alternar en Preferencias → Apariencia → Fragmentos de CSS.
 
-La variante de apuntes de clase añade el frontmatter `course`, `professor` y `date` para que los apuntes sigan siendo ordenables y buscables por asignatura.
+La variante de apuntes de clase añade `course` y `professor` al frontmatter para que los apuntes sigan siendo ordenables y buscables por asignatura.
 
 ## Instalación
 

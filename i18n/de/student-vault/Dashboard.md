@@ -7,12 +7,12 @@ tags: [dashboard]
 
 Von Dataview aus dem Frontmatter jeder Notiz gebaut. Alles mit einem `due`-Datum erscheint unten automatisch — nichts hier wird von Hand gepflegt.
 
-## Anstehende Fristen
+## Offene Fristen
 
 ```dataview
 TABLE course AS "Kurs", type AS "Typ", due AS "Fällig"
 FROM "Frühjahr 2026"
-WHERE due AND due >= date(today)
+WHERE due AND !done
 SORT due ASC
 ```
 
@@ -42,5 +42,6 @@ FROM "Frühjahr 2026"
 SORT course ASC, due ASC
 ```
 
-> [!note] Tabellen leer?
-> Dataview ist noch nicht aktiviert — siehe [[Hier starten]] für die Einrichtung. Überfällige Einträge fallen von selbst aus der Fristentabelle; die Pro-Kurs-Tabelle unten zeigt weiterhin alles.
+> [!note] Zu den Daten
+> Die Fristentabelle behält jede Notiz mit `due`-Datum, bis du in ihren Eigenschaften `done` abhakst. Die Beispielnotizen stammen aus dem Frühjahr 2026, ihre Termine sind also vorbei: Ändere sie oder lösch die Notizen, sobald du eigene anlegst.
+> Sind alle Tabellen leer, ist Dataview noch nicht aktiviert: siehe [[Hier starten]].

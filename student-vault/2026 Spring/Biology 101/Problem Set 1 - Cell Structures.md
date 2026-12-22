@@ -3,6 +3,7 @@ course: Biology 101
 type: assignment
 topic: Cell structures worksheet
 due: 2026-02-13
+done: false
 tags: [assignment, biology]
 ---
 

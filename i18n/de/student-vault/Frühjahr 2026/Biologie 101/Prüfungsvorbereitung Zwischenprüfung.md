@@ -1,15 +1,16 @@
 ---
 course: Biologie 101
 type: exam
-topic: Zwischenprüfung (Zellen, Genetik, Photosynthese)
+topic: Zwischenprüfung (Zellen, Genetik, Zellatmung)
 due: 2026-03-16
+done: false
 tags: [exam, biologie]
 ---
 
 # Prüfungsvorbereitung Zwischenprüfung
 
 **Prüfungsdatum:** 2026-03-16 (im [[Dashboard]] über das Feld `due`).
-**Deckt ab:** Vorlesungen 1–5, Fokus auf Zellen, Genetik und Energie.
+**Deckt ab:** Vorlesungen 1–3, Fokus auf Zellen, Genetik und Energie.
 
 ## Themen-Checkliste
 
@@ -19,7 +20,7 @@ tags: [exam, biologie]
 - [x] DNA-Struktur und Basenpaarung ([[Vorlesung 02 - DNA und Gene]])
 - [ ] Transkription vs. Translation — was wo passiert
 - [ ] Fluss DNA → RNA → Protein, laut erklärt
-- [ ] Photosynthese-Überblick — Eingänge, Ausgänge, zwei Phasen
+- [ ] Zellatmung — Eingänge, Ausgänge und wo jede Phase abläuft ([[Vorlesung 03 - Zellatmung]])
 
 ## Wie ich das lerne
 

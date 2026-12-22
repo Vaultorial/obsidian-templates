@@ -4,7 +4,7 @@ Bienvenue. Ce vault est un système de notes de réunion pour Obsidian : cinq mo
 
 ## Comment le vault est organisé
 
-- `Modèles/` — le produit. [[Réunion d'équipe]], [[1-on-1]], [[Appel client]], [[Daily standup]] et [[Rétrospective]], chacun avec un frontmatter structuré (`type`, `date`, `project`, `attendees`) et les mêmes quatre sections : ordre du jour, notes, décisions, actions.
+- `Modèles/` — le produit. [[Réunion d'équipe]], [[1-on-1]], [[Appel client]], [[Daily standup]] et [[Rétrospective]], chacun avec un frontmatter structuré (`type`, `date`, `project`, `attendees`). Les trois premiers partagent quatre sections (ordre du jour, notes, décisions, actions) ; le standup et la rétrospective ont les leurs.
 - `Réunions/` — une note par réunion, nommée `YYYY-MM-DD Sujet`. Les exemples suivent un projet de conseil (la construction d'un portail client pour un assureur) à travers un lancement, un 1-on-1, un appel client, un daily standup, une revue de sprint et une rétrospective.
 - [[Tableau de bord des réunions]] — rollups Dataview : réunions récentes, réunions par type, par projet et toutes les actions ouvertes en un seul endroit.
 
@@ -12,7 +12,7 @@ Bienvenue. Ce vault est un système de notes de réunion pour Obsidian : cinq mo
 
 - `type` vaut l'un de : `reunion-equipe`, `one-on-one`, `appel-client`, `standup`, `retrospective`. En minuscules, avec tiret, exact.
 - `project` est une courte étiquette en texte brut (« Portail client »). Utilisez la même orthographe dans toutes les réunions — le tableau de bord regroupe par elle.
-- Les actions s'écrivent au format du plugin Tasks : `- [ ] Responsable — ce qu'il fera 📅 2026-06-15`. Ce vault n'a besoin que de la partie case (Dataview la lit), mais la syntaxe de date signifie que vous pouvez déposer ces lignes dans un vault GTD avec le plugin Tasks — comme notre vault de tâches GTD — et elles seront récupérées comme tâches planifiées sans changement.
+- Les actions s'écrivent au format du plugin Tasks : `- [ ] Responsable — ce qu'il fera 📅 2026-06-15`. Ce vault n'a besoin que de la partie case (Dataview la lit), mais la syntaxe de date signifie que vous pouvez déposer ces lignes dans un vault GTD avec le plugin Tasks — comme notre vault de tâches GTD — et elles seront récupérées telles quelles comme tâches avec une date d'échéance.
 - Les décisions ont leur propre section. Six mois plus tard, personne ne relit les notes ; on cherche ce qui a été décidé.
 
 ## Plugins à activer

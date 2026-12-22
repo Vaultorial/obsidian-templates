@@ -4,6 +4,7 @@ type: reading
 source: "Course textbook, Chapter 4: Genetics Basics"
 topic: Inheritance basics
 due: 2026-03-09
+done: false
 tags: [reading, biology]
 ---
 

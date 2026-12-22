@@ -23,5 +23,5 @@ Ascendida desde [[Tablero de proyecto]] para guardar el borrador. Actualmente en
 ## Lista de control de revisión
 
 - [x] Recortar el primer párrafo en un tercio
-- [x] Verificar que los tres enlaces a entradas funcionan en staging
+- [ ] Comprobar los tres enlaces cuando las entradas estén terminadas
 - [ ] Leerlo en voz alta una vez y publicar

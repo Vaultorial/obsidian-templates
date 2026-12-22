@@ -1,0 +1,73 @@
+filters:
+  and:
+    - file.inFolder("Tareas")
+    - type == "task"
+properties:
+  file.name:
+    displayName: "Título"
+  note.project:
+    displayName: "Proyecto"
+  note.due:
+    displayName: "Fecha límite"
+  note.priority:
+    displayName: "Prioridad"
+  note.estimate:
+    displayName: "Horas"
+  note.done:
+    displayName: "Hecha"
+views:
+  - type: table
+    name: "Tareas abiertas"
+    filters:
+      and:
+        - done != true
+    groupBy:
+      property: project
+      direction: ASC
+    order:
+      - file.name
+      - due
+      - priority
+      - estimate
+    sort:
+      - property: due
+        direction: ASC
+    summaries:
+      estimate: Sum
+  - type: table
+    name: "Próximos 7 días"
+    filters:
+      and:
+        - done != true
+        - due <= today() + "7d"
+        - due >= today()
+    order:
+      - file.name
+      - project
+      - due
+      - priority
+    sort:
+      - property: due
+        direction: ASC
+  - type: table
+    name: "Vencidas"
+    filters:
+      and:
+        - done != true
+        - due < today()
+    order:
+      - file.name
+      - project
+      - due
+      - priority
+    sort:
+      - property: due
+        direction: ASC
+  - type: list
+    name: "Hechas"
+    filters:
+      and:
+        - done == true
+    order:
+      - file.name
+      - project

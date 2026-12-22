@@ -8,7 +8,7 @@ Reads the small per-day notes in `Habits/Daily Log` (each one carries the five h
 
 ## Current streaks
 
-Consecutive days per habit, counting backwards from the most recent logged day. Requires *JavaScript queries* to be enabled in Dataview's settings; if you prefer to keep JS off, just delete this block — everything below it is plain Dataview.
+Consecutive days per habit, counting backwards from the most recent logged day. Requires *Enable JavaScript queries* to be switched on in Dataview's settings; if you prefer to keep JS off, just delete this block — everything below it is plain Dataview.
 
 ```dataviewjs
 const habits = [

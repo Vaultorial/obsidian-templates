@@ -6,6 +6,9 @@ type: dashboard
 
 Ouvrez cette note en mode lecture. Chaque section est une requête en direct sur tout le vault — les tâches restent dans leurs notes de projet et leurs listes, et surgissent ici automatiquement. Les vues reflètent le jour où vous ouvrez le vault.
 
+> [!note] Les tâches d'exemple datent de juin 2026
+> C'est pourquoi elles apparaissent dans **En retard**. **À échéance aujourd'hui** et **À venir** se remplissent dès que vous ajoutez des tâches avec vos dates.
+
 ## À échéance aujourd'hui
 
 ```tasks
@@ -42,6 +45,7 @@ limit 10
 ```tasks
 not done
 tags include #contexte/maison
+path does not include Modèles
 sort by priority
 ```
 
@@ -50,6 +54,7 @@ sort by priority
 ```tasks
 not done
 tags include #contexte/ordinateur
+path does not include Modèles
 sort by priority
 ```
 
@@ -58,6 +63,7 @@ sort by priority
 ```tasks
 not done
 tags include #contexte/courses
+path does not include Modèles
 sort by priority
 ```
 

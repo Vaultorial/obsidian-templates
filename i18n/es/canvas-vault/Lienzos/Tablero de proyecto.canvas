@@ -1,0 +1,101 @@
+{
+	"nodes": [
+		{
+			"id": "b003",
+			"type": "group",
+			"label": "Hecho",
+			"x": 800,
+			"y": 0,
+			"width": 360,
+			"height": 680,
+			"color": "4"
+		},
+		{
+			"id": "b002",
+			"type": "group",
+			"label": "En curso",
+			"x": 400,
+			"y": 0,
+			"width": 360,
+			"height": 680,
+			"color": "3"
+		},
+		{
+			"id": "b001",
+			"type": "group",
+			"label": "Por hacer",
+			"x": 0,
+			"y": 0,
+			"width": 360,
+			"height": 680
+		},
+		{
+			"id": "b004",
+			"type": "text",
+			"text": "**Escribir los textos de la portada**\nPrimero el borrador en [[Rediseño de la web]].",
+			"x": 20,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "b005",
+			"type": "text",
+			"text": "**Reunir los logos de clientes**\nPedir permiso antes de usarlos.",
+			"x": 20,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "b006",
+			"type": "text",
+			"text": "**Configurar la analítica**",
+			"x": 20,
+			"y": 340,
+			"width": 320,
+			"height": 70
+		},
+		{
+			"id": "b007",
+			"type": "text",
+			"text": "**Diseñar la nueva navegación**\nTres opciones, elegir una el jueves.",
+			"x": 420,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "3"
+		},
+		{
+			"id": "b008",
+			"type": "file",
+			"file": "Proyectos/Rediseño de la web.md",
+			"x": 420,
+			"y": 200,
+			"width": 320,
+			"height": 280,
+			"color": "3"
+		},
+		{
+			"id": "b009",
+			"type": "text",
+			"text": "**Cerrar el mapa del sitio**\nAprobado en la reunión de arranque.",
+			"x": 820,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "b010",
+			"type": "text",
+			"text": "**Elegir las tipografías**",
+			"x": 820,
+			"y": 200,
+			"width": 320,
+			"height": 70
+		}
+	],
+	"edges": []
+}

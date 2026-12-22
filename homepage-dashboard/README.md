@@ -21,7 +21,7 @@ homepage-dashboard/
 3. Trust the vault when prompted (it ships with plain JSON settings only).
 4. Open `Start Here.md`, then `Home (simple)` — it works immediately. Install the plugins below to bring `Home` alive.
 
-To use it inside an existing vault, copy `Home.md` and `Home (simple).md` in and adjust the folder names inside the queries (`FROM "Projects" OR "Areas"`) to match your structure.
+To use it inside an existing vault, copy `Home.md` and `Home (simple).md` in and adjust the folder names inside the queries (`FROM "Projects" OR "Areas"`, and `"Notes"` in two of them) to match your structure.
 
 ## Plugins
 

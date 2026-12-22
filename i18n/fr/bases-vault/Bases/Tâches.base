@@ -1,0 +1,73 @@
+filters:
+  and:
+    - file.inFolder("Tâches")
+    - type == "task"
+properties:
+  file.name:
+    displayName: "Titre"
+  note.project:
+    displayName: "Projet"
+  note.due:
+    displayName: "Échéance"
+  note.priority:
+    displayName: "Priorité"
+  note.estimate:
+    displayName: "Heures"
+  note.done:
+    displayName: "Faite"
+views:
+  - type: table
+    name: "Tâches ouvertes"
+    filters:
+      and:
+        - done != true
+    groupBy:
+      property: project
+      direction: ASC
+    order:
+      - file.name
+      - due
+      - priority
+      - estimate
+    sort:
+      - property: due
+        direction: ASC
+    summaries:
+      estimate: Sum
+  - type: table
+    name: "7 prochains jours"
+    filters:
+      and:
+        - done != true
+        - due <= today() + "7d"
+        - due >= today()
+    order:
+      - file.name
+      - project
+      - due
+      - priority
+    sort:
+      - property: due
+        direction: ASC
+  - type: table
+    name: "En retard"
+    filters:
+      and:
+        - done != true
+        - due < today()
+    order:
+      - file.name
+      - project
+      - due
+      - priority
+    sort:
+      - property: due
+        direction: ASC
+  - type: list
+    name: "Faites"
+    filters:
+      and:
+        - done == true
+    order:
+      - file.name
+      - project

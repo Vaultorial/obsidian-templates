@@ -1,0 +1,12 @@
+{
+  "types": {
+    "session": "number",
+    "date": "date",
+    "in_game": "text",
+    "level": "number",
+    "location": "text",
+    "players": "multitext",
+    "status": "text",
+    "type": "text"
+  }
+}

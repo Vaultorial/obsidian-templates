@@ -1,0 +1,87 @@
+filters:
+  and:
+    - file.inFolder("Books")
+    - type == "book"
+formulas:
+  stars: 'if(rating, "★".repeat(rating), "")'
+  days_reading: 'if(finished && started, (finished - started).days + 1, "")'
+  pages_per_day: 'if(finished && started, (pages / ((finished - started).days + 1)).round(0), "")'
+properties:
+  file.name:
+    displayName: "Title"
+  note.author:
+    displayName: "Author"
+  note.genre:
+    displayName: "Genre"
+  note.status:
+    displayName: "Status"
+  note.pages:
+    displayName: "Pages"
+  note.started:
+    displayName: "Started"
+  note.finished:
+    displayName: "Finished"
+  formula.stars:
+    displayName: "Rating"
+  formula.days_reading:
+    displayName: "Days to read"
+  formula.pages_per_day:
+    displayName: "Pages per day"
+views:
+  - type: table
+    name: "All books"
+    order:
+      - file.name
+      - author
+      - genre
+      - status
+      - formula.stars
+      - pages
+      - finished
+    sort:
+      - property: finished
+        direction: DESC
+    summaries:
+      pages: Sum
+    columnSize:
+      file.name: 250
+      note.author: 150
+      note.genre: 120
+      note.status: 110
+      formula.stars: 100
+      note.pages: 80
+      note.finished: 130
+  - type: cards
+    name: "Shelf"
+    order:
+      - file.name
+      - author
+      - formula.stars
+    image: note.color
+    cardSize: 190
+    imageAspectRatio: 0.6
+  - type: list
+    name: "Reading now"
+    filters:
+      and:
+        - status == "reading"
+    order:
+      - file.name
+      - author
+      - started
+  - type: table
+    name: "Finished by genre"
+    filters:
+      and:
+        - status == "finished"
+    groupBy:
+      property: genre
+      direction: ASC
+    order:
+      - file.name
+      - author
+      - formula.stars
+      - formula.days_reading
+      - formula.pages_per_day
+    summaries:
+      formula.days_reading: Average

@@ -1,0 +1,11 @@
+/* Clean reading view for notes with cssclasses: manuscript */
+.manuscript .markdown-embed { border: none; padding: 0; margin: 0; }
+.manuscript .markdown-embed-title,
+.manuscript .markdown-embed-link,
+.manuscript .markdown-embed .metadata-container { display: none; }
+.manuscript .markdown-embed-content > .markdown-preview-view { padding: 0; max-height: none; }
+.manuscript .markdown-embed h1 { display: none; }
+.manuscript p { line-height: 1.75; }
+@media print {
+  .manuscript h2 { break-before: page; }
+}

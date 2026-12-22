@@ -1,0 +1,121 @@
+{
+	"nodes": [
+		{
+			"id": "s010",
+			"type": "group",
+			"label": "Questions d'examen",
+			"x": 960,
+			"y": -520,
+			"width": 460,
+			"height": 380,
+			"color": "2"
+		},
+		{
+			"id": "s001",
+			"type": "file",
+			"file": "Notes/Photosynthèse.md",
+			"x": -230,
+			"y": -200,
+			"width": 460,
+			"height": 420,
+			"color": "6"
+		},
+		{
+			"id": "s002",
+			"type": "file",
+			"file": "Notes/Phase claire.md",
+			"x": -820,
+			"y": -520,
+			"width": 420,
+			"height": 320,
+			"color": "5"
+		},
+		{
+			"id": "s003",
+			"type": "file",
+			"file": "Notes/Cycle de Calvin.md",
+			"x": 400,
+			"y": -520,
+			"width": 420,
+			"height": 320,
+			"color": "5"
+		},
+		{
+			"id": "s004",
+			"type": "file",
+			"file": "Notes/Chloroplaste.md",
+			"x": -210,
+			"y": 380,
+			"width": 420,
+			"height": 280,
+			"color": "4"
+		},
+		{
+			"id": "s011",
+			"type": "text",
+			"text": "Dans quelle partie du chloroplaste se déroule chaque phase ?",
+			"x": 980,
+			"y": -460,
+			"width": 420,
+			"height": 90
+		},
+		{
+			"id": "s012",
+			"type": "text",
+			"text": "Que transmet la phase claire au cycle de Calvin ?",
+			"x": 980,
+			"y": -355,
+			"width": 420,
+			"height": 90
+		},
+		{
+			"id": "s013",
+			"type": "text",
+			"text": "Pourquoi le cycle de Calvin s'arrête-t-il au bout d'un moment dans l'obscurité ?",
+			"x": 980,
+			"y": -250,
+			"width": 420,
+			"height": 90
+		}
+	],
+	"edges": [
+		{
+			"id": "s005",
+			"fromNode": "s002",
+			"fromSide": "right",
+			"toNode": "s001",
+			"toSide": "left"
+		},
+		{
+			"id": "s006",
+			"fromNode": "s003",
+			"fromSide": "left",
+			"toNode": "s001",
+			"toSide": "right"
+		},
+		{
+			"id": "s007",
+			"fromNode": "s002",
+			"fromSide": "bottom",
+			"toNode": "s004",
+			"toSide": "left",
+			"label": "se déroule dans"
+		},
+		{
+			"id": "s008",
+			"fromNode": "s002",
+			"fromSide": "top",
+			"toNode": "s003",
+			"toSide": "top",
+			"label": "fournit ATP et NADPH au"
+		},
+		{
+			"id": "s009",
+			"fromNode": "s003",
+			"fromSide": "bottom",
+			"toNode": "s004",
+			"toSide": "right",
+			"label": "se déroule dans"
+		}
+	]
+}

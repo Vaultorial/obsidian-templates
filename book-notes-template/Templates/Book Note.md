@@ -27,4 +27,4 @@ At most one, short, attributed. If nothing earns the spot, say so and skip it �
 The honest section. One concrete thing you do differently, or an admission that nothing changed — which usually explains the rating.
 
 > [!note] How the Bookshelf reads this note (delete after reading)
-> Status moves the book between shelves: `to-read` → `reading` (add `date-started`) → `read` (add `date-finished` and `rating`). The [[Bookshelf]] picks up changes instantly. With the optional Book Search plugin, create the note from its title search and the frontmatter arrives pre-filled.
+> Status moves the book between shelves: `to-read` → `reading` (add `date-started`) → `read` (add `date-finished` and `rating`). The [[Bookshelf]] picks up changes instantly. The optional Book Search plugin can also fill in the frontmatter, once you add its variables to this template (for example `author: "{{author}}"`).

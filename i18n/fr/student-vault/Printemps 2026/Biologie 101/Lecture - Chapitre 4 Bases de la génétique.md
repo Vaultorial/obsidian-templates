@@ -4,6 +4,7 @@ type: reading
 source: "Manuel du cours, Chapitre 4 : Bases de la génétique"
 topic: Bases de l'hérédité
 due: 2026-03-09
+done: false
 tags: [reading, biologie]
 ---
 

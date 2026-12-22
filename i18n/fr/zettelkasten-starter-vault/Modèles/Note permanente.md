@@ -16,4 +16,4 @@ Liez au moins une note permanente existante, avec une phrase disant *comment* el
 **Source :** liez la note de littérature d'où elle vient, s'il y en a une.
 
 > [!note] Nommage et identifiant
-> Renommez le fichier en `ID Titre` (par exemple `202605141030 Écrire ses notes avec ses propres mots`). Avec Templater installé, l'`id` ci-dessus se remplit seul ; sans lui, tapez l'horodatage au format YYYYMMDDHHMM. Supprimez ce callout une fois la note solide.
+> Renommez le fichier en `ID Titre` (par exemple `202605141030 Écrire ses notes avec ses propres mots`). Avec Templater installé, `id` et `created` se remplissent seuls ; sans lui, écrivez-les au format YYYYMMDDHHMM et YYYY-MM-DD. Supprimez ce callout une fois la note solide.

@@ -8,7 +8,7 @@ Lit les petites notes par jour de `Habitudes/Journal quotidien` (chacune porte l
 
 ## Séries en cours
 
-Jours consécutifs par habitude, comptés à rebours depuis le dernier jour consigné. Nécessite *JavaScript queries* activé dans les réglages de Dataview ; si vous préférez laisser le JS désactivé, supprimez simplement ce bloc — tout ce qui suit est du Dataview ordinaire.
+Jours consécutifs par habitude, comptés à rebours depuis le dernier jour consigné. Nécessite *Enable JavaScript queries* activé dans les réglages de Dataview ; si vous préférez laisser le JS désactivé, supprimez simplement ce bloc — tout ce qui suit est du Dataview ordinaire.
 
 ```dataviewjs
 const habits = [

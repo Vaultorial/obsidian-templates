@@ -44,7 +44,7 @@ Fünf Gewohnheiten: **20 Min lesen · 30 Min spazieren · Kein Zucker · Licht a
 
 ## Monatsbilanz
 
-Der erste volle Tracking-Monat. Die Form ist im Raster offensichtlich: Die Crunch-Woche im Projekt (13.–17.) hat Licht-aus und Tagebuch gemeinsam erwischt, und Kein Zucker stirbt an Wochenenden — an jedem Samstag und an jedem Sonntag außer dem 19. Spazieren hat alles überlebt und bleibt deshalb die Ankergewohnheit. Es geht nicht um perfekte Monate, sondern um ehrliche.
+Der erste volle Tracking-Monat. Die Form ist im Raster offensichtlich: Die Crunch-Woche im Projekt (13.–17.) hat Licht-aus die ganze Woche und das Tagebuch an den ersten vier Tagen erwischt, und Kein Zucker stirbt an Wochenenden — an jedem Samstag und an jedem Sonntag außer dem 19. Spazieren und Lesen haben mit 24 von 30 Tagen am besten gehalten, und Spazieren bleibt die Ankergewohnheit. Es geht nicht um perfekte Monate, sondern um ehrliche.
 
 > [!note]
 > Das Tag-für-Tag-Detail liegt in `Gewohnheiten/Tagesprotokoll` (eine kleine Notiz pro Tag) — genau das liest das [[Habit-Dashboard]]. Diese Tabelle ist die menschenfreundliche Sicht auf dieselben Daten.

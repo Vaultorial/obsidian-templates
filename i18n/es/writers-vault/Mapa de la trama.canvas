@@ -1,0 +1,185 @@
+{
+  "nodes": [
+    {
+      "id": "g1",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 420,
+      "height": 660,
+      "label": "Capítulo 1: llegar",
+      "color": "4"
+    },
+    {
+      "id": "s1",
+      "type": "text",
+      "text": "**[[01 El último ferri]]**\n\nNell vuelve a casa en el último barco y nadie la espera.",
+      "x": 20,
+      "y": 40,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "text": "**[[02 Cebollas]]**\n\nLa tía Bea le da de cenar y le miente.",
+      "x": 20,
+      "y": 240,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s3",
+      "type": "text",
+      "text": "**[[03 Lo que vio el barquero]]**\n\nTomas sabe quién apagó la luz y decide no decirlo.",
+      "x": 20,
+      "y": 440,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "x": 460,
+      "y": 0,
+      "width": 420,
+      "height": 660,
+      "label": "Capítulo 2: buscar",
+      "color": "5"
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "text": "**[[04 El abrigo bueno]]**\n\nUn recibo en el bolsillo del abrigo: dos billetes, solo ida.",
+      "x": 480,
+      "y": 40,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "text": "**[[05 Bajamar]]**\n\nCon la marea baja encuentra la barca.",
+      "x": 480,
+      "y": 240,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s6",
+      "type": "text",
+      "text": "**[[06 Treinta y un años]]**\n\nTomas y Bea discuten. Sabemos por fin qué le debe la familia.",
+      "x": 480,
+      "y": 440,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "x": 920,
+      "y": 0,
+      "width": 420,
+      "height": 460,
+      "label": "Capítulo 3: la luz",
+      "color": "6"
+    },
+    {
+      "id": "s7",
+      "type": "text",
+      "text": "**[[07 Una luz menos]]**\n\nNell vuelve a encender la luz y alguien contesta desde el agua.",
+      "x": 940,
+      "y": 40,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s8",
+      "type": "text",
+      "text": "**[[08 El primer ferri]]**\n\nPrimavera. El primer barco de la temporada, y quién baja de él.",
+      "x": 940,
+      "y": 240,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "q",
+      "type": "text",
+      "text": "**La pregunta**\n\n¿Davy ha desaparecido o se ha ido?",
+      "x": 0,
+      "y": 720,
+      "width": 420,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "p",
+      "type": "text",
+      "text": "**La respuesta**\n\nUna segunda luz, más allá de la baliza.",
+      "x": 920,
+      "y": 720,
+      "width": 420,
+      "height": 130,
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "s1",
+      "fromSide": "bottom",
+      "toNode": "s2",
+      "toSide": "top"
+    },
+    {
+      "id": "e2",
+      "fromNode": "s2",
+      "fromSide": "bottom",
+      "toNode": "s3",
+      "toSide": "top"
+    },
+    {
+      "id": "e3",
+      "fromNode": "s3",
+      "fromSide": "right",
+      "toNode": "s4",
+      "toSide": "left"
+    },
+    {
+      "id": "e4",
+      "fromNode": "s4",
+      "fromSide": "bottom",
+      "toNode": "s5",
+      "toSide": "top"
+    },
+    {
+      "id": "e5",
+      "fromNode": "s5",
+      "fromSide": "bottom",
+      "toNode": "s6",
+      "toSide": "top"
+    },
+    {
+      "id": "e6",
+      "fromNode": "s6",
+      "fromSide": "right",
+      "toNode": "s7",
+      "toSide": "left"
+    },
+    {
+      "id": "e7",
+      "fromNode": "s7",
+      "fromSide": "bottom",
+      "toNode": "s8",
+      "toSide": "top"
+    },
+    {
+      "id": "eq",
+      "fromNode": "q",
+      "fromSide": "right",
+      "toNode": "p",
+      "toSide": "left",
+      "label": "escenas 1 a 7"
+    }
+  ]
+}

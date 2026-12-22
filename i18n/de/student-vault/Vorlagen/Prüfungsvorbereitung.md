@@ -3,6 +3,7 @@ course:
 type: exam
 topic:
 due: {{date:YYYY-MM-DD}}
+done: false
 tags: [exam]
 ---
 

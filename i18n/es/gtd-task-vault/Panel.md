@@ -6,6 +6,9 @@ type: dashboard
 
 Abre esta nota en vista de lectura. Cada sección es una query en vivo sobre todo el vault — las tareas se quedan en sus notas de proyecto y listas, y afloran aquí automáticamente. Las vistas reflejan el día en que abres el vault.
 
+> [!note] Las tareas de ejemplo son de junio de 2026
+> Por eso salen en **Vencidas**. **Vencen hoy** y **Próximamente** se llenan en cuanto añades tareas con tus fechas.
+
 ## Vencen hoy
 
 ```tasks
@@ -42,6 +45,7 @@ limit 10
 ```tasks
 not done
 tags include #contexto/casa
+path does not include Plantillas
 sort by priority
 ```
 
@@ -50,6 +54,7 @@ sort by priority
 ```tasks
 not done
 tags include #contexto/ordenador
+path does not include Plantillas
 sort by priority
 ```
 
@@ -58,6 +63,7 @@ sort by priority
 ```tasks
 not done
 tags include #contexto/recados
+path does not include Plantillas
 sort by priority
 ```
 

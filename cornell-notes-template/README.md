@@ -17,7 +17,7 @@ cornell-notes-template/
 
 Each note uses three callouts — `[!cue]`, `[!notes]`, `[!summary]` — and the `cornell.css` snippet lays them out as the classic Cornell page: floated cue column (32%), notes beside it, summary cleared underneath, collapsing to stacked blocks on narrow windows. The snippet ships pre-enabled via `appearance.json`; it can be toggled in Settings → Appearance → CSS snippets.
 
-The Class Notes variant adds `course`, `professor` and `date` frontmatter so class notes stay sortable and searchable by subject.
+The Class Notes variant adds `course` and `professor` to the frontmatter, so class notes stay sortable and searchable by subject.
 
 ## Installation
 

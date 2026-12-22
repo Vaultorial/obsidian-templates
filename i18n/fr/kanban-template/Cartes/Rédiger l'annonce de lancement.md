@@ -23,5 +23,5 @@ Promue depuis le [[Tableau de projet]] pour héberger le brouillon. Actuellement
 ## Liste de contrôle de relecture
 
 - [x] Couper le premier paragraphe d'un tiers
-- [x] Vérifier que les trois liens de billets fonctionnent sur le staging
+- [ ] Vérifier les trois liens quand les billets seront terminés
 - [ ] Le lire à voix haute une fois, puis livrer

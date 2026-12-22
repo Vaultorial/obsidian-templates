@@ -3,6 +3,7 @@ course: Statistiques 201
 type: assignment
 topic: Série d'exercices de probabilités
 due: 2026-02-25
+done: false
 tags: [assignment, statistiques]
 ---
 

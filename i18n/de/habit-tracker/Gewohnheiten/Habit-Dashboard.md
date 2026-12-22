@@ -8,7 +8,7 @@ Liest die kleinen Tagesnotizen in `Gewohnheiten/Tagesprotokoll` (jede trägt die
 
 ## Aktuelle Streaks
 
-Aufeinanderfolgende Tage pro Gewohnheit, rückwärts gezählt ab dem zuletzt erfassten Tag. Benötigt die Einstellung *JavaScript queries* in Dataview; wer JS lieber auslässt, löscht einfach diesen Block — alles darunter ist reines Dataview.
+Aufeinanderfolgende Tage pro Gewohnheit, rückwärts gezählt ab dem zuletzt erfassten Tag. Benötigt die Einstellung *Enable JavaScript queries* in Dataview; wer JS lieber auslässt, löscht einfach diesen Block — alles darunter ist reines Dataview.
 
 ```dataviewjs
 const habits = [

@@ -31,7 +31,7 @@ Le plugin natif **Modèles** est déjà activé et pointé sur le dossier `Modè
 
 ## Premiers pas
 
-1. Activez le plugin Tasks, puis ouvrez le [[Tableau de bord]] en mode lecture. Chaque section devrait être remplie par les données d'exemple.
+1. Activez le plugin Tasks, puis ouvrez le [[Tableau de bord]] en mode lecture. La plupart des sections affichent des tâches d'exemple. **À échéance aujourd'hui** et **À venir** restent vides jusqu'à ce que vous ajoutiez les vôtres, car les dates d'exemple sont passées.
 2. Capturez quelques vraies tâches dans [[00 Boîte de réception]] sous forme de cases `- [ ]` simples. La capture est censée être rapide et désordonnée.
 3. Traitez la boîte : tout ce qui prend moins de deux minutes, faites-le maintenant. Les actions isolées passent dans [[01 Prochaines actions]] avec un tag de contexte et, si ça compte, une échéance (`📅 2026-06-15`). Les résultats multi-étapes deviennent une note dans `Projets/` — utilisez le modèle [[Projet]].
 4. Une fois par semaine, faites une revue : ramenez la boîte à zéro, passez chaque projet en revue pour repérer une prochaine action en panne, et relancez tout ce qui est dans [[02 En attente]].

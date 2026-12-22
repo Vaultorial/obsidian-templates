@@ -1,0 +1,57 @@
+filters:
+  and:
+    - file.inFolder("Proyectos")
+    - type == "project"
+formulas:
+  days_left: 'if(status != "Hecho", (due - today()).days.round(0), "")'
+properties:
+  file.name:
+    displayName: "Título"
+  note.status:
+    displayName: "Estado"
+  note.priority:
+    displayName: "Prioridad"
+  note.start:
+    displayName: "Inicio"
+  note.due:
+    displayName: "Fecha límite"
+  note.area:
+    displayName: "Área"
+  formula.days_left:
+    displayName: "Días restantes"
+views:
+  - type: kanban
+    name: "Tablero"
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - "Planificado"
+      - "En curso"
+      - "Hecho"
+    order:
+      - file.name
+      - priority
+      - due
+  - type: table
+    name: "Cronograma"
+    order:
+      - file.name
+      - status
+      - priority
+      - start
+      - due
+      - formula.days_left
+      - area
+    sort:
+      - property: due
+        direction: ASC
+  - type: table
+    name: "Por área"
+    groupBy:
+      property: area
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - due

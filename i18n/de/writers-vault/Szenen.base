@@ -1,0 +1,105 @@
+filters:
+  and:
+    - file.inFolder("Manuskript")
+formulas:
+  words: "if(file.size > 380, ((file.size - 380) / 6).round(), 0)"
+properties:
+  file.name:
+    displayName: "Szene"
+  note.scene:
+    displayName: "Nr."
+  note.chapter:
+    displayName: "Kapitel"
+  note.status:
+    displayName: "Status"
+  note.pov:
+    displayName: "Perspektive"
+  note.characters:
+    displayName: "Auch in der Szene"
+  note.place:
+    displayName: "Ort"
+  note.day:
+    displayName: "Datum der Handlung"
+  note.summary:
+    displayName: "Was passiert"
+  note.goal:
+    displayName: "Ziel"
+  formula.words:
+    displayName: "Wörter, ca."
+views:
+  - type: table
+    name: "Szenenplan"
+    order:
+      - note.scene
+      - file.name
+      - note.summary
+      - note.pov
+      - note.place
+      - note.status
+      - formula.words
+      - note.goal
+    sort:
+      - property: note.scene
+        direction: ASC
+    summaries:
+      formula.words: Sum
+      note.goal: Sum
+  - type: kanban
+    name: "Board"
+    groupBy:
+      property: note.status
+      direction: ASC
+    order:
+      - file.name
+      - note.pov
+      - note.summary
+    sort:
+      - property: note.scene
+        direction: ASC
+    groupOrder:
+      - Idee
+      - Skizze
+      - Entwurf
+      - Überarbeitet
+  - type: table
+    name: "Nach Perspektive"
+    groupBy:
+      property: note.pov
+      direction: ASC
+    order:
+      - note.scene
+      - file.name
+      - note.summary
+      - note.status
+    sort:
+      - property: note.scene
+        direction: ASC
+  - type: table
+    name: "Zeitleiste der Handlung"
+    order:
+      - note.day
+      - note.scene
+      - file.name
+      - note.place
+      - note.pov
+    sort:
+      - property: note.day
+        direction: ASC
+      - property: note.scene
+        direction: ASC
+  - type: table
+    name: "In dieser Notiz"
+    filters:
+      or:
+        - pov == this
+        - characters.contains(this)
+        - place == this
+        - threads.contains(this)
+    order:
+      - note.scene
+      - file.name
+      - note.summary
+      - note.status
+    sort:
+      - property: note.scene
+        direction: ASC

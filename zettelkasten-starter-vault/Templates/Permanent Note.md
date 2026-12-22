@@ -16,4 +16,4 @@ Link at least one existing permanent note, with a phrase saying *how* it relates
 **Source:** link the literature note this came from, if any.
 
 > [!note] Naming and ID
-> Rename the file to `ID Title` (for example `202605141030 Write notes in your own words`). With Templater installed, the `id` above fills itself; without it, type the timestamp as YYYYMMDDHHMM. Delete this callout once the note stands.
+> Rename the file to `ID Title` (for example `202605141030 Write notes in your own words`). With Templater installed, `id` and `created` fill themselves in; without it, type them as YYYYMMDDHHMM and YYYY-MM-DD. Delete this callout once the note stands.

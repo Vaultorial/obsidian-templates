@@ -6,6 +6,9 @@ type: dashboard
 
 Open this note in reading view. Every section is a live query over the whole vault — tasks stay in their project notes and lists, and surface here automatically. The views reflect the day you open the vault.
 
+> [!note] The sample tasks are dated June 2026
+> That is why they show under **Overdue**. **Due today** and **Coming up** fill in as soon as you add tasks with your own dates.
+
 ## Due today
 
 ```tasks
@@ -42,6 +45,7 @@ limit 10
 ```tasks
 not done
 tags include #context/home
+path does not include Templates
 sort by priority
 ```
 
@@ -50,6 +54,7 @@ sort by priority
 ```tasks
 not done
 tags include #context/computer
+path does not include Templates
 sort by priority
 ```
 
@@ -58,6 +63,7 @@ sort by priority
 ```tasks
 not done
 tags include #context/errands
+path does not include Templates
 sort by priority
 ```
 

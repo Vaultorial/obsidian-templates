@@ -20,7 +20,7 @@ gtd-task-vault/
     └── Projekt.md              ← Vorlage für neue Projektnotizen
 ```
 
-GTD-Kontexte sind verschachtelte Tags (`#kontext/zuhause`, `#kontext/computer`, `#kontext/besorgungen`), da Obsidian-Tags nicht mit `@` beginnen dürfen.
+GTD-Kontexte sind verschachtelte Tags (`#kontext/zuhause`, `#kontext/computer`, `#kontext/besorgungen`), da Obsidian-Tags kein `@` enthalten dürfen.
 
 ## Installation
 

@@ -27,4 +27,4 @@ Una como mucho, breve, atribuida. Si nada se gana el sitio, dilo y sáltalo — 
 La sección honesta. Una cosa concreta que haces distinto, o admitir que no cambió nada — lo que suele explicar la valoración.
 
 > [!note] Cómo lee la Estantería esta nota (borra tras leer)
-> El estado mueve el libro entre estantes: `por leer` → `leyendo` (añade `date-started`) → `leído` (añade `date-finished` y `rating`). La [[Estantería]] recoge los cambios al instante. Con el plugin opcional Book Search, crea la nota desde su búsqueda por título y el frontmatter llega ya rellenado.
+> El estado mueve el libro entre estantes: `por leer` → `leyendo` (añade `date-started`) → `leído` (añade `date-finished` y `rating`). La [[Estantería]] recoge los cambios al instante. El plugin opcional Book Search también puede rellenar el frontmatter si añades sus variables a esta plantilla (por ejemplo, `author: "{{author}}"`).

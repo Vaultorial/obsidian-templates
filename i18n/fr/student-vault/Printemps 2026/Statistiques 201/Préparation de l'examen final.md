@@ -3,6 +3,7 @@ course: Statistiques 201
 type: exam
 topic: Final (statistique descriptive, probabilités, distributions)
 due: 2026-05-18
+done: false
 tags: [exam, statistiques]
 ---
 

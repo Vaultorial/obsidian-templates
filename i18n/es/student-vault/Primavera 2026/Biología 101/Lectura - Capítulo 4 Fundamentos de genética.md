@@ -4,6 +4,7 @@ type: reading
 source: "Libro de texto del curso, Capítulo 4: Fundamentos de genética"
 topic: Fundamentos de la herencia
 due: 2026-03-09
+done: false
 tags: [reading, biologia]
 ---
 

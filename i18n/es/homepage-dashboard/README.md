@@ -21,7 +21,7 @@ homepage-dashboard/
 3. Confía en el vault cuando te lo pregunte (solo trae ajustes en JSON plano).
 4. Abre `Empieza aquí.md` y luego `Inicio (simple)` — funciona de inmediato. Instala los plugins de abajo para dar vida a `Inicio`.
 
-Para usarlo dentro de un vault existente, copia `Inicio.md` e `Inicio (simple).md` y ajusta los nombres de carpeta de las consultas (`FROM "Proyectos" OR "Áreas"`) a tu estructura.
+Para usarlo dentro de un vault existente, copia `Inicio.md` e `Inicio (simple).md` y ajusta los nombres de carpeta de las consultas (`FROM "Proyectos" OR "Áreas"`, y `"Notas"` en dos de ellas) a tu estructura.
 
 ## Plugins
 

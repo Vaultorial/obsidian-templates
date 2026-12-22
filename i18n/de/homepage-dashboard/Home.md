@@ -23,6 +23,8 @@ SORT due ASC
 
 ## Demnächst (nächste 7 Tage)
 
+Leer, wenn diese Woche nichts fällig ist. Die Beispielaufgaben stammen aus dem Juni 2026, deshalb stehen sie vorerst alle überfällig unter **Heute**.
+
 ```dataview
 TASK
 FROM "Projekte" OR "Bereiche"

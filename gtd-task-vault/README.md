@@ -20,7 +20,7 @@ gtd-task-vault/
     └── Project.md         ← template for new project notes
 ```
 
-GTD contexts are nested tags (`#context/home`, `#context/computer`, `#context/errands`), since Obsidian tags cannot start with `@`.
+GTD contexts are nested tags (`#context/home`, `#context/computer`, `#context/errands`), since Obsidian tags cannot contain `@`.
 
 ## Installation
 

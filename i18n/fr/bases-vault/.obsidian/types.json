@@ -1,0 +1,20 @@
+{
+  "types": {
+    "started": "date",
+    "finished": "date",
+    "start": "date",
+    "due": "date",
+    "rating": "number",
+    "pages": "number",
+    "estimate": "number",
+    "done": "checkbox",
+    "author": "text",
+    "genre": "text",
+    "status": "text",
+    "format": "text",
+    "color": "text",
+    "priority": "text",
+    "area": "text",
+    "project": "text"
+  }
+}

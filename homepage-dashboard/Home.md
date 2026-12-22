@@ -23,6 +23,8 @@ SORT due ASC
 
 ## Coming up (next 7 days)
 
+Empty when nothing is due this week. The sample tasks are from June 2026, so for now they are all under **Today** as overdue.
+
 ```dataview
 TASK
 FROM "Projects" OR "Areas"

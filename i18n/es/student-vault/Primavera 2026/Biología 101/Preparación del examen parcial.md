@@ -1,15 +1,16 @@
 ---
 course: Biología 101
 type: exam
-topic: Parcial (células, genética, fotosíntesis)
+topic: Parcial (células, genética, respiración celular)
 due: 2026-03-16
+done: false
 tags: [exam, biologia]
 ---
 
 # Preparación del examen parcial
 
 **Fecha del examen:** 2026-03-16 (en el [[Panel]] vía el campo `due`).
-**Cubre:** clases 1–5, foco en células, genética y energía.
+**Cubre:** clases 1–3, foco en células, genética y energía.
 
 ## Lista de control de temas
 
@@ -19,7 +20,7 @@ tags: [exam, biologia]
 - [x] Estructura del ADN y apareamiento de bases ([[Clase 02 - ADN y genes]])
 - [ ] Transcripción vs. traducción — qué pasa dónde
 - [ ] Flujo ADN → ARN → proteína, explicado en voz alta
-- [ ] Visión general de la fotosíntesis — entradas, salidas, dos etapas
+- [ ] Respiración celular — entradas, salidas y dónde ocurre cada etapa ([[Clase 03 - Respiración celular]])
 
 ## Cómo lo estoy estudiando
 

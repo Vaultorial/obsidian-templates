@@ -1,0 +1,87 @@
+filters:
+  and:
+    - file.inFolder("Livres")
+    - type == "book"
+formulas:
+  stars: 'if(rating, "★".repeat(rating), "")'
+  days_reading: 'if(finished && started, (finished - started).days + 1, "")'
+  pages_per_day: 'if(finished && started, (pages / ((finished - started).days + 1)).round(0), "")'
+properties:
+  file.name:
+    displayName: "Titre"
+  note.author:
+    displayName: "Auteur"
+  note.genre:
+    displayName: "Genre"
+  note.status:
+    displayName: "Statut"
+  note.pages:
+    displayName: "Pages"
+  note.started:
+    displayName: "Commencé"
+  note.finished:
+    displayName: "Terminé"
+  formula.stars:
+    displayName: "Note"
+  formula.days_reading:
+    displayName: "Jours de lecture"
+  formula.pages_per_day:
+    displayName: "Pages par jour"
+views:
+  - type: table
+    name: "Tous les livres"
+    order:
+      - file.name
+      - author
+      - genre
+      - status
+      - formula.stars
+      - pages
+      - finished
+    sort:
+      - property: finished
+        direction: DESC
+    summaries:
+      pages: Sum
+    columnSize:
+      file.name: 250
+      note.author: 150
+      note.genre: 120
+      note.status: 110
+      formula.stars: 100
+      note.pages: 80
+      note.finished: 130
+  - type: cards
+    name: "Étagère"
+    order:
+      - file.name
+      - author
+      - formula.stars
+    image: note.color
+    cardSize: 190
+    imageAspectRatio: 0.6
+  - type: list
+    name: "En cours de lecture"
+    filters:
+      and:
+        - status == "en cours"
+    order:
+      - file.name
+      - author
+      - started
+  - type: table
+    name: "Lus par genre"
+    filters:
+      and:
+        - status == "lu"
+    groupBy:
+      property: genre
+      direction: ASC
+    order:
+      - file.name
+      - author
+      - formula.stars
+      - formula.days_reading
+      - formula.pages_per_day
+    summaries:
+      formula.days_reading: Average

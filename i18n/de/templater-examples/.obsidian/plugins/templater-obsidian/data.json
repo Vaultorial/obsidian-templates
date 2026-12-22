@@ -1,0 +1,11 @@
+{
+  "data_version": 2,
+  "templates_folder": "Vorlagen",
+  "trigger_on_file_creation_mode": "folder",
+  "auto_jump_to_cursor": true,
+  "folder_templates": [
+    { "folder": "Tagesnotizen", "template": "Vorlagen/02 Tagesnotiz.md" },
+    { "folder": "Wochennotizen", "template": "Vorlagen/03 Wochennotiz.md" },
+    { "folder": "Besprechungen", "template": "Vorlagen/06 Besprechung.md" }
+  ]
+}

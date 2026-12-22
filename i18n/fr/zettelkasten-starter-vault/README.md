@@ -14,7 +14,7 @@ zettelkasten-starter-vault/
 └── Modèles/           ← modèles de note éphémère / de littérature / permanente
 ```
 
-Les notes permanentes se nomment `YYYYMMDDHHMM Titre.md` (par exemple `202605141030 Écrire ses notes avec ses propres mots.md`). L'identifiant rend chaque note adressable de façon unique et garde les noms de fichiers stables même quand les titres évoluent.
+Les notes permanentes se nomment `YYYYMMDDHHMM Titre.md` (par exemple `202605141030 Écrire ses notes avec ses propres mots.md`). L'identifiant rend chaque note unique et permet de la reconnaître même si son titre change.
 
 ## Installation
 
@@ -26,7 +26,7 @@ Les notes permanentes se nomment `YYYYMMDDHHMM Titre.md` (par exemple `202605141
 ## Plugins
 
 - **Requis :** aucun — le vault fonctionne d'emblée avec les plugins natifs.
-- **Optionnel :** Templater — https://obsidian.md/plugins?id=templater-obsidian — remplit seul l'identifiant `YYYYMMDDHHMM` et les dates des modèles. Sans lui, tapez l'identifiant à la main.
+- **Optionnel :** Templater — https://obsidian.md/plugins?id=templater-obsidian — remplit l'identifiant `YYYYMMDDHHMM` et la date dans le modèle de note permanente. Sans lui, écrivez les deux à la main.
 
 ## Licence
 

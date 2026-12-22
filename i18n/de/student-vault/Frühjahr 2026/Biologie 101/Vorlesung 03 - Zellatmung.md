@@ -33,4 +33,4 @@ tags: [lecture, biologie]
 ## Links
 
 - Detail hinter der Mitochondrien-Notiz in [[Vorlesung 01 - Die Zelle]].
-- Auf der Checkliste von [[Prüfungsvorbereitung Zwischenprüfung]] (Energie-Abschnitt).
+- Auf der Checkliste von [[Prüfungsvorbereitung Zwischenprüfung]].

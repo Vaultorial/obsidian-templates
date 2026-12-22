@@ -1,6 +1,6 @@
 # Meeting Notes Pack — Obsidian Template
 
-Five meeting note templates for Obsidian — team meeting, 1-on-1, client call, daily standup and retrospective — with structured frontmatter, a consistent agenda/notes/decisions/action-items layout, and a Dataview dashboard that surfaces every meeting and every open action item. Includes six realistic, filled-in example meetings from a single project so the dashboard works on first open.
+Five meeting note templates for Obsidian — team meeting, 1-on-1, client call, daily standup and retrospective — with structured frontmatter, action items in every one, and a Dataview dashboard that surfaces every meeting and every open action item. Includes six realistic, filled-in example meetings from a single project so the dashboard works on first open.
 
 Action items use the Tasks-plugin date syntax (`- [ ] Owner — action 📅 2026-06-15`), so they can be lifted straight into a GTD vault that runs the Tasks plugin.
 

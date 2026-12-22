@@ -1,0 +1,93 @@
+{
+	"nodes": [
+		{
+			"id": "v003",
+			"type": "group",
+			"label": "Akt 3 · Abschluss",
+			"x": 1060,
+			"y": -60,
+			"width": 340,
+			"height": 360,
+			"color": "4"
+		},
+		{
+			"id": "v002",
+			"type": "group",
+			"label": "Akt 2 · Durchgang",
+			"x": 340,
+			"y": -60,
+			"width": 700,
+			"height": 360,
+			"color": "5"
+		},
+		{
+			"id": "v001",
+			"type": "group",
+			"label": "Akt 1 · Einstieg",
+			"x": -20,
+			"y": -60,
+			"width": 340,
+			"height": 360,
+			"color": "2"
+		},
+		{
+			"id": "v004",
+			"type": "text",
+			"text": "### Szene\n**0:00–0:00**\nIm Bild:\nText:",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v005",
+			"type": "text",
+			"text": "### Szene\n**0:00–0:00**\nIm Bild:\nText:",
+			"x": 360,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v006",
+			"type": "text",
+			"text": "### Szene\n**0:00–0:00**\nIm Bild:\nText:",
+			"x": 720,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v007",
+			"type": "text",
+			"text": "### Szene\n**0:00–0:00**\nIm Bild:\nText:",
+			"x": 1080,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		}
+	],
+	"edges": [
+		{
+			"id": "v008",
+			"fromNode": "v004",
+			"fromSide": "right",
+			"toNode": "v005",
+			"toSide": "left"
+		},
+		{
+			"id": "v009",
+			"fromNode": "v005",
+			"fromSide": "right",
+			"toNode": "v006",
+			"toSide": "left"
+		},
+		{
+			"id": "v010",
+			"fromNode": "v006",
+			"fromSide": "right",
+			"toNode": "v007",
+			"toSide": "left"
+		}
+	]
+}

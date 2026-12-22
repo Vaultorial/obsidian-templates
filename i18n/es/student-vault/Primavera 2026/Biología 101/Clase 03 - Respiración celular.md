@@ -33,4 +33,4 @@ tags: [lecture, biologia]
 ## Enlaces
 
 - Detalle detrás de la nota sobre las mitocondrias en [[Clase 01 - La célula]].
-- En la lista de control de [[Preparación del examen parcial]] (sección de energía).
+- En la lista de control de [[Preparación del examen parcial]].

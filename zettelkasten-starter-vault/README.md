@@ -14,7 +14,7 @@ zettelkasten-starter-vault/
 └── Templates/         ← fleeting / literature / permanent templates
 ```
 
-Permanent notes are named `YYYYMMDDHHMM Title.md` (for example `202605141030 Write notes in your own words.md`). The ID makes every note uniquely addressable and keeps filenames stable even if titles evolve.
+Permanent notes are named `YYYYMMDDHHMM Title.md` (for example `202605141030 Write notes in your own words.md`). The ID makes every note unique and keeps it identifiable even if its title changes.
 
 ## Installation
 
@@ -26,7 +26,7 @@ Permanent notes are named `YYYYMMDDHHMM Title.md` (for example `202605141030 Wri
 ## Plugins
 
 - **Required:** none — the vault works out of the box with core plugins.
-- **Optional:** Templater — https://obsidian.md/plugins?id=templater-obsidian — auto-fills the `YYYYMMDDHHMM` ID and dates in the templates. Without it, type the ID manually.
+- **Optional:** Templater — https://obsidian.md/plugins?id=templater-obsidian — fills in the `YYYYMMDDHHMM` ID and the date in the permanent-note template. Without it, type both by hand.
 
 ## License
 

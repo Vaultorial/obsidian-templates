@@ -1,0 +1,73 @@
+filters:
+  and:
+    - file.inFolder("Aufgaben")
+    - type == "task"
+properties:
+  file.name:
+    displayName: "Titel"
+  note.project:
+    displayName: "Projekt"
+  note.due:
+    displayName: "Fällig"
+  note.priority:
+    displayName: "Priorität"
+  note.estimate:
+    displayName: "Stunden"
+  note.done:
+    displayName: "Erledigt"
+views:
+  - type: table
+    name: "Offene Aufgaben"
+    filters:
+      and:
+        - done != true
+    groupBy:
+      property: project
+      direction: ASC
+    order:
+      - file.name
+      - due
+      - priority
+      - estimate
+    sort:
+      - property: due
+        direction: ASC
+    summaries:
+      estimate: Sum
+  - type: table
+    name: "Nächste 7 Tage"
+    filters:
+      and:
+        - done != true
+        - due <= today() + "7d"
+        - due >= today()
+    order:
+      - file.name
+      - project
+      - due
+      - priority
+    sort:
+      - property: due
+        direction: ASC
+  - type: table
+    name: "Überfällig"
+    filters:
+      and:
+        - done != true
+        - due < today()
+    order:
+      - file.name
+      - project
+      - due
+      - priority
+    sort:
+      - property: due
+        direction: ASC
+  - type: list
+    name: "Erledigt"
+    filters:
+      and:
+        - done == true
+    order:
+      - file.name
+      - project

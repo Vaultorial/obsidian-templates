@@ -12,7 +12,7 @@ attendees:
 
 ## Qué salió bien
 
-- El conjunto de siniestros sintéticos hizo que la demo pareciera real; Helen preguntó si eran datos de producción.
+- Hacer la demo con siniestros sintéticos en vez de esperar mantuvo el ritmo del sprint, aunque Helen notó que no eran reales.
 - Priya presentó a medias y resolvió todas las preguntas sobre la cronología.
 
 ## Qué no salió bien

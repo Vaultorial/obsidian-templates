@@ -1,0 +1,185 @@
+{
+  "nodes": [
+    {
+      "id": "g1",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 420,
+      "height": 660,
+      "label": "Chapitre 1 : l'arrivée",
+      "color": "4"
+    },
+    {
+      "id": "s1",
+      "type": "text",
+      "text": "**[[01 Le dernier ferry]]**\n\nNell rentre par le dernier bateau et personne ne l'attend.",
+      "x": 20,
+      "y": 40,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "text": "**[[02 Oignons]]**\n\nTante Bea la nourrit et lui ment.",
+      "x": 20,
+      "y": 240,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s3",
+      "type": "text",
+      "text": "**[[03 Ce qu'a vu le passeur]]**\n\nTomas sait qui a éteint la lumière et décide de ne rien dire.",
+      "x": 20,
+      "y": 440,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "x": 460,
+      "y": 0,
+      "width": 420,
+      "height": 660,
+      "label": "Chapitre 2 : la recherche",
+      "color": "5"
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "text": "**[[04 Le bon manteau]]**\n\nUn reçu dans la poche du manteau : deux billets, aller simple.",
+      "x": 480,
+      "y": 40,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "text": "**[[05 Basse mer]]**\n\nÀ marée basse, elle trouve la barque.",
+      "x": 480,
+      "y": 240,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s6",
+      "type": "text",
+      "text": "**[[06 Trente et un ans]]**\n\nTomas et Bea se disputent. On apprend ce que la famille lui doit.",
+      "x": 480,
+      "y": 440,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "x": 920,
+      "y": 0,
+      "width": 420,
+      "height": 460,
+      "label": "Chapitre 3 : la lumière",
+      "color": "6"
+    },
+    {
+      "id": "s7",
+      "type": "text",
+      "text": "**[[07 Une lumière de moins]]**\n\nNell rallume la lumière et quelqu'un répond depuis l'eau.",
+      "x": 940,
+      "y": 40,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "s8",
+      "type": "text",
+      "text": "**[[08 Le premier ferry]]**\n\nLe printemps. Le premier bateau de la saison, et qui en descend.",
+      "x": 940,
+      "y": 240,
+      "width": 380,
+      "height": 160
+    },
+    {
+      "id": "q",
+      "type": "text",
+      "text": "**La question**\n\nDavy a-t-il disparu, ou est-il parti ?",
+      "x": 0,
+      "y": 720,
+      "width": 420,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "p",
+      "type": "text",
+      "text": "**La réponse**\n\nUne seconde lumière, au large, passé la balise.",
+      "x": 920,
+      "y": 720,
+      "width": 420,
+      "height": 130,
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "s1",
+      "fromSide": "bottom",
+      "toNode": "s2",
+      "toSide": "top"
+    },
+    {
+      "id": "e2",
+      "fromNode": "s2",
+      "fromSide": "bottom",
+      "toNode": "s3",
+      "toSide": "top"
+    },
+    {
+      "id": "e3",
+      "fromNode": "s3",
+      "fromSide": "right",
+      "toNode": "s4",
+      "toSide": "left"
+    },
+    {
+      "id": "e4",
+      "fromNode": "s4",
+      "fromSide": "bottom",
+      "toNode": "s5",
+      "toSide": "top"
+    },
+    {
+      "id": "e5",
+      "fromNode": "s5",
+      "fromSide": "bottom",
+      "toNode": "s6",
+      "toSide": "top"
+    },
+    {
+      "id": "e6",
+      "fromNode": "s6",
+      "fromSide": "right",
+      "toNode": "s7",
+      "toSide": "left"
+    },
+    {
+      "id": "e7",
+      "fromNode": "s7",
+      "fromSide": "bottom",
+      "toNode": "s8",
+      "toSide": "top"
+    },
+    {
+      "id": "eq",
+      "fromNode": "q",
+      "fromSide": "right",
+      "toNode": "p",
+      "toSide": "left",
+      "label": "scènes 1 à 7"
+    }
+  ]
+}

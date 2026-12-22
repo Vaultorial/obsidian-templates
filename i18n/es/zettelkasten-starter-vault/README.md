@@ -14,7 +14,7 @@ zettelkasten-starter-vault/
 └── Plantillas/        ← plantillas de nota fugaz / de literatura / permanente
 ```
 
-Las notas permanentes se llaman `YYYYMMDDHHMM Título.md` (por ejemplo `202605141030 Escribe las notas con tus propias palabras.md`). El ID hace que cada nota sea direccionable de forma única y mantiene estables los nombres de fichero aunque los títulos evolucionen.
+Las notas permanentes se llaman `YYYYMMDDHHMM Título.md` (por ejemplo `202605141030 Escribe las notas con tus propias palabras.md`). El ID hace que cada nota sea única y permite reconocerla aunque cambie su título.
 
 ## Instalación
 
@@ -26,7 +26,7 @@ Las notas permanentes se llaman `YYYYMMDDHHMM Título.md` (por ejemplo `20260514
 ## Plugins
 
 - **Obligatorios:** ninguno — el vault funciona de serie con los plugins core.
-- **Opcional:** Templater — https://obsidian.md/plugins?id=templater-obsidian — rellena solo el ID `YYYYMMDDHHMM` y las fechas de las plantillas. Sin él, escribe el ID a mano.
+- **Opcional:** Templater — https://obsidian.md/plugins?id=templater-obsidian — rellena el ID `YYYYMMDDHHMM` y la fecha en la plantilla de nota permanente. Sin él, escribe los dos a mano.
 
 ## Licencia
 

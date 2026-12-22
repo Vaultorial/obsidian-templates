@@ -5,7 +5,7 @@ Bienvenido. Este vault es un sistema ligero de gestión de proyectos para Obsidi
 ## Cómo se organiza el vault
 
 - `Proyectos/` — una nota por proyecto. El frontmatter lleva los campos que lee el panel (`status`, `owner`, `start`, `due`, `area`); el cuerpo contiene objetivos, una tabla de hitos, una línea de tiempo Gantt y enlaces a las reuniones de ese proyecto.
-- `Reuniones/` — una nota por reunión, con el nombre `YYYY-MM-DD Proyecto Tema`. Cada una enlaza de vuelta a su proyecto en el frontmatter, para que el panel pueda agregar los elementos de acción abiertos por proyecto.
+- `Reuniones/` — una nota por reunión, con el nombre `YYYY-MM-DD Proyecto Tema`. Cada una enlaza de vuelta a su proyecto en el frontmatter, y el panel reúne en un solo sitio los elementos de acción abiertos de todas las reuniones.
 - [[Panel]] — tablas en vivo: proyectos activos, proyectos por estado y por responsable, próximos vencimientos, reuniones recientes y todos los elementos de acción sin marcar de todas las notas de reunión.
 - `Plantillas/` — [[Plantilla de proyecto]] y [[Plantilla de reunión]], conectadas al complemento principal Plantillas.
 

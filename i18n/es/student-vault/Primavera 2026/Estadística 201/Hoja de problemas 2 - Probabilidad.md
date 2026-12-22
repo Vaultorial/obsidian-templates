@@ -3,6 +3,7 @@ course: Estadística 201
 type: assignment
 topic: Hoja de problemas de probabilidad
 due: 2026-02-25
+done: false
 tags: [assignment, estadistica]
 ---
 

@@ -21,7 +21,7 @@ homepage-dashboard/
 3. Faites confiance au vault quand Obsidian le demande (il ne contient que des réglages JSON bruts).
 4. Ouvrez `Commencez ici.md`, puis `Accueil (simple)` — il marche immédiatement. Installez les plugins ci-dessous pour donner vie à `Accueil`.
 
-Pour l'utiliser dans un vault existant, copiez `Accueil.md` et `Accueil (simple).md` et ajustez les noms de dossiers dans les requêtes (`FROM "Projets" OR "Domaines"`) à votre structure.
+Pour l'utiliser dans un vault existant, copiez `Accueil.md` et `Accueil (simple).md` et ajustez les noms de dossiers dans les requêtes (`FROM "Projets" OR "Domaines"`, et `"Notes"` dans deux d'entre elles) à votre structure.
 
 ## Plugins
 

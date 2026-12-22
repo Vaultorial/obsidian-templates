@@ -27,4 +27,4 @@ Une au maximum, courte, attribuée. Si rien ne mérite la place, dites-le et pas
 La section honnête. Une chose concrète que vous faites différemment, ou l'aveu que rien n'a changé — ce qui explique généralement la note.
 
 > [!note] Comment la Bibliothèque lit cette note (supprimer après lecture)
-> Le statut déplace le livre entre les étagères : `à lire` → `en cours` (ajoutez `date-started`) → `terminé` (ajoutez `date-finished` et `rating`). La [[Bibliothèque]] prend les changements en compte instantanément. Avec le plugin optionnel Book Search, créez la note depuis sa recherche par titre et le frontmatter arrive prérempli.
+> Le statut déplace le livre entre les étagères : `à lire` → `en cours` (ajoutez `date-started`) → `terminé` (ajoutez `date-finished` et `rating`). La [[Bibliothèque]] prend les changements en compte instantanément. Le plugin optionnel Book Search peut aussi remplir le frontmatter, à condition d'ajouter ses variables à ce modèle (par exemple `author: "{{author}}"`).

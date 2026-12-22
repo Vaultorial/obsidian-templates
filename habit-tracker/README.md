@@ -33,7 +33,7 @@ Required: none — the monthly grids are plain Markdown tables.
 
 Optional:
 
-- **Dataview** — powers the Habit Dashboard (streaks need its *JavaScript queries* setting enabled). https://obsidian.md/plugins?id=dataview
+- **Dataview** — powers the Habit Dashboard (streaks need its *Enable JavaScript queries* setting on). https://obsidian.md/plugins?id=dataview
 
 ## License
 

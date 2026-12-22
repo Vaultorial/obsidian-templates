@@ -31,7 +31,7 @@ Das Core-Plugin **Vorlagen** ist bereits aktiviert und auf den Ordner `Vorlagen/
 
 ## Erste Schritte
 
-1. Aktiviere das Tasks-Plugin und öffne das [[Dashboard]] in der Leseansicht. Jeder Abschnitt sollte durch die Beispieldaten gefüllt sein.
+1. Aktiviere das Tasks-Plugin und öffne das [[Dashboard]] in der Leseansicht. Die meisten Abschnitte zeigen Beispielaufgaben. **Heute fällig** und **Demnächst** bleiben leer, bis du eigene Aufgaben einträgst, weil die Beispieldaten schon vorbei sind.
 2. Erfasse ein paar echte To-dos in [[00 Inbox]] als einfache `- [ ]`-Kästchen. Erfassen soll schnell und unordentlich sein.
 3. Verarbeite die Inbox: Alles unter zwei Minuten sofort erledigen. Einzelne Aktionen wandern nach [[01 Nächste Schritte]] mit einem Kontext-Tag und, falls es zählt, einem Fälligkeitsdatum (`📅 2026-06-15`). Mehrschrittige Ergebnisse werden zu einer Notiz in `Projekte/` — nutze die Vorlage [[Projekt]].
 4. Mach einmal pro Woche einen Rückblick: Inbox auf null bringen, jedes Projekt auf einen stockenden nächsten Schritt prüfen und allem in [[02 Warten auf]] nachgehen.

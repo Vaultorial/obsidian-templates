@@ -31,7 +31,7 @@ El complemento principal **Plantillas** ya está activado y apuntando a la carpe
 
 ## Primeros pasos
 
-1. Activa el plugin Tasks y abre el [[Panel]] en vista de lectura. Cada sección debería poblarse con los datos de ejemplo.
+1. Activa el plugin Tasks y abre el [[Panel]] en vista de lectura. Casi todas las secciones muestran tareas de ejemplo. **Vencen hoy** y **Próximamente** salen vacías hasta que añades las tuyas, porque las fechas de ejemplo ya han pasado.
 2. Captura unas cuantas tareas reales en [[00 Bandeja de entrada]] como casillas `- [ ]` simples. La captura está pensada para ser rápida y desordenada.
 3. Procesa la bandeja: cualquier cosa de menos de dos minutos, hazla ya. Las acciones sueltas pasan a [[01 Próximas acciones]] con una etiqueta de contexto y, si importa, una fecha de vencimiento (`📅 2026-06-15`). Los resultados de varios pasos se convierten en una nota en `Proyectos/` — usa la plantilla [[Proyecto]].
 4. Una vez por semana, haz una revisión: deja la bandeja a cero, repasa cada proyecto en busca de una próxima acción atascada y persigue cualquier cosa en [[02 En espera]].

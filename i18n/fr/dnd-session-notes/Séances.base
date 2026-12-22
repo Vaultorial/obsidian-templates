@@ -1,0 +1,68 @@
+filters:
+  and:
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: "Note"
+  note.session:
+    displayName: "Séance"
+  note.date:
+    displayName: "Jouée le"
+  note.in_game:
+    displayName: "Date dans le jeu"
+  note.location:
+    displayName: "Où"
+  note.level:
+    displayName: "Niveau du groupe"
+  note.players:
+    displayName: "Joueurs"
+  note.character:
+    displayName: "Personnage"
+  note.status:
+    displayName: "État"
+views:
+  - type: table
+    name: "Journal des séances"
+    filters:
+      and:
+        - 'type == "séance"'
+        - file.inFolder("Séances")
+    order:
+      - note.session
+      - file.name
+      - note.date
+      - note.in_game
+      - note.location
+      - note.level
+      - note.players
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Préparation"
+    filters:
+      and:
+        - 'type == "préparation"'
+        - file.inFolder("Préparation")
+    order:
+      - note.session
+      - file.name
+      - note.date
+      - note.status
+    sort:
+      - property: note.session
+        direction: DESC
+  - type: table
+    name: "Notes de joueur"
+    filters:
+      and:
+        - 'type == "notes de joueur"'
+        - file.inFolder("Notes de joueur")
+    order:
+      - note.session
+      - note.character
+      - file.name
+      - note.date
+    sort:
+      - property: note.session
+        direction: ASC

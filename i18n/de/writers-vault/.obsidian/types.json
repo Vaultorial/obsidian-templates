@@ -1,0 +1,17 @@
+{
+  "types": {
+    "scene": "number",
+    "chapter": "number",
+    "status": "text",
+    "pov": "text",
+    "place": "text",
+    "day": "date",
+    "threads": "multitext",
+    "summary": "text",
+    "goal": "number",
+    "age": "number",
+    "role": "text",
+    "wants": "text",
+    "state": "text"
+  }
+}

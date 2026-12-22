@@ -4,7 +4,7 @@ Welcome. This vault is a meeting notes system for Obsidian: five ready-made temp
 
 ## How the vault is organized
 
-- `Templates/` — the product. [[Team Meeting]], [[1-on-1]], [[Client Call]], [[Daily Standup]] and [[Retrospective]], each with structured frontmatter (`type`, `date`, `project`, `attendees`) and the same four sections: agenda, notes, decisions, action items.
+- `Templates/` — the product. [[Team Meeting]], [[1-on-1]], [[Client Call]], [[Daily Standup]] and [[Retrospective]], each with structured frontmatter (`type`, `date`, `project`, `attendees`). The first three share four sections (agenda, notes, decisions, action items); the standup and the retro have their own.
 - `Meetings/` — one note per meeting, named `YYYY-MM-DD Topic`. The examples follow a consultancy project (a client portal build for an insurance client) across a kickoff, a 1-on-1, a client call, a daily standup, a sprint review and a retrospective.
 - [[Meetings Dashboard]] — Dataview rollups: recent meetings, meetings by type, by project, and all open action items in one place.
 
@@ -12,7 +12,7 @@ Welcome. This vault is a meeting notes system for Obsidian: five ready-made temp
 
 - `type` is one of: `team-meeting`, `one-on-one`, `client-call`, `standup`, `retrospective`. Lowercase, hyphenated, exact.
 - `project` is a short plain-text label ("Client Portal"). Use identical spelling across meetings — the dashboard groups by it.
-- Action items are written in Tasks-plugin format: `- [ ] Owner — what they will do 📅 2026-06-15`. This vault only needs the checkbox part (Dataview reads it), but the date syntax means you can drop these lines into a GTD vault running the Tasks plugin — like our GTD Task Vault — and they will be picked up as scheduled tasks unchanged.
+- Action items are written in Tasks-plugin format: `- [ ] Owner — what they will do 📅 2026-06-15`. This vault only needs the checkbox part (Dataview reads it), but the date syntax means you can drop these lines into a GTD vault running the Tasks plugin — like our GTD Task Vault — and they will be picked up as tasks with a due date, unchanged.
 - Decisions get their own section. Six months later, nobody re-reads notes; they search for what was decided.
 
 ## Plugins to enable

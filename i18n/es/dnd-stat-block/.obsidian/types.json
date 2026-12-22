@@ -1,0 +1,11 @@
+{
+  "types": {
+    "cr": "text",
+    "xp": "number",
+    "ac": "number",
+    "hp": "number",
+    "role": "text",
+    "creature_type": "text",
+    "size": "text"
+  }
+}

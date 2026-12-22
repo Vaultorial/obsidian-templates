@@ -12,9 +12,9 @@ attendees:
 
 ## Yesterday
 
-- Sarah: re-ordered the backlog so the upload API comes before the upload UI.
+- Sarah: checked with Marcus that the upload API lands before the upload UI.
 - Priya: claim-status timeline component merged.
-- Marcus: synthetic claims generator produces 200 claims with realistic event histories.
+- Marcus: first batch of 200 synthetic claims loaded, all with the same event history.
 
 ## Today
 

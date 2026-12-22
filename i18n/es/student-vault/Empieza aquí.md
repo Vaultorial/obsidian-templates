@@ -16,7 +16,7 @@ Las notas de ejemplo están deliberadamente llenas de material correcto y genera
 2. Abre el [[Panel]] y confirma que se renderizan las tablas de entregas y exámenes.
 3. Crea una carpeta de asignatura para una de tus asignaturas reales dentro de `Primavera 2026/` (o una carpeta de cuatrimestre nueva: en ese caso añádela a la línea `FROM` de cada consulta del [[Panel]], por ejemplo `FROM "Primavera 2026" or "Otoño 2026"`).
 4. Toma tu próxima clase en una copia de `Plantillas/Apunte de clase.md` (complemento principal Plantillas, ya configurado). Pon una fecha `due` en cualquier cosa con plazo y aparecerá en el panel.
-5. Opcional: instala **Calendar** para una vista de mes que acompañe a tus notas diarias.
+5. Opcional: instala **Calendar** para ver tus notas diarias por meses. En este vault vienen desactivadas: actívalas antes en Preferencias → Complementos principales → Notas diarias.
 
 ## Los tipos de nota
 

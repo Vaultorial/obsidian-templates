@@ -17,7 +17,7 @@ cornell-notes-template/
 
 Jede Notiz nutzt drei Callouts — `[!cue]`, `[!notes]`, `[!summary]` — und das Snippet `cornell.css` ordnet sie als klassische Cornell-Seite an: schwebende Cue-Spalte (32 %), Notizen daneben, Zusammenfassung darunter freigeräumt, auf schmalen Fenstern zu gestapelten Blöcken zusammenklappend. Das Snippet ist über `appearance.json` vorab aktiviert; umschalten lässt es sich unter Einstellungen → Darstellung → CSS-Bausteine.
 
-Die Mitschrift-Variante ergänzt das Frontmatter `course`, `professor` und `date`, damit Mitschriften nach Fach sortier- und durchsuchbar bleiben.
+Die Mitschrift-Variante ergänzt im Frontmatter `course` und `professor`, damit Mitschriften nach Fach sortier- und durchsuchbar bleiben.
 
 ## Installation
 

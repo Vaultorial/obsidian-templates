@@ -3,6 +3,7 @@ course: Biologie 101
 type: assignment
 topic: Arbeitsblatt Zellstrukturen
 due: 2026-02-13
+done: false
 tags: [assignment, biologie]
 ---
 

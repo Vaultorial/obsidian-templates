@@ -1,0 +1,57 @@
+filters:
+  and:
+    - file.inFolder("Projets")
+    - type == "project"
+formulas:
+  days_left: 'if(status != "Terminé", (due - today()).days.round(0), "")'
+properties:
+  file.name:
+    displayName: "Titre"
+  note.status:
+    displayName: "Statut"
+  note.priority:
+    displayName: "Priorité"
+  note.start:
+    displayName: "Début"
+  note.due:
+    displayName: "Échéance"
+  note.area:
+    displayName: "Domaine"
+  formula.days_left:
+    displayName: "Jours restants"
+views:
+  - type: kanban
+    name: "Tableau"
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - "Prévu"
+      - "En cours"
+      - "Terminé"
+    order:
+      - file.name
+      - priority
+      - due
+  - type: table
+    name: "Échéancier"
+    order:
+      - file.name
+      - status
+      - priority
+      - start
+      - due
+      - formula.days_left
+      - area
+    sort:
+      - property: due
+        direction: ASC
+  - type: table
+    name: "Par domaine"
+    groupBy:
+      property: area
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - due

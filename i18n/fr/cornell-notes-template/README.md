@@ -17,7 +17,7 @@ cornell-notes-template/
 
 Chaque note utilise trois callouts — `[!cue]`, `[!notes]`, `[!summary]` — et le snippet `cornell.css` les dispose comme la page Cornell classique : colonne d'indices flottée (32 %), notes à côté, résumé dégagé en dessous, se repliant en blocs empilés sur les fenêtres étroites. Le snippet est préactivé via `appearance.json` ; il se bascule dans Paramètres → Apparence → Extraits de CSS.
 
-La variante Notes de cours ajoute le frontmatter `course`, `professor` et `date` pour que les notes de cours restent triables et cherchables par matière.
+La variante Notes de cours ajoute `course` et `professor` au frontmatter pour que les notes de cours restent triables et cherchables par matière.
 
 ## Installation
 

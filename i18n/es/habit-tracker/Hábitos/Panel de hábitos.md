@@ -8,7 +8,7 @@ Lee las pequeñas notas por día de `Hábitos/Registro diario` (cada una lleva l
 
 ## Rachas actuales
 
-Días consecutivos por hábito, contando hacia atrás desde el último día registrado. Requiere las *consultas JavaScript* activadas en los ajustes de Dataview; si prefieres no activar JS, borra este bloque sin más — todo lo de abajo es Dataview normal.
+Días consecutivos por hábito, contando hacia atrás desde el último día registrado. Requiere el ajuste *Enable JavaScript queries* activado en Dataview; si prefieres no activar JS, borra este bloque sin más — todo lo de abajo es Dataview normal.
 
 ```dataviewjs
 const habits = [

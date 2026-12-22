@@ -33,4 +33,4 @@ tags: [lecture, biologie]
 ## Liens
 
 - Détail derrière la note sur les mitochondries dans [[Cours 01 - La cellule]].
-- Sur la liste de contrôle de [[Préparation de l'examen de mi-session]] (section énergie).
+- Sur la liste de contrôle de [[Préparation de l'examen de mi-session]].

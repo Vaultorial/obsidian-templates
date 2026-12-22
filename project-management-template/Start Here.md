@@ -5,7 +5,7 @@ Welcome. This vault is a lightweight project management system for Obsidian: one
 ## How the vault is organized
 
 - `Projects/` — one note per project. The frontmatter carries the fields the dashboard reads (`status`, `owner`, `start`, `due`, `area`); the body holds objectives, a milestone table, a Gantt timeline and links to that project's meetings.
-- `Meetings/` — one note per meeting, named `YYYY-MM-DD Project Topic`. Each links back to its project in the frontmatter, so the dashboard can roll up open action items per project.
+- `Meetings/` — one note per meeting, named `YYYY-MM-DD Project Topic`. Each links back to its project in the frontmatter, and the dashboard lists the open action items of every meeting in one place.
 - [[Dashboard]] — live tables: active projects, projects by status and by owner, upcoming due dates, recent meetings, and every unchecked action item across all meeting notes.
 - `Templates/` — [[Project Template]] and [[Meeting Template]], wired to the Templates core plugin.
 

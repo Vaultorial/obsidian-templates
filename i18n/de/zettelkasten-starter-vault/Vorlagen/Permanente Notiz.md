@@ -16,4 +16,4 @@ Mindestens eine bestehende permanente Notiz verlinken, mit einem Satz dazu, *wie
 **Quelle:** die Literaturnotiz verlinken, aus der das stammt, falls vorhanden.
 
 > [!note] Benennung und ID
-> Die Datei in `ID Titel` umbenennen (zum Beispiel `202605141030 Notizen in eigenen Worten schreiben`). Mit installiertem Templater füllt sich die `id` oben selbst; ohne es den Zeitstempel als YYYYMMDDHHMM tippen. Diesen Callout löschen, sobald die Notiz steht.
+> Die Datei in `ID Titel` umbenennen (zum Beispiel `202605141030 Notizen in eigenen Worten schreiben`). Mit installiertem Templater füllen sich `id` und `created` selbst; ohne Templater trägst du sie als YYYYMMDDHHMM und YYYY-MM-DD ein. Diesen Callout löschen, sobald die Notiz steht.

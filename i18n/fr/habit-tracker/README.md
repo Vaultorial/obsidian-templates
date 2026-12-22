@@ -33,7 +33,7 @@ Requis : aucun — les grilles mensuelles sont de simples tableaux Markdown.
 
 Facultatifs :
 
-- **Dataview** — alimente le tableau de bord (les séries demandent son réglage *JavaScript queries* activé). https://obsidian.md/plugins?id=dataview
+- **Dataview** — alimente le tableau de bord (les séries demandent son réglage *Enable JavaScript queries* activé). https://obsidian.md/plugins?id=dataview
 
 ## Licence
 

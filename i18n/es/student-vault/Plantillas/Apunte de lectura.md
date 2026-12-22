@@ -4,6 +4,7 @@ type: reading
 source:
 topic:
 due: {{date:YYYY-MM-DD}}
+done: false
 tags: [reading]
 ---
 

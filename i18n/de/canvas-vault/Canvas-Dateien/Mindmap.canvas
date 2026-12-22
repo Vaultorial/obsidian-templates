@@ -1,0 +1,396 @@
+{
+	"nodes": [
+		{
+			"id": "m001",
+			"type": "text",
+			"text": "# Umzug in eine neue Stadt",
+			"x": -160,
+			"y": -45,
+			"width": 320,
+			"height": 90,
+			"color": "6"
+		},
+		{
+			"id": "m002",
+			"type": "text",
+			"text": "## Arbeit",
+			"x": 330,
+			"y": -332,
+			"width": 230,
+			"height": 64,
+			"color": "1"
+		},
+		{
+			"id": "m004",
+			"type": "text",
+			"text": "Bis Freitag der Chefin Bescheid geben",
+			"x": 640,
+			"y": -410,
+			"width": 280,
+			"height": 60,
+			"color": "1"
+		},
+		{
+			"id": "m006",
+			"type": "text",
+			"text": "Nach Homeoffice-Tagen fragen",
+			"x": 640,
+			"y": -330,
+			"width": 280,
+			"height": 60,
+			"color": "1"
+		},
+		{
+			"id": "m008",
+			"type": "text",
+			"text": "Adresse für die Lohnabrechnung ändern",
+			"x": 640,
+			"y": -250,
+			"width": 280,
+			"height": 60,
+			"color": "1"
+		},
+		{
+			"id": "m010",
+			"type": "text",
+			"text": "## Wohnung",
+			"x": 330,
+			"y": -32,
+			"width": 230,
+			"height": 64,
+			"color": "2"
+		},
+		{
+			"id": "m012",
+			"type": "text",
+			"text": "Drei Viertel auswählen",
+			"x": 640,
+			"y": -110,
+			"width": 280,
+			"height": 60,
+			"color": "2"
+		},
+		{
+			"id": "m014",
+			"type": "text",
+			"text": "Wohnungen an einem Wochenende ansehen",
+			"x": 640,
+			"y": -30,
+			"width": 280,
+			"height": 60,
+			"color": "2"
+		},
+		{
+			"id": "m016",
+			"type": "text",
+			"text": "Transporter mieten",
+			"x": 640,
+			"y": 50,
+			"width": 280,
+			"height": 60,
+			"color": "2"
+		},
+		{
+			"id": "m018",
+			"type": "text",
+			"text": "## Geld",
+			"x": 330,
+			"y": 268,
+			"width": 230,
+			"height": 64,
+			"color": "3"
+		},
+		{
+			"id": "m020",
+			"type": "text",
+			"text": "Kaution und erste Miete",
+			"x": 640,
+			"y": 190,
+			"width": 280,
+			"height": 60,
+			"color": "3"
+		},
+		{
+			"id": "m022",
+			"type": "text",
+			"text": "Budget für den Umzug",
+			"x": 640,
+			"y": 270,
+			"width": 280,
+			"height": 60,
+			"color": "3"
+		},
+		{
+			"id": "m024",
+			"type": "text",
+			"text": "Alte Verträge für Strom und Internet kündigen",
+			"x": 640,
+			"y": 350,
+			"width": 280,
+			"height": 60,
+			"color": "3"
+		},
+		{
+			"id": "m026",
+			"type": "text",
+			"text": "## Menschen",
+			"x": -560,
+			"y": -182,
+			"width": 230,
+			"height": 64,
+			"color": "4"
+		},
+		{
+			"id": "m028",
+			"type": "text",
+			"text": "Abschiedsessen",
+			"x": -920,
+			"y": -260,
+			"width": 280,
+			"height": 60,
+			"color": "4"
+		},
+		{
+			"id": "m030",
+			"type": "text",
+			"text": "Eine Kletterhalle finden",
+			"x": -920,
+			"y": -180,
+			"width": 280,
+			"height": 60,
+			"color": "4"
+		},
+		{
+			"id": "m032",
+			"type": "text",
+			"text": "Freunde fürs erste Wochenende einladen",
+			"x": -920,
+			"y": -100,
+			"width": 280,
+			"height": 60,
+			"color": "4"
+		},
+		{
+			"id": "m034",
+			"type": "text",
+			"text": "## Behörden",
+			"x": -560,
+			"y": 118,
+			"width": 230,
+			"height": 64,
+			"color": "5"
+		},
+		{
+			"id": "m036",
+			"type": "text",
+			"text": "Wohnsitz beim Bürgeramt anmelden",
+			"x": -920,
+			"y": 40,
+			"width": 280,
+			"height": 60,
+			"color": "5"
+		},
+		{
+			"id": "m038",
+			"type": "text",
+			"text": "Hausarzt wechseln",
+			"x": -920,
+			"y": 120,
+			"width": 280,
+			"height": 60,
+			"color": "5"
+		},
+		{
+			"id": "m040",
+			"type": "text",
+			"text": "Nachsendeauftrag stellen",
+			"x": -920,
+			"y": 200,
+			"width": 280,
+			"height": 60,
+			"color": "5"
+		}
+	],
+	"edges": [
+		{
+			"id": "m003",
+			"fromNode": "m001",
+			"fromSide": "right",
+			"toNode": "m002",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "1"
+		},
+		{
+			"id": "m005",
+			"fromNode": "m002",
+			"fromSide": "right",
+			"toNode": "m004",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "1"
+		},
+		{
+			"id": "m007",
+			"fromNode": "m002",
+			"fromSide": "right",
+			"toNode": "m006",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "1"
+		},
+		{
+			"id": "m009",
+			"fromNode": "m002",
+			"fromSide": "right",
+			"toNode": "m008",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "1"
+		},
+		{
+			"id": "m011",
+			"fromNode": "m001",
+			"fromSide": "right",
+			"toNode": "m010",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "2"
+		},
+		{
+			"id": "m013",
+			"fromNode": "m010",
+			"fromSide": "right",
+			"toNode": "m012",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "2"
+		},
+		{
+			"id": "m015",
+			"fromNode": "m010",
+			"fromSide": "right",
+			"toNode": "m014",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "2"
+		},
+		{
+			"id": "m017",
+			"fromNode": "m010",
+			"fromSide": "right",
+			"toNode": "m016",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "2"
+		},
+		{
+			"id": "m019",
+			"fromNode": "m001",
+			"fromSide": "right",
+			"toNode": "m018",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "3"
+		},
+		{
+			"id": "m021",
+			"fromNode": "m018",
+			"fromSide": "right",
+			"toNode": "m020",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "3"
+		},
+		{
+			"id": "m023",
+			"fromNode": "m018",
+			"fromSide": "right",
+			"toNode": "m022",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "3"
+		},
+		{
+			"id": "m025",
+			"fromNode": "m018",
+			"fromSide": "right",
+			"toNode": "m024",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "3"
+		},
+		{
+			"id": "m027",
+			"fromNode": "m001",
+			"fromSide": "left",
+			"toNode": "m026",
+			"toSide": "right",
+			"toEnd": "none",
+			"color": "4"
+		},
+		{
+			"id": "m029",
+			"fromNode": "m026",
+			"fromSide": "left",
+			"toNode": "m028",
+			"toSide": "right",
+			"toEnd": "none",
+			"color": "4"
+		},
+		{
+			"id": "m031",
+			"fromNode": "m026",
+			"fromSide": "left",
+			"toNode": "m030",
+			"toSide": "right",
+			"toEnd": "none",
+			"color": "4"
+		},
+		{
+			"id": "m033",
+			"fromNode": "m026",
+			"fromSide": "left",
+			"toNode": "m032",
+			"toSide": "right",
+			"toEnd": "none",
+			"color": "4"
+		},
+		{
+			"id": "m035",
+			"fromNode": "m001",
+			"fromSide": "left",
+			"toNode": "m034",
+			"toSide": "right",
+			"toEnd": "none",
+			"color": "5"
+		},
+		{
+			"id": "m037",
+			"fromNode": "m034",
+			"fromSide": "left",
+			"toNode": "m036",
+			"toSide": "right",
+			"toEnd": "none",
+			"color": "5"
+		},
+		{
+			"id": "m039",
+			"fromNode": "m034",
+			"fromSide": "left",
+			"toNode": "m038",
+			"toSide": "right",
+			"toEnd": "none",
+			"color": "5"
+		},
+		{
+			"id": "m041",
+			"fromNode": "m034",
+			"fromSide": "left",
+			"toNode": "m040",
+			"toSide": "right",
+			"toEnd": "none",
+			"color": "5"
+		}
+	]
+}

@@ -17,7 +17,7 @@ Se incluyen dos meses completamente registrados (abril y mayo de 2026, cinco há
 ## Primeros pasos
 
 1. Abre [[2026-05 Hábitos]] y lee la cuadrícula como si fuera un gráfico: el patrón de los fines de semana y el bache de mitad de mes se ven sin una sola consulta.
-2. Instala **Dataview** (ver README) y abre el [[Panel de hábitos]] para ver los mismos datos convertidos en rachas y totales. Para el bloque de rachas, activa las *consultas JavaScript* en los ajustes de Dataview.
+2. Instala **Dataview** (ver README) y abre el [[Panel de hábitos]] para ver los mismos datos convertidos en rachas y totales. Para el bloque de rachas, activa *Enable JavaScript queries* en los ajustes de Dataview.
 3. Crea `2026-06 Hábitos` en `Hábitos/` e inserta la plantilla `Cuadrícula mensual de hábitos`. Renombra las columnas con **tus** cinco hábitos — cinco como máximo.
 4. Esta noche, registra el día uno con la plantilla `Entrada de registro diario`. El ritual completo lleva menos de un minuto.
 5. Borra los ejemplos de abril/mayo cuando ya hayas aprendido de ellos (borra las notas mensuales y `Registro diario` — el panel pasará a mostrar solo tus datos).

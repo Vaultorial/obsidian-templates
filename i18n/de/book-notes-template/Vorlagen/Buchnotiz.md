@@ -27,4 +27,4 @@ Höchstens eines, kurz, mit Quelle. Wenn nichts den Platz verdient, sag es und l
 Der ehrliche Abschnitt. Eine konkrete Sache, die du anders machst, oder das Eingeständnis, dass sich nichts geändert hat — was meist die Bewertung erklärt.
 
 > [!note] Wie das Bücherregal diese Notiz liest (nach dem Lesen löschen)
-> Der Status verschiebt das Buch zwischen Regalen: `Leseliste` → `lese ich` (füge `date-started` hinzu) → `gelesen` (füge `date-finished` und `rating` hinzu). Das [[Bücherregal]] übernimmt Änderungen sofort. Mit dem optionalen Book-Search-Plugin die Notiz aus ihrer Titelsuche erstellen, und das Frontmatter kommt vorgefüllt.
+> Der Status verschiebt das Buch zwischen Regalen: `Leseliste` → `lese ich` (füge `date-started` hinzu) → `gelesen` (füge `date-finished` und `rating` hinzu). Das [[Bücherregal]] übernimmt Änderungen sofort. Das optionale Plugin Book Search kann auch das Frontmatter ausfüllen, wenn du seine Variablen in diese Vorlage einträgst (zum Beispiel `author: "{{author}}"`).

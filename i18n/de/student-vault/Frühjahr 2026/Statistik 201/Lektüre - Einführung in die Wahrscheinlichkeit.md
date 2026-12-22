@@ -4,6 +4,7 @@ type: reading
 source: "Kurslehrbuch, Kapitel 5: Einführung in die Wahrscheinlichkeit"
 topic: Grundlagen der Wahrscheinlichkeit
 due: 2026-02-16
+done: false
 tags: [reading, statistik]
 ---
 

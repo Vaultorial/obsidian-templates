@@ -6,6 +6,9 @@ type: dashboard
 
 Öffne diese Notiz in der Leseansicht. Jeder Abschnitt ist eine Live-Query über den ganzen Vault — Aufgaben bleiben in ihren Projektnotizen und Listen und tauchen hier automatisch auf. Die Ansichten spiegeln den Tag wider, an dem du den Vault öffnest.
 
+> [!note] Die Beispielaufgaben stammen aus dem Juni 2026
+> Deshalb stehen sie unter **Überfällig**. **Heute fällig** und **Demnächst** füllen sich, sobald du Aufgaben mit eigenen Terminen einträgst.
+
 ## Heute fällig
 
 ```tasks
@@ -42,6 +45,7 @@ limit 10
 ```tasks
 not done
 tags include #kontext/zuhause
+path does not include Vorlagen
 sort by priority
 ```
 
@@ -50,6 +54,7 @@ sort by priority
 ```tasks
 not done
 tags include #kontext/computer
+path does not include Vorlagen
 sort by priority
 ```
 
@@ -58,6 +63,7 @@ sort by priority
 ```tasks
 not done
 tags include #kontext/besorgungen
+path does not include Vorlagen
 sort by priority
 ```
 

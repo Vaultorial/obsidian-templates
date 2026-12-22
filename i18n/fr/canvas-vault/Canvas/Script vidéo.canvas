@@ -1,0 +1,129 @@
+{
+	"nodes": [
+		{
+			"id": "v003",
+			"type": "group",
+			"label": "Acte 3 · Conclusion",
+			"x": 1420,
+			"y": -60,
+			"width": 340,
+			"height": 360,
+			"color": "4"
+		},
+		{
+			"id": "v002",
+			"type": "group",
+			"label": "Acte 2 · Démonstration",
+			"x": 340,
+			"y": -60,
+			"width": 1060,
+			"height": 360,
+			"color": "5"
+		},
+		{
+			"id": "v001",
+			"type": "group",
+			"label": "Acte 1 · Accroche",
+			"x": -20,
+			"y": -60,
+			"width": 340,
+			"height": 360,
+			"color": "2"
+		},
+		{
+			"id": "v004",
+			"type": "text",
+			"text": "### Scène 1 · Accroche\n**0:00–0:20**\nÀ l'écran : dimanche soir, note hebdomadaire vide.\nTexte : « Dix minutes le dimanche m'évitent la panique du lundi. »",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v005",
+			"type": "text",
+			"text": "### Scène 2 · Le modèle\n**0:20–1:30**\nÀ l'écran : insérer le modèle hebdomadaire.\nTexte : à quoi sert chaque titre.",
+			"x": 360,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v006",
+			"type": "text",
+			"text": "### Scène 3 · Récupérer les tâches\n**1:30–3:00**\nÀ l'écran : la liste de tâches qui se remplit.\nTexte : d'où viennent les tâches.",
+			"x": 720,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v007",
+			"type": "text",
+			"text": "### Scène 4 · Répartir les jours\n**3:00–4:15**\nÀ l'écran : glisser les tâches sur les jours.\nTexte : une grosse tâche par jour, pas plus.",
+			"x": 1080,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v008",
+			"type": "text",
+			"text": "### Scène 5 · Conclusion\n**4:15–5:00**\nÀ l'écran : la semaine terminée.\nTexte : lien vers le modèle dans la description.",
+			"x": 1440,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v013",
+			"type": "text",
+			"text": "# Comment je planifie ma semaine dans Obsidian\nVidéo de cinq minutes · brouillon 2",
+			"x": 0,
+			"y": -260,
+			"width": 560,
+			"height": 120,
+			"color": "6"
+		},
+		{
+			"id": "v014",
+			"type": "text",
+			"text": "**Plans de coupe à tourner**\n- Gros plans du clavier\n- Calendrier mural\n- Téléphone avec l'app mobile",
+			"x": 1080,
+			"y": 360,
+			"width": 660,
+			"height": 150,
+			"color": "3"
+		}
+	],
+	"edges": [
+		{
+			"id": "v009",
+			"fromNode": "v004",
+			"fromSide": "right",
+			"toNode": "v005",
+			"toSide": "left"
+		},
+		{
+			"id": "v010",
+			"fromNode": "v005",
+			"fromSide": "right",
+			"toNode": "v006",
+			"toSide": "left"
+		},
+		{
+			"id": "v011",
+			"fromNode": "v006",
+			"fromSide": "right",
+			"toNode": "v007",
+			"toSide": "left"
+		},
+		{
+			"id": "v012",
+			"fromNode": "v007",
+			"fromSide": "right",
+			"toNode": "v008",
+			"toSide": "left"
+		}
+	]
+}

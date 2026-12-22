@@ -19,7 +19,7 @@ Everything you capture lands in one of five folders, ordered by how actionable i
 
 1. Open [[Japan Trip June 2026]] and [[Personal Website Launch]] to see how a project note ties its child notes together.
 2. Read [[Clipping - batch cooking takeaways]] in the inbox — it walks through the filing decision in real time.
-3. Create your own first project: duplicate the structure with the template in `Templates/Project.md` (insert it via the Templates command).
+3. Create your own first project: duplicate the structure with the template in `Templates/Project.md` (insert it with **Templates: Insert template**).
 4. Once you are comfortable, replace the sample projects with your own and move these to `04 Archive` — or delete them outright.
 
 ## Plugins

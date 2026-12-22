@@ -1,0 +1,129 @@
+{
+	"nodes": [
+		{
+			"id": "v003",
+			"type": "group",
+			"label": "Acto 3 · Cierre",
+			"x": 1420,
+			"y": -60,
+			"width": 340,
+			"height": 360,
+			"color": "4"
+		},
+		{
+			"id": "v002",
+			"type": "group",
+			"label": "Acto 2 · Recorrido",
+			"x": 340,
+			"y": -60,
+			"width": 1060,
+			"height": 360,
+			"color": "5"
+		},
+		{
+			"id": "v001",
+			"type": "group",
+			"label": "Acto 1 · Gancho",
+			"x": -20,
+			"y": -60,
+			"width": 340,
+			"height": 360,
+			"color": "2"
+		},
+		{
+			"id": "v004",
+			"type": "text",
+			"text": "### Escena 1 · Gancho\n**0:00–0:20**\nEn pantalla: domingo por la tarde, nota semanal vacía.\nDecir: \"Diez minutos el domingo me ahorran el agobio del lunes.\"",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v005",
+			"type": "text",
+			"text": "### Escena 2 · La plantilla\n**0:20–1:30**\nEn pantalla: insertar la plantilla semanal.\nDecir: para qué sirve cada encabezado.",
+			"x": 360,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v006",
+			"type": "text",
+			"text": "### Escena 3 · Traer las tareas\n**1:30–3:00**\nEn pantalla: la lista de tareas llenándose.\nDecir: de dónde salen las tareas.",
+			"x": 720,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v007",
+			"type": "text",
+			"text": "### Escena 4 · Repartir los días\n**3:00–4:15**\nEn pantalla: arrastrar tareas a los días.\nDecir: una tarea grande al día, no más.",
+			"x": 1080,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v008",
+			"type": "text",
+			"text": "### Escena 5 · Cierre\n**4:15–5:00**\nEn pantalla: la semana terminada.\nDecir: enlace a la plantilla en la descripción.",
+			"x": 1440,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v013",
+			"type": "text",
+			"text": "# Cómo planifico mi semana en Obsidian\nVídeo de cinco minutos · borrador 2",
+			"x": 0,
+			"y": -260,
+			"width": 560,
+			"height": 120,
+			"color": "6"
+		},
+		{
+			"id": "v014",
+			"type": "text",
+			"text": "**Recursos que grabar**\n- Primeros planos del teclado\n- Calendario en la pared\n- Móvil con la app",
+			"x": 1080,
+			"y": 360,
+			"width": 660,
+			"height": 150,
+			"color": "3"
+		}
+	],
+	"edges": [
+		{
+			"id": "v009",
+			"fromNode": "v004",
+			"fromSide": "right",
+			"toNode": "v005",
+			"toSide": "left"
+		},
+		{
+			"id": "v010",
+			"fromNode": "v005",
+			"fromSide": "right",
+			"toNode": "v006",
+			"toSide": "left"
+		},
+		{
+			"id": "v011",
+			"fromNode": "v006",
+			"fromSide": "right",
+			"toNode": "v007",
+			"toSide": "left"
+		},
+		{
+			"id": "v012",
+			"fromNode": "v007",
+			"fromSide": "right",
+			"toNode": "v008",
+			"toSide": "left"
+		}
+	]
+}

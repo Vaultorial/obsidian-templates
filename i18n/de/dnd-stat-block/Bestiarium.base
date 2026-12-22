@@ -1,0 +1,71 @@
+filters:
+  and:
+    - file.inFolder("Kreaturen")
+formulas:
+  cr_order: "number(if(cr.toString() == \"1/8\", \"0.125\", if(cr.toString() == \"1/4\", \"0.25\", if(cr.toString() == \"1/2\", \"0.5\", cr.toString()))))"
+properties:
+  file.name:
+    displayName: "Name"
+  note.cr:
+    displayName: "HG"
+  note.xp:
+    displayName: "EP"
+  note.ac:
+    displayName: "RK"
+  note.hp:
+    displayName: "TP"
+  note.creature_type:
+    displayName: "Typ"
+  note.size:
+    displayName: "Größe"
+  note.role:
+    displayName: "Rolle"
+views:
+  - type: table
+    name: "Nach Herausforderungsgrad"
+    order:
+      - file.name
+      - note.cr
+      - note.xp
+      - note.ac
+      - note.hp
+      - note.creature_type
+      - note.size
+      - note.role
+    sort:
+      - property: formula.cr_order
+        direction: ASC
+  - type: table
+    name: "Nach Typ"
+    groupBy:
+      property: note.creature_type
+      direction: ASC
+    order:
+      - file.name
+      - note.cr
+      - note.xp
+      - note.ac
+      - note.hp
+      - note.creature_type
+      - note.size
+      - note.role
+    sort:
+      - property: formula.cr_order
+        direction: ASC
+  - type: table
+    name: "NSC"
+    filters:
+      and:
+        - 'role == "NSC"'
+    order:
+      - file.name
+      - note.cr
+      - note.xp
+      - note.ac
+      - note.hp
+      - note.creature_type
+      - note.size
+      - note.role
+    sort:
+      - property: formula.cr_order
+        direction: ASC

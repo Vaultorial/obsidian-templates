@@ -16,4 +16,4 @@ Enlaza al menos una nota permanente existente, con una frase que diga *cómo* se
 **Fuente:** enlaza la nota de literatura de la que salió, si la hay.
 
 > [!note] Nombre e ID
-> Renombra el fichero a `ID Título` (por ejemplo `202605141030 Escribe las notas con tus propias palabras`). Con Templater instalado, el `id` de arriba se rellena solo; sin él, escribe la marca de tiempo como YYYYMMDDHHMM. Borra este callout cuando la nota se sostenga.
+> Renombra el fichero a `ID Título` (por ejemplo `202605141030 Escribe las notas con tus propias palabras`). Con Templater instalado, `id` y `created` se rellenan solos; sin él, escríbelos como YYYYMMDDHHMM y YYYY-MM-DD. Borra este callout cuando la nota se sostenga.

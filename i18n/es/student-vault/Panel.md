@@ -7,12 +7,12 @@ tags: [dashboard]
 
 Construido por Dataview a partir del frontmatter de cada nota. Cualquier cosa con una fecha `due` aparece abajo automáticamente — nada de aquí se mantiene a mano.
 
-## Próximas entregas
+## Entregas pendientes
 
 ```dataview
 TABLE course AS "Asignatura", type AS "Tipo", due AS "Entrega"
 FROM "Primavera 2026"
-WHERE due AND due >= date(today)
+WHERE due AND !done
 SORT due ASC
 ```
 
@@ -42,5 +42,6 @@ FROM "Primavera 2026"
 SORT course ASC, due ASC
 ```
 
-> [!note] ¿Tablas vacías?
-> Dataview aún no está activado — mira [[Empieza aquí]] para configurarlo. Los elementos ya vencidos desaparecen solos de la tabla de entregas; la tabla por asignatura de abajo sigue mostrándolo todo.
+> [!note] Sobre las fechas
+> La tabla de entregas mantiene cada nota con fecha `due` hasta que marcas `done` en sus propiedades. Las notas de ejemplo son de la primavera de 2026, así que sus fechas ya han pasado: cámbialas, o borra esas notas cuando añadas las tuyas.
+> Si están vacías todas las tablas, Dataview aún no está activado: mira [[Empieza aquí]].

@@ -20,7 +20,7 @@ gtd-task-vault/
     └── Proyecto.md         ← plantilla para nuevas notas de proyecto
 ```
 
-Los contextos de GTD son etiquetas anidadas (`#contexto/casa`, `#contexto/ordenador`, `#contexto/recados`), ya que las etiquetas de Obsidian no pueden empezar por `@`.
+Los contextos de GTD son etiquetas anidadas (`#contexto/casa`, `#contexto/ordenador`, `#contexto/recados`), ya que las etiquetas de Obsidian no pueden contener `@`.
 
 ## Instalación
 

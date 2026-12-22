@@ -23,5 +23,5 @@ Vom [[Projekt-Board]] befördert, um den Entwurf zu halten. Derzeit in **Review*
 ## Review-Checkliste
 
 - [x] Den ersten Absatz um ein Drittel kürzen
-- [x] Prüfen, dass die drei Beitragslinks auf Staging funktionieren
+- [ ] Die drei Beitragslinks prüfen, sobald die Beiträge fertig sind
 - [ ] Einmal laut lesen, dann ausliefern

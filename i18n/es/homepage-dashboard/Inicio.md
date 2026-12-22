@@ -23,6 +23,8 @@ SORT due ASC
 
 ## Próximos días (7 días)
 
+Sale vacía si no vence nada esta semana. Las tareas de ejemplo son de junio de 2026, así que de momento están todas en **Hoy**, como atrasadas.
+
 ```dataview
 TASK
 FROM "Proyectos" OR "Áreas"

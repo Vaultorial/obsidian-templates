@@ -16,7 +16,7 @@ student-vault/
 
 ## Comment ça marche
 
-Les notes portent les champs `due` et `type` dans leur frontmatter. `Tableau de bord.md` interroge le dossier de semestre `Printemps 2026/` : un tableau des échéances (tout ce qui a un `due` futur), un tableau des examens (`type: exam`) et une ventilation par matière. Modifiez une date dans une note et le tableau de bord la reflète aussitôt. Ajoutez une matière en copiant un dossier de matière ; ajoutez un semestre avec un nouveau dossier `Saison AAAA/`.
+Les notes portent les champs `due` et `type` dans leur frontmatter. `Tableau de bord.md` interroge le dossier de semestre `Printemps 2026/` : un tableau des échéances (tout ce qui a un `due` futur), un tableau des examens (`type: exam`) et une ventilation par matière. Modifiez une date dans une note et le tableau de bord la reflète aussitôt. Ajoutez une matière en copiant un dossier de matière ; ajoutez un semestre avec un nouveau dossier `Saison AAAA/` et ajoutez-le à la ligne `FROM` de chaque requête de `Tableau de bord.md`, par exemple `FROM "Printemps 2026" or "Automne 2026"`.
 
 ## Installation
 

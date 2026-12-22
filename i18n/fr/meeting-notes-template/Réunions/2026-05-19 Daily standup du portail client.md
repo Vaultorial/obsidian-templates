@@ -12,9 +12,9 @@ attendees:
 
 ## Hier
 
-- Sarah : a réordonné le backlog pour que l'API d'envoi arrive avant l'interface d'envoi.
+- Sarah : a vérifié avec Marcus que l'API d'envoi arrive avant l'interface d'envoi.
 - Priya : composant de chronologie du statut des sinistres fusionné.
-- Marcus : le générateur de sinistres synthétiques produit 200 sinistres avec des historiques d'événements réalistes.
+- Marcus : premier lot de 200 sinistres synthétiques chargé, tous avec le même historique d'événements.
 
 ## Aujourd'hui
 

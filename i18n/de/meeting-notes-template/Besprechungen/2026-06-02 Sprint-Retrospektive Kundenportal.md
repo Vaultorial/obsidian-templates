@@ -12,7 +12,7 @@ attendees:
 
 ## Was gut lief
 
-- Die synthetischen Schadensfälle ließen die Demo echt wirken; Helen fragte, ob das Produktionsdaten seien.
+- Mit synthetischen Schadensfällen zu demonstrieren, statt zu warten, hielt den Sprint in Bewegung, auch wenn Helen merkte, dass sie nicht echt waren.
 - Priya präsentierte mit und beantwortete jede Frage zur Zeitleiste.
 
 ## Was nicht gut lief

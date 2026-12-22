@@ -1,0 +1,57 @@
+filters:
+  and:
+    - file.inFolder("Projekte")
+    - type == "project"
+formulas:
+  days_left: 'if(status != "Erledigt", (due - today()).days.round(0), "")'
+properties:
+  file.name:
+    displayName: "Titel"
+  note.status:
+    displayName: "Status"
+  note.priority:
+    displayName: "Priorität"
+  note.start:
+    displayName: "Start"
+  note.due:
+    displayName: "Fällig"
+  note.area:
+    displayName: "Bereich"
+  formula.days_left:
+    displayName: "Tage übrig"
+views:
+  - type: kanban
+    name: "Board"
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - "Geplant"
+      - "In Arbeit"
+      - "Erledigt"
+    order:
+      - file.name
+      - priority
+      - due
+  - type: table
+    name: "Zeitplan"
+    order:
+      - file.name
+      - status
+      - priority
+      - start
+      - due
+      - formula.days_left
+      - area
+    sort:
+      - property: due
+        direction: ASC
+  - type: table
+    name: "Nach Bereich"
+    groupBy:
+      property: area
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - due

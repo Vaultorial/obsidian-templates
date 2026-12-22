@@ -4,6 +4,7 @@ type: reading
 source: "Manuel du cours, Chapitre 5 : Introduction aux probabilités"
 topic: Fondements des probabilités
 due: 2026-02-16
+done: false
 tags: [reading, statistiques]
 ---
 

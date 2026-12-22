@@ -4,6 +4,7 @@ type: reading
 source: "Kurslehrbuch, Kapitel 4: Grundlagen der Genetik"
 topic: Grundlagen der Vererbung
 due: 2026-03-09
+done: false
 tags: [reading, biologie]
 ---
 

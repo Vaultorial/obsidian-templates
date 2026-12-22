@@ -1,0 +1,129 @@
+{
+	"nodes": [
+		{
+			"id": "v003",
+			"type": "group",
+			"label": "Akt 3 · Abschluss",
+			"x": 1420,
+			"y": -60,
+			"width": 340,
+			"height": 360,
+			"color": "4"
+		},
+		{
+			"id": "v002",
+			"type": "group",
+			"label": "Akt 2 · Durchgang",
+			"x": 340,
+			"y": -60,
+			"width": 1060,
+			"height": 360,
+			"color": "5"
+		},
+		{
+			"id": "v001",
+			"type": "group",
+			"label": "Akt 1 · Einstieg",
+			"x": -20,
+			"y": -60,
+			"width": 340,
+			"height": 360,
+			"color": "2"
+		},
+		{
+			"id": "v004",
+			"type": "text",
+			"text": "### Szene 1 · Einstieg\n**0:00–0:20**\nIm Bild: Sonntagabend, leere Wochennotiz.\nText: \"Zehn Minuten am Sonntag ersparen mir die Montagspanik.\"",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v005",
+			"type": "text",
+			"text": "### Szene 2 · Die Vorlage\n**0:20–1:30**\nIm Bild: Wochenvorlage einfügen.\nText: wofür jede Überschrift da ist.",
+			"x": 360,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v006",
+			"type": "text",
+			"text": "### Szene 3 · Aufgaben holen\n**1:30–3:00**\nIm Bild: die Aufgabenliste füllt sich.\nText: woher die Aufgaben kommen.",
+			"x": 720,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v007",
+			"type": "text",
+			"text": "### Szene 4 · Tage verplanen\n**3:00–4:15**\nIm Bild: Aufgaben auf Tage ziehen.\nText: eine große Aufgabe pro Tag, nicht mehr.",
+			"x": 1080,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v008",
+			"type": "text",
+			"text": "### Szene 5 · Abschluss\n**4:15–5:00**\nIm Bild: die fertige Woche.\nText: Link zur Vorlage in der Beschreibung.",
+			"x": 1440,
+			"y": 0,
+			"width": 300,
+			"height": 260
+		},
+		{
+			"id": "v013",
+			"type": "text",
+			"text": "# So plane ich meine Woche in Obsidian\nFünf-Minuten-Video · Entwurf 2",
+			"x": 0,
+			"y": -260,
+			"width": 560,
+			"height": 120,
+			"color": "6"
+		},
+		{
+			"id": "v014",
+			"type": "text",
+			"text": "**B-Roll aufnehmen**\n- Nahaufnahmen der Tastatur\n- Wandkalender\n- Handy mit der App",
+			"x": 1080,
+			"y": 360,
+			"width": 660,
+			"height": 150,
+			"color": "3"
+		}
+	],
+	"edges": [
+		{
+			"id": "v009",
+			"fromNode": "v004",
+			"fromSide": "right",
+			"toNode": "v005",
+			"toSide": "left"
+		},
+		{
+			"id": "v010",
+			"fromNode": "v005",
+			"fromSide": "right",
+			"toNode": "v006",
+			"toSide": "left"
+		},
+		{
+			"id": "v011",
+			"fromNode": "v006",
+			"fromSide": "right",
+			"toNode": "v007",
+			"toSide": "left"
+		},
+		{
+			"id": "v012",
+			"fromNode": "v007",
+			"fromSide": "right",
+			"toNode": "v008",
+			"toSide": "left"
+		}
+	]
+}

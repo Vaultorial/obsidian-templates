@@ -12,9 +12,9 @@ attendees:
 
 ## Gestern
 
-- Sarah: Backlog umsortiert, damit die Upload-API vor der Upload-Oberfläche kommt.
+- Sarah: mit Marcus geklärt, dass die Upload-API vor der Upload-Oberfläche kommt.
 - Priya: Komponente für die Zeitleiste des Schadenstatus gemergt.
-- Marcus: Der Generator für synthetische Schadensfälle erzeugt 200 Fälle mit realistischen Ereignisverläufen.
+- Marcus: Erster Satz von 200 synthetischen Schadensfällen geladen, alle mit demselben Ereignisverlauf.
 
 ## Heute
 

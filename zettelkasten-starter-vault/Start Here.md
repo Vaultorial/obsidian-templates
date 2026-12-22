@@ -29,7 +29,7 @@ Then open [[Index]] and follow any thread that pulls.
 
 ## Plugins
 
-Works with zero plugins. The core **Templates** plugin is preconfigured for the `Templates` folder. Optionally install **Templater** (community plugin, already whitelisted in this vault's config) so the permanent-note template stamps its own timestamp ID — without it, you just type the ID by hand.
+Works with zero plugins. The core **Templates** plugin is preconfigured for the `Templates` folder. Optionally install **Templater** (community plugin, already whitelisted in this vault's config) so the permanent-note template fills in its own ID and date. Without it, you type both by hand.
 
 > [!tip] The only rule that matters
 > A permanent note must stand on its own: one idea, stated in your words, linked to at least one other note. Everything else in the method is negotiable.

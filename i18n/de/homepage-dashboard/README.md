@@ -21,7 +21,7 @@ homepage-dashboard/
 3. Dem Vault vertrauen, wenn Obsidian fragt (er enthält nur schlichte JSON-Einstellungen).
 4. `Hier starten.md` öffnen, dann `Home (einfach)` — es funktioniert sofort. Die Plugins unten installieren, um `Home` zum Leben zu erwecken.
 
-Für die Nutzung in einem bestehenden Vault `Home.md` und `Home (einfach).md` hineinkopieren und die Ordnernamen in den Abfragen (`FROM "Projekte" OR "Bereiche"`) an die eigene Struktur anpassen.
+Für die Nutzung in einem bestehenden Vault `Home.md` und `Home (einfach).md` hineinkopieren und die Ordnernamen in den Abfragen (`FROM "Projekte" OR "Bereiche"`, in zwei davon auch `"Notizen"`) an die eigene Struktur anpassen.
 
 ## Plugins
 

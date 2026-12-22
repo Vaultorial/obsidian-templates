@@ -21,7 +21,7 @@ The convention that makes it all work: **every actionable task gets an inline du
 
 1. Open [[Home (simple)]] and click around the example vault to get the shape of it.
 2. Install and enable **Dataview** (see README for links), then open [[Home]] — the queries come alive against the same notes.
-3. Install **Homepage**, and in its settings choose `Home` as the page to open on startup (pick `Home (simple)` instead if you're staying plugin-free). That's the whole point of the vault: every session starts at the dashboard.
+3. Install **Homepage**, and in its settings choose `Home` as the page to open on startup (pick `Home (simple)` instead if you're skipping Dataview). That's the whole point of the vault: every session starts at the dashboard.
 4. Make the dashboard yours: add a project note in `Projects/` with two or three dated tasks and watch it surface in **Coming up**.
 5. When the example notes have served their purpose, delete them — the queries don't care, they read whatever is in the folders.
 

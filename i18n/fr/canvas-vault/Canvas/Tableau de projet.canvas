@@ -1,0 +1,101 @@
+{
+	"nodes": [
+		{
+			"id": "b003",
+			"type": "group",
+			"label": "Fait",
+			"x": 800,
+			"y": 0,
+			"width": 360,
+			"height": 680,
+			"color": "4"
+		},
+		{
+			"id": "b002",
+			"type": "group",
+			"label": "En cours",
+			"x": 400,
+			"y": 0,
+			"width": 360,
+			"height": 680,
+			"color": "3"
+		},
+		{
+			"id": "b001",
+			"type": "group",
+			"label": "À faire",
+			"x": 0,
+			"y": 0,
+			"width": 360,
+			"height": 680
+		},
+		{
+			"id": "b004",
+			"type": "text",
+			"text": "**Rédiger les textes de l'accueil**\nD'abord le brouillon dans [[Refonte du site]].",
+			"x": 20,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "b005",
+			"type": "text",
+			"text": "**Rassembler les logos clients**\nDemander l'autorisation avant de les utiliser.",
+			"x": 20,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "b006",
+			"type": "text",
+			"text": "**Installer la mesure d'audience**",
+			"x": 20,
+			"y": 340,
+			"width": 320,
+			"height": 70
+		},
+		{
+			"id": "b007",
+			"type": "text",
+			"text": "**Concevoir la nouvelle navigation**\nTrois options, en choisir une jeudi.",
+			"x": 420,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "3"
+		},
+		{
+			"id": "b008",
+			"type": "file",
+			"file": "Projets/Refonte du site.md",
+			"x": 420,
+			"y": 200,
+			"width": 320,
+			"height": 280,
+			"color": "3"
+		},
+		{
+			"id": "b009",
+			"type": "text",
+			"text": "**Valider l'arborescence**\nValidée à la réunion de lancement.",
+			"x": 820,
+			"y": 60,
+			"width": 320,
+			"height": 120,
+			"color": "4"
+		},
+		{
+			"id": "b010",
+			"type": "text",
+			"text": "**Choisir les polices**",
+			"x": 820,
+			"y": 200,
+			"width": 320,
+			"height": 70
+		}
+	],
+	"edges": []
+}

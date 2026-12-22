@@ -1,0 +1,71 @@
+filters:
+  and:
+    - file.inFolder("Criaturas")
+formulas:
+  cr_order: "number(if(cr.toString() == \"1/8\", \"0.125\", if(cr.toString() == \"1/4\", \"0.25\", if(cr.toString() == \"1/2\", \"0.5\", cr.toString()))))"
+properties:
+  file.name:
+    displayName: "Nombre"
+  note.cr:
+    displayName: "VD"
+  note.xp:
+    displayName: "PX"
+  note.ac:
+    displayName: "CA"
+  note.hp:
+    displayName: "PG"
+  note.creature_type:
+    displayName: "Tipo"
+  note.size:
+    displayName: "Tamaño"
+  note.role:
+    displayName: "Papel"
+views:
+  - type: table
+    name: "Por desafío"
+    order:
+      - file.name
+      - note.cr
+      - note.xp
+      - note.ac
+      - note.hp
+      - note.creature_type
+      - note.size
+      - note.role
+    sort:
+      - property: formula.cr_order
+        direction: ASC
+  - type: table
+    name: "Por tipo"
+    groupBy:
+      property: note.creature_type
+      direction: ASC
+    order:
+      - file.name
+      - note.cr
+      - note.xp
+      - note.ac
+      - note.hp
+      - note.creature_type
+      - note.size
+      - note.role
+    sort:
+      - property: formula.cr_order
+        direction: ASC
+  - type: table
+    name: "PNJ"
+    filters:
+      and:
+        - 'role == "pnj"'
+    order:
+      - file.name
+      - note.cr
+      - note.xp
+      - note.ac
+      - note.hp
+      - note.creature_type
+      - note.size
+      - note.role
+    sort:
+      - property: formula.cr_order
+        direction: ASC

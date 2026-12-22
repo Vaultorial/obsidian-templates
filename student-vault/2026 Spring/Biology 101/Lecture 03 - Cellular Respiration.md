@@ -33,4 +33,4 @@ tags: [lecture, biology]
 ## Links
 
 - Detail behind the mitochondria note in [[Lecture 01 - The Cell]].
-- On the [[Midterm Exam Prep]] checklist (energy section).
+- On the [[Midterm Exam Prep]] checklist.

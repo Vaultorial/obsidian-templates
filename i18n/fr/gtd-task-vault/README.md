@@ -20,7 +20,7 @@ gtd-task-vault/
     └── Projet.md               ← modèle pour les nouvelles notes de projet
 ```
 
-Les contextes GTD sont des tags imbriqués (`#contexte/maison`, `#contexte/ordinateur`, `#contexte/courses`), puisque les tags d'Obsidian ne peuvent pas commencer par `@`.
+Les contextes GTD sont des tags imbriqués (`#contexte/maison`, `#contexte/ordinateur`, `#contexte/courses`), puisque les tags d'Obsidian ne peuvent pas contenir `@`.
 
 ## Installation
 

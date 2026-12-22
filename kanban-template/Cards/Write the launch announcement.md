@@ -6,7 +6,7 @@ column: Review
 
 # Write the launch announcement
 
-Escalated from [[Project Board]] to hold the draft. Currently in **Review** — the text below is finished pending one read-through with fresh eyes.
+Escalated from [[Project Board]] to hold the draft. Currently in **Review** — the text below is finished except for one read-through, and it goes out when the three posts are done.
 
 ## Where it goes
 
@@ -23,5 +23,5 @@ Escalated from [[Project Board]] to hold the draft. Currently in **Review** — 
 ## Review checklist
 
 - [x] Cut the first paragraph by a third
-- [x] Verify the three post links work on staging
+- [ ] Check the three post links once the posts are finished
 - [ ] Read it aloud once, then ship

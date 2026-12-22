@@ -1,0 +1,11 @@
+{
+  "data_version": 2,
+  "templates_folder": "Plantillas",
+  "trigger_on_file_creation_mode": "folder",
+  "auto_jump_to_cursor": true,
+  "folder_templates": [
+    { "folder": "Diario", "template": "Plantillas/02 Nota diaria.md" },
+    { "folder": "Semanal", "template": "Plantillas/03 Nota semanal.md" },
+    { "folder": "Reuniones", "template": "Plantillas/06 Reunión.md" }
+  ]
+}

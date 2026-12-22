@@ -1,6 +1,6 @@
 # MOC Starter Kit
 
-An Obsidian starter vault for organizing notes with Maps of Content (MOCs). It ships fully worked: a home MOC, three topic MOCs (productivity, learning, writing) and fifteen interlinked notes beneath them — open the graph view and the three-level tree is already there.
+An Obsidian starter vault for organizing notes with Maps of Content (MOCs). It ships fully worked: a home MOC, three topic MOCs (productivity, learning, writing) and fifteen interlinked notes beneath them — open the graph view and the three topic MOCs are already the big nodes.
 
 ## Folder structure
 

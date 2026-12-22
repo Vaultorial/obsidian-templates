@@ -3,6 +3,7 @@ course: Statistics 201
 type: assignment
 topic: Probability problem set
 due: 2026-02-25
+done: false
 tags: [assignment, statistics]
 ---
 

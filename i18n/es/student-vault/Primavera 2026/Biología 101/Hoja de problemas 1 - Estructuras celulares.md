@@ -3,6 +3,7 @@ course: Biología 101
 type: assignment
 topic: Ejercicio de estructuras celulares
 due: 2026-02-13
+done: false
 tags: [assignment, biologia]
 ---
 
