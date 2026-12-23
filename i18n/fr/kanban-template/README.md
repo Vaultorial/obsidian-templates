@@ -20,7 +20,7 @@ Comme les tableaux Kanban sont stockés en Markdown brut, le tableau reste lisib
 ## Installation
 
 1. Téléchargez et décompressez le modèle : **Décompresser → Obsidian → Ouvrir un dossier comme coffre**.
-2. Quand Obsidian le demande, activez les plugins communautaires pour ce vault.
+2. Allez dans Paramètres → Modules complémentaires et cliquez sur **Quitter le mode restreint**.
 3. Installez le plugin Kanban et ouvrez `Tableau de projet.md`.
 
 ## Plugins

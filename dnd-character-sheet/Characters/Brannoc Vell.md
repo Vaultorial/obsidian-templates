@@ -53,7 +53,7 @@ A former border sergeant who still counts the party like a patrol at every camp.
 - **Speed:** `= this.speed` ft
 - **Proficiency bonus:** +`= floor((this.level - 1) / 4) + 2`
 - **Initiative:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Passive Perception:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Perception"), floor((this.level - 1) / 4) + 2, 0)`
+- **Passive Perception:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Perception"), 2, choice(contains(this.skills, "Perception"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Saving throws and skills
 

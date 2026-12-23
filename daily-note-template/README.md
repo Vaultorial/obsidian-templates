@@ -20,7 +20,7 @@ daily-note-template/
 
 1. Unzip the download.
 2. Open Obsidian → **Open folder as vault** → select the unzipped folder.
-3. Trust the vault when prompted (it ships with plain JSON settings only).
+3. To add the plugins listed below, first go to Settings → Community plugins and click **Exit Restricted mode**.
 4. Open `Start Here.md`.
 
 To use it inside an existing vault instead, copy the `Daily/` and `Templates/` folders in, and mirror the Daily notes settings (folder `Daily`, format `YYYY-MM-DD`, template `Templates/Daily Note (core Templates)`).

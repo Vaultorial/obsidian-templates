@@ -23,7 +23,7 @@ Die Mitschrift-Variante ergänzt im Frontmatter `course` und `professor`, damit 
 
 1. Den Download entpacken.
 2. Obsidian öffnen → **Ordner als Vault öffnen** → den entpackten Ordner wählen.
-3. Den eingeschränkten Modus anlassen, wenn gefragt wird — hier gibt es keine Community-Plugins.
+3. Der eingeschränkte Modus kann aktiviert bleiben: Dieser Vault nutzt keine Community-Plugins.
 4. Eine Notiz in `Notizen/` in der Leseansicht öffnen; es sollten zwei Spalten erscheinen. Falls nicht, das Snippet **cornell** unter Einstellungen → Darstellung → CSS-Bausteine aktivieren.
 
 ## Plugins

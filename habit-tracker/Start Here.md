@@ -20,7 +20,7 @@ Two fully tracked months are included (April and May 2026, five everyday habits:
 2. Install **Dataview** (see README), then open [[Habit Dashboard]] and watch the same data become streaks and totals. For the streaks block, switch on *Enable JavaScript queries* in Dataview's settings.
 3. Create `2026-06 Habits` in `Habits/` and insert the `Monthly Habit Tracker` template. Rename the columns to **your** five habits — keep at most five.
 4. Tonight, log day one with the `Habit Log Entry` template. The whole ritual takes under a minute.
-5. Delete the April/May examples whenever you are done learning from them (delete both the monthly notes and `Daily Log` — the dashboard will then show only your data).
+5. Delete the April/May examples whenever you are done learning from them (delete the two monthly notes and the 61 April and May notes in `Daily Log`, but not the folder: your own logs are in it too. The dashboard will then show only your data).
 
 ## Plugins
 

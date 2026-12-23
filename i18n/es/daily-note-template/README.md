@@ -20,7 +20,7 @@ daily-note-template/
 
 1. Descomprime la descarga.
 2. Abre Obsidian → **Abrir una carpeta como bóveda** → selecciona la carpeta descomprimida.
-3. Confía en el vault cuando te lo pregunte (solo trae ajustes en JSON plano).
+3. Para añadir los plugins de abajo, ve antes a Preferencias → Complementos comunitarios y pulsa **Salir del modo restringido**.
 4. Abre `Empieza aquí.md`.
 
 Si prefieres usarlo dentro de un vault existente, copia las carpetas `Diario/` y `Plantillas/` y replica los ajustes de Daily notes (carpeta `Diario`, formato `YYYY-MM-DD`, plantilla `Plantillas/Nota diaria (core Templates)`).

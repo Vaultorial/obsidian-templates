@@ -36,7 +36,7 @@ GROUP BY owner
 ```dataview
 TABLE owner, status, due
 FROM "Projekte"
-WHERE status != "erledigt" AND due <= date(today) + dur(30 days)
+WHERE status != "erledigt" AND due AND due <= date(today) + dur(30 days)
 SORT due ASC
 ```
 

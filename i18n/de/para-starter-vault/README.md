@@ -21,7 +21,7 @@ para-starter-vault/
 
 1. Den Download entpacken.
 2. Obsidian öffnen → **Ordner als Vault öffnen** → den entpackten Ordner auswählen.
-3. Fragt Obsidian nach dem eingeschränkten Modus, kann er aktiviert bleiben — dieser Vault nutzt keine Community-Plugins.
+3. Der eingeschränkte Modus kann aktiviert bleiben: Dieser Vault nutzt keine Community-Plugins.
 4. Sicherstellen, dass das Core-Plugin **Vorlagen** aktiviert ist (Einstellungen → Obsidian-Erweiterungen). Es ist bereits auf den Ordner `Vorlagen` eingestellt.
 
 ## Plugins

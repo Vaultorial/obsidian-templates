@@ -22,10 +22,10 @@ journal-template/
 
 1. Décompressez le téléchargement.
 2. Ouvrez Obsidian → **Ouvrir un dossier comme coffre** → sélectionnez le dossier décompressé.
-3. Faites confiance au vault quand Obsidian le demande (il ne contient que des réglages JSON bruts).
+3. Pour ajouter les plugins indiqués plus bas, allez d’abord dans Paramètres → Modules complémentaires et cliquez sur **Quitter le mode restreint**.
 4. Ouvrez `Commencez ici.md`, puis cliquez sur l'icône calendrier pour l'entrée du jour.
 
-Pour l'utiliser dans un vault existant, copiez `Journal/` et `Modèles/` et réglez Daily notes sur le dossier `Journal`, le format `YYYY/MM/YYYY-MM-DD` et le modèle `Modèles/Entrée de journal (bullet journal)`.
+Pour l'utiliser dans un vault existant, copiez `Journal/` et `Modèles/` et réglez Notes quotidiennes sur le dossier `Journal`, le format `YYYY/MM/YYYY-MM-DD` et le modèle `Modèles/Entrée de journal (bullet journal)`.
 
 ## Plugins
 

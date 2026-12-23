@@ -18,7 +18,7 @@ homepage-dashboard/
 
 1. Décompressez le téléchargement.
 2. Ouvrez Obsidian → **Ouvrir un dossier comme coffre** → sélectionnez le dossier décompressé.
-3. Faites confiance au vault quand Obsidian le demande (il ne contient que des réglages JSON bruts).
+3. Pour ajouter les plugins indiqués plus bas, allez d’abord dans Paramètres → Modules complémentaires et cliquez sur **Quitter le mode restreint**.
 4. Ouvrez `Commencez ici.md`, puis `Accueil (simple)` — il marche immédiatement. Installez les plugins ci-dessous pour donner vie à `Accueil`.
 
 Pour l'utiliser dans un vault existant, copiez `Accueil.md` et `Accueil (simple).md` et ajustez les noms de dossiers dans les requêtes (`FROM "Projets" OR "Domaines"`, et `"Notes"` dans deux d'entre elles) à votre structure.

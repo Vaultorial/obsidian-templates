@@ -5,7 +5,7 @@ Willkommen. Dieser Vault ist ein leichtgewichtiges Projektmanagementsystem für 
 ## Wie der Vault aufgebaut ist
 
 - `Projekte/` — eine Notiz pro Projekt. Das Frontmatter trägt die Felder, die das Dashboard liest (`status`, `owner`, `start`, `due`, `area`); der Textkörper enthält Ziele, eine Meilensteintabelle, eine Gantt-Zeitleiste und Links zu den Besprechungen dieses Projekts.
-- `Besprechungen/` — eine Notiz pro Besprechung, benannt `YYYY-MM-DD Projekt Thema`. Jede verweist im Frontmatter zurück auf ihr Projekt, und das Dashboard listet die offenen Aktionspunkte aller Besprechungen an einer Stelle auf.
+- `Besprechungen/` — eine Notiz pro Besprechung, benannt `YYYY-MM-DD Thema Projekt`. Jede verweist im Frontmatter zurück auf ihr Projekt, und das Dashboard listet die offenen Aktionspunkte aller Besprechungen an einer Stelle auf.
 - [[Dashboard]] — Live-Tabellen: aktive Projekte, Projekte nach Status und nach Verantwortlichem, anstehende Fälligkeiten, jüngste Besprechungen und jeder nicht abgehakte Aktionspunkt über alle Besprechungsnotizen hinweg.
 - `Vorlagen/` — [[Projektvorlage]] und [[Besprechungsvorlage]], an die Obsidian-Erweiterung **Vorlagen** angebunden.
 

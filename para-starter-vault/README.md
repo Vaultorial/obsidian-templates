@@ -21,7 +21,7 @@ para-starter-vault/
 
 1. Unzip the download.
 2. Open Obsidian → **Open folder as vault** → select the unzipped folder.
-3. If Obsidian asks about restricted mode, you can keep it on — this vault uses no community plugins.
+3. Restricted mode can stay on: this vault uses no community plugins.
 4. Make sure the core **Templates** plugin is enabled (Settings → Core plugins). It is already configured to use the `Templates` folder.
 
 ## Plugins

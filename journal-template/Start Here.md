@@ -13,7 +13,7 @@ One line per item, symbol first:
 \> task migrated to another day
 
 > [!important] The one Obsidian quirk
-> Type the migration symbol as `\>` (backslash + angle bracket). A bare `>` at the start of a line turns into a quote block in Obsidian; the backslash keeps it a plain `>` in reading view. Point migrations at a day: `\> Fix the lid → [[2026-06-06]]`, then re-log the task as `•` on that day. The examples show this twice — follow a casserole dish through [[2026-05-25]] → [[2026-05-26]].
+> Type the migration symbol as `\>` (backslash + angle bracket). A bare `>` at the start of a line turns into a quote block in Obsidian; the backslash keeps it a plain `>` in reading view. Point migrations at a day: `\> Fix the lid → [[2026-06-06]]`, then re-log the task as `•` on that day. The examples show this four times — follow a casserole dish through [[2026-05-25]] → [[2026-05-26]].
 
 ## How the vault is organized
 

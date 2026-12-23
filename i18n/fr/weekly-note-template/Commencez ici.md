@@ -12,7 +12,7 @@ Bienvenue. Ce vault fait une seule chose : une unique note hebdomadaire qui cont
 ## Premiers pas
 
 1. Lisez `2026-W19` à `2026-W22` dans l'ordre. Cinq minutes, et vous saurez exactement comment faire tourner le système.
-2. Créez votre semaine en cours : nouvelle note dans `Hebdomadaire/` nommée avec le numéro ISO de cette semaine (par ex. `2026-W24`), puis insérez le modèle avec **Insérer un modèle** depuis la palette de commandes.
+2. Créez votre semaine en cours : nouvelle note dans `Hebdomadaire/` nommée avec le numéro ISO de cette semaine (par ex. `2026-W24`), puis insérez le modèle avec **Insérer le modèle** depuis la palette de commandes.
 3. Le lundi, remplissez l'**Objectif** et 3 à 5 tâches du plan. Pendant la semaine, ne touchez à rien. En fin de semaine, remplissez le bilan d'une traite.
 4. Tout ce qui n'est pas terminé va dans **Reporté** — et doit réapparaître dans le plan de la semaine suivante ou être abandonné délibérément. Ce qui se traîne trois semaines d'affilée vous dit quelque chose.
 

@@ -5,7 +5,7 @@ Bienvenue. Ce vault est un système léger de gestion de projet pour Obsidian : 
 ## Comment le vault est organisé
 
 - `Projets/` — une note par projet. Le frontmatter porte les champs que lit le tableau de bord (`status`, `owner`, `start`, `due`, `area`) ; le corps contient les objectifs, un tableau de jalons, une chronologie Gantt et des liens vers les réunions de ce projet.
-- `Réunions/` — une note par réunion, nommée `YYYY-MM-DD Projet Sujet`. Chacune renvoie à son projet dans le frontmatter, et le tableau de bord rassemble au même endroit les actions ouvertes de toutes les réunions.
+- `Réunions/` — une note par réunion, nommée `YYYY-MM-DD Sujet Projet`. Chacune renvoie à son projet dans le frontmatter, et le tableau de bord rassemble au même endroit les actions ouvertes de toutes les réunions.
 - [[Tableau de bord]] — des tableaux en direct : projets actifs, projets par statut et par responsable, échéances à venir, réunions récentes et chaque action non cochée à travers toutes les notes de réunion.
 - `Modèles/` — [[Modèle de projet]] et [[Modèle de réunion]], reliés au plugin natif Modèles.
 

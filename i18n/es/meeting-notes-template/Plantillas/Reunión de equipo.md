@@ -25,4 +25,4 @@ attendees:
 
 Formato: `- [ ] Responsable — acción 📅 YYYY-MM-DD` (compatible con el plugin Tasks).
 
-- [ ]
+- [ ] 

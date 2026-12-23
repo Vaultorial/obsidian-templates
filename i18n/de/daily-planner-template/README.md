@@ -19,7 +19,7 @@ daily-planner-template/
 
 1. Den Download entpacken.
 2. Obsidian öffnen → **Ordner als Vault öffnen** → den entpackten Ordner auswählen.
-3. Dem Vault beim ersten Öffnen vertrauen (er enthält nur einfache JSON-Einstellungen).
+3. Für die unten genannten Plugins gehe zuerst zu Einstellungen → Externe Erweiterungen und klicke auf **Eingeschränkten Modus verlassen**.
 4. `Hier starten.md` öffnen, dann die heutige Notiz über das Kalender-Symbol anlegen.
 
 Für die Nutzung in einem bestehenden Vault die Ordner `Planer/` und `Vorlagen/` hineinkopieren und Daily notes auf den Ordner `Planer`, Format `YYYY-MM-DD`, Vorlage `Vorlagen/Tagesplaner` zeigen lassen. Nutzt dieser Vault Day Planner, dort die Einstellung Planner Heading Text auf „Tagesplan“ ändern, denn standardmäßig liest das Plugin nur die Überschrift „Day planner“.

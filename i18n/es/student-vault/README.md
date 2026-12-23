@@ -16,13 +16,13 @@ student-vault/
 
 ## Cómo funciona
 
-Las notas llevan los campos `due` y `type` en su frontmatter. `Panel.md` consulta la carpeta de cuatrimestre `Primavera 2026/`: una tabla de entregas (cualquier cosa con un `due` futuro), una tabla de exámenes (`type: exam`) y un desglose por asignatura. Edita una fecha en cualquier nota y el panel lo refleja al instante. Añade una asignatura copiando una carpeta de asignatura; añade un cuatrimestre con una carpeta `Estación AAAA/` nueva y añádela a la línea `FROM` de cada consulta de `Panel.md`, por ejemplo `FROM "Primavera 2026" or "Otoño 2026"`.
+Las notas llevan los campos `due` y `type` en su frontmatter. `Panel.md` consulta la carpeta de cuatrimestre `Primavera 2026/`: una tabla de entregas (todo lo que lleve `due` y no tenga marcado `done`), una tabla de exámenes (`type: exam`) y un desglose por asignatura. Edita una fecha en cualquier nota y el panel lo refleja al instante. Añade una asignatura copiando una carpeta de asignatura; añade un cuatrimestre con una carpeta `Estación AAAA/` nueva y añádela a la línea `FROM` de cada consulta de `Panel.md`, por ejemplo `FROM "Primavera 2026" or "Otoño 2026"`.
 
 ## Instalación
 
 1. Descomprime la descarga.
 2. Abre Obsidian → **Abrir una carpeta como bóveda** → selecciona la carpeta descomprimida.
-3. Desactiva el modo restringido cuando se te pregunte, luego instala Dataview (enlace abajo) y actívalo.
+3. Ve a Preferencias → Complementos comunitarios, pulsa **Salir del modo restringido** y luego instala Dataview (enlace abajo) y actívalo.
 4. Abre `Panel.md` — las tablas deberían poblarse con las notas de ejemplo.
 
 ## Plugins

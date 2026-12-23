@@ -20,7 +20,7 @@ Deal-Phasen in diesem Vault: `Lead`, `qualifiziert`, `Angebot`, `Verhandlung`, `
 - Dataview — https://obsidian.md/plugins?id=dataview
 
 1. Download entpacken und in Obsidian **Ordner als Vault öffnen** wählen.
-2. Community-Plugins für diesen Vault aktivieren, wenn Obsidian fragt.
+2. Gehe zu Einstellungen → Externe Erweiterungen und klicke auf **Eingeschränkten Modus verlassen**.
 3. **Dataview** installieren und aktivieren, dann das CRM-Dashboard in der Leseansicht öffnen.
 
 ## License

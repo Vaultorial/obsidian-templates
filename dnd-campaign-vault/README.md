@@ -22,7 +22,7 @@ dnd-campaign-vault/
 ## Installation
 
 1. Download and unzip the template: **Unzip → Obsidian → Open folder as vault**.
-2. When Obsidian asks, enable community plugins for this vault.
+2. Go to Settings → Community plugins and click **Exit Restricted mode**.
 3. Install Dataview, then open `DM Screen.md` in reading view.
 
 ## Plugins

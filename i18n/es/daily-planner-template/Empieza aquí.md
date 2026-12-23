@@ -19,7 +19,7 @@ El plugin core **Daily notes** ya está configurado para crear las notas del pla
 ## Primeros pasos
 
 1. Lee los tres días de ejemplo en orden — el lunes salió según el plan, el martes no, el miércoles está en marcha. Ese contraste es la gracia.
-2. Abre la nota diaria de hoy (icono de calendario o `Abrir la nota diaria de hoy`). La plantilla se carga sola.
+2. Abre la nota diaria de hoy (icono de calendario o `Abrir la nota de hoy`). La plantilla se carga sola.
 3. Escribe tu Top 3, bloquea la mañana, empieza.
 
 ## Plugins

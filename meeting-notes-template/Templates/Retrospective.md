@@ -28,7 +28,7 @@ attendees:
 
 Format: `- [ ] Owner — action 📅 YYYY-MM-DD` (Tasks-plugin compatible).
 
-- [ ]
+- [ ] 
 
 > [!tip] One change, not ten
 > Pick one thing to try next sprint and check it at the next retrospective.

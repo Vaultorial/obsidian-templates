@@ -9,9 +9,9 @@ type: wochennotiz
 
 **Fokus:**
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] 
+- [ ] 
+- [ ] 
 
 ## Rückblick
 

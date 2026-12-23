@@ -11,7 +11,7 @@ Dieser Vault macht aus einem D&D-5e-Charakterbogen eine Obsidian-Notiz. Die Wert
 ## Plugins, die du aktivieren musst
 
 1. **Dataview** (erforderlich). Installiere es über die Community-Plugins.
-2. Schalte in den Einstellungen von Dataview **JavaScript queries** ein. Die Tabellen für Rettungswürfe und Fertigkeiten nutzen einen kurzen DataviewJS-Block pro Bogen; alles andere ist normales Dataview.
+2. Schalte in den Einstellungen von Dataview **Enable JavaScript queries** ein. Die Tabellen für Rettungswürfe und Fertigkeiten nutzen einen kurzen DataviewJS-Block pro Bogen; alles andere ist normales Dataview.
 
 Das Core-Plugin **Vorlagen** ist bereits aktiviert und zeigt auf `Vorlagen/`.
 

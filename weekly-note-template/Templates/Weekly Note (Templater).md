@@ -5,7 +5,7 @@ end: <% moment(tp.file.title, "GGGG-[W]WW").endOf("isoWeek").format("YYYY-MM-DD"
 type: weekly
 ---
 
-# <% tp.file.title %> — <% moment(tp.file.title, "GGGG-[W]WW").startOf("isoWeek").format("MMM D") %>–<% moment(tp.file.title, "GGGG-[W]WW").endOf("isoWeek").format("D, YYYY") %>
+# <% tp.file.title %> — <% moment(tp.file.title, "GGGG-[W]WW").startOf("isoWeek").format("MMM D") %>–<% moment(tp.file.title, "GGGG-[W]WW").endOf("isoWeek").format("MMM D, YYYY") %>
 
 ← [[<% tp.date.now("GGGG-[W]WW", -7, tp.file.title, "GGGG-[W]WW") %>]] | [[<% tp.date.now("GGGG-[W]WW", 7, tp.file.title, "GGGG-[W]WW") %>]] →
 
@@ -13,9 +13,9 @@ type: weekly
 
 **Focus:**
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] 
+- [ ] 
+- [ ] 
 
 ## Review
 

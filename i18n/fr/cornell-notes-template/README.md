@@ -23,7 +23,7 @@ La variante Notes de cours ajoute `course` et `professor` au frontmatter pour qu
 
 1. Décompressez le téléchargement.
 2. Ouvrez Obsidian → **Ouvrir un dossier comme coffre** → sélectionnez le dossier décompressé.
-3. Gardez le mode restreint si on vous le demande — il n'y a aucun plugin communautaire ici.
+3. Le mode restreint peut rester activé : ce vault n’utilise aucun plugin communautaire.
 4. Ouvrez une note dans `Notes/` en Mode lecture ; vous devriez voir deux colonnes. Sinon, activez le snippet **cornell** dans Paramètres → Apparence → Extraits de CSS.
 
 ## Plugins

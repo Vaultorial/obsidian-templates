@@ -23,7 +23,7 @@ La variante de apuntes de clase añade `course` y `professor` al frontmatter par
 
 1. Descomprime la descarga.
 2. Abre Obsidian → **Abrir una carpeta como bóveda** → selecciona la carpeta descomprimida.
-3. Mantén el modo restringido si te lo pregunta — aquí no hay plugins de la comunidad.
+3. Puedes dejar activado el modo restringido: este vault no usa plugins de la comunidad.
 4. Abre una nota de `Apuntes/` en vista de lectura; deberías ver dos columnas. Si no, activa el snippet **cornell** en Preferencias → Apariencia → Fragmentos de CSS.
 
 ## Plugins

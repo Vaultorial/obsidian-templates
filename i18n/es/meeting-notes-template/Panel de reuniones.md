@@ -39,6 +39,7 @@ Cada elemento de acción sin marcar de todas las reuniones, agrupado por la reun
 TASK
 FROM "Reuniones"
 WHERE !completed
+GROUP BY file.link
 ```
 
 ## Registro de decisiones

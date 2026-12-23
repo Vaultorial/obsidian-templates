@@ -20,7 +20,7 @@ Deal stages used here: `lead`, `qualified`, `proposal`, `negotiation`, `won`, `l
 - Dataview — https://obsidian.md/plugins?id=dataview
 
 1. Unzip the download, then in Obsidian choose **Open folder as vault**.
-2. Enable community plugins for this vault when asked.
+2. Go to Settings → Community plugins and click **Exit Restricted mode**.
 3. Install and enable **Dataview**, then open the CRM Dashboard in reading view.
 
 ## License

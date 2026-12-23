@@ -21,4 +21,4 @@ Transformez chaque bloc de notes ci-dessus en une question qu'on pourrait vous p
 Liez les cours connexes, les lectures qui les développent et la note de préparation d'examen qui les couvre.
 
 > [!note] Classement (supprimer après lecture)
-> Enregistrez dans le bon dossier de matière, p.ex. `Printemps 2026/<Matière>/`. Mettez le champ `course` pour que le [[Tableau de bord]] la regroupe correctement.
+> Enregistrez dans le bon dossier de matière, p.ex. `Printemps 2026/<Matière>/`. Mettez le champ `course` pour que le [[Tableau de bord]] la place avec le reste de la matière.

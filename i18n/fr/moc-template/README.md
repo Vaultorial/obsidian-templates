@@ -22,7 +22,7 @@ moc-template/
 
 1. Décompressez le téléchargement.
 2. Ouvrez Obsidian → **Ouvrir un dossier comme coffre** → sélectionnez le dossier décompressé.
-3. Si Obsidian interroge sur le mode restreint, gardez-le — ce vault n'utilise aucun plugin communautaire.
+3. Le mode restreint peut rester activé : ce vault n’utilise aucun plugin communautaire.
 4. Activez le plugin natif **Modèles** (Paramètres → Modules principaux) pour utiliser le modèle de MOC.
 
 ## Plugins

@@ -22,7 +22,7 @@ journal-template/
 
 1. Descomprime la descarga.
 2. Abre Obsidian → **Abrir una carpeta como bóveda** → selecciona la carpeta descomprimida.
-3. Confía en el vault cuando te lo pregunte (solo trae ajustes en JSON plano).
+3. Para añadir los plugins de abajo, ve antes a Preferencias → Complementos comunitarios y pulsa **Salir del modo restringido**.
 4. Abre `Empieza aquí.md` y pulsa el icono de calendario para la entrada de hoy.
 
 Para usarlo dentro de un vault existente, copia `Diario/` y `Plantillas/` y configura Daily notes con la carpeta `Diario`, el formato `YYYY/MM/YYYY-MM-DD` y la plantilla `Plantillas/Entrada de diario (bullet journal)`.

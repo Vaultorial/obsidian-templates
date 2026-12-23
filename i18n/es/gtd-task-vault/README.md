@@ -25,7 +25,7 @@ Los contextos de GTD son etiquetas anidadas (`#contexto/casa`, `#contexto/ordena
 ## Instalación
 
 1. Descarga y descomprime la plantilla: **Descomprimir → Obsidian → Abrir una carpeta como bóveda**.
-2. Cuando Obsidian lo pregunte, activa los plugins de la comunidad para este vault.
+2. Ve a Preferencias → Complementos comunitarios y pulsa **Salir del modo restringido**.
 3. Instala los plugins listados abajo y abre `Panel.md` en vista de lectura.
 
 ## Plugins

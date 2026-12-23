@@ -7,7 +7,7 @@ Bienvenue. Ce vault est un planificateur quotidien en time blocking : chaque jou
 - `Planificateur/` — une note par jour (`YYYY-MM-DD`) plus une note simple d'aperçu hebdomadaire (`Semaine du 2026-06-08`). Les exemples couvrent du lundi au mercredi, 8–10 juin 2026 ; le mercredi est volontairement en milieu de journée, l'après-midi encore non coché.
 - `Modèles/` — `Planificateur quotidien` (appliqué automatiquement aux nouvelles notes quotidiennes) et `Aperçu de la semaine`.
 
-Le plugin natif **Daily notes** est configuré pour créer les notes du planificateur dans `Planificateur/` à partir du modèle.
+Le plugin natif **Notes quotidiennes** est configuré pour créer les notes du planificateur dans `Planificateur/` à partir du modèle.
 
 ## La méthode, en quatre règles
 
@@ -19,7 +19,7 @@ Le plugin natif **Daily notes** est configuré pour créer les notes du planific
 ## Premiers pas
 
 1. Lisez les trois journées d'exemple dans l'ordre — le lundi s'est déroulé comme prévu, le mardi non, le mercredi est en cours. Ce contraste est tout l'intérêt.
-2. Ouvrez la note du jour (icône calendrier ou `Ouvrir la note quotidienne du jour`). Le modèle se charge tout seul.
+2. Ouvrez la note du jour (icône calendrier ou `Ouvrir la note quotidienne`). Le modèle se charge tout seul.
 3. Écrivez votre Top 3, bloquez la matinée, commencez.
 
 ## Plugins

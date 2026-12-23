@@ -7,7 +7,7 @@ Willkommen. Dieser Vault ist ein Time-Blocking-Tagesplaner: Jeder Tag bekommt dr
 - `Planer/` — eine Notiz pro Tag (`YYYY-MM-DD`) plus eine schlichte Wochenübersicht (`Woche vom 2026-06-08`). Die Beispiele decken Montag bis Mittwoch, 8.–10. Juni 2026 ab; der Mittwoch steht absichtlich mitten am Tag, der Nachmittag ist noch nicht abgehakt.
 - `Vorlagen/` — `Tagesplaner` (wird neuen Tagesnotizen automatisch zugewiesen) und `Wochenübersicht`.
 
-Das Core-Plugin **Daily notes** ist so eingerichtet, dass Planer-Notizen in `Planer/` aus der Vorlage entstehen.
+Das Core-Plugin **Tägliche Notizen** ist so eingerichtet, dass Planer-Notizen in `Planer/` aus der Vorlage entstehen.
 
 ## Die Methode, in vier Regeln
 

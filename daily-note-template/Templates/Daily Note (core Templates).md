@@ -11,7 +11,7 @@ type: daily
 
 ## Tasks
 
-- [ ]
+- [ ] 
 
 ## Log
 

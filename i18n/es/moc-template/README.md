@@ -22,7 +22,7 @@ moc-template/
 
 1. Descomprime la descarga.
 2. Abre Obsidian → **Abrir una carpeta como bóveda** → selecciona la carpeta descomprimida.
-3. Si Obsidian pregunta por el modo restringido, mantenlo — este vault no usa plugins de la comunidad.
+3. Puedes dejar activado el modo restringido: este vault no usa plugins de la comunidad.
 4. Activa el complemento principal **Plantillas** (Preferencias → Complementos principales) para usar la plantilla de MOC.
 
 ## Plugins

@@ -22,7 +22,7 @@ habit-tracker/
 
 1. Unzip the download.
 2. Open Obsidian → **Open folder as vault** → select the unzipped folder.
-3. Trust the vault when prompted (it ships with plain JSON settings only).
+3. To add the plugins listed below, first go to Settings → Community plugins and click **Exit Restricted mode**.
 4. Open `Start Here.md`.
 
 To use it inside an existing vault, copy `Habits/` and `Templates/` in and set your template folder to `Templates` (Settings → Templates).

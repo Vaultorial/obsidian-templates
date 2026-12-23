@@ -9,9 +9,9 @@ type: weekly
 
 **Focus:**
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] 
+- [ ] 
+- [ ] 
 
 ## Review
 

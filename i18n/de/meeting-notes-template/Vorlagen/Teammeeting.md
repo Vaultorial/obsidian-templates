@@ -25,4 +25,4 @@ attendees:
 
 Format: `- [ ] Verantwortlich — Aktion 📅 YYYY-MM-DD` (Tasks-Plugin-kompatibel).
 
-- [ ]
+- [ ] 

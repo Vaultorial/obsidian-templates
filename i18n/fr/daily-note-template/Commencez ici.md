@@ -9,11 +9,11 @@ Bienvenue. Ce vault est un système de notes quotidiennes avec quatre sections f
 	- **Note quotidienne (Templates natif)** — fonctionne telle quelle, sans plugin.
 	- **Note quotidienne (Templater)** — même mise en page, plus des liens automatiques vers hier et demain. Nécessite le plugin Templater.
 
-Le plugin natif **Daily notes** est déjà configuré : les nouvelles notes quotidiennes atterrissent dans `Quotidien/`, nommées par date, pré-remplies depuis le modèle natif.
+Le plugin natif **Notes quotidiennes** est déjà configuré : les nouvelles notes quotidiennes atterrissent dans `Quotidien/`, nommées par date, pré-remplies depuis le modèle natif.
 
 ## Premiers pas
 
-1. Cliquez sur l'**icône calendrier** dans la barre latérale gauche (ou lancez `Ouvrir la note quotidienne du jour` depuis la palette de commandes). La note du jour se crée toute seule.
+1. Cliquez sur l'**icône calendrier** dans la barre latérale gauche (ou lancez `Ouvrir la note quotidienne` depuis la palette de commandes). La note du jour se crée toute seule.
 2. Avant de clore la journée, écrivez la tâche prioritaire de demain dans **Tâches** et une ligne dans **Journal**. Cette habitude à elle seule justifie le vault.
 3. Parcourez la semaine d'exemple dans `Quotidien/`, puis supprimez-la quand vous n'avez plus besoin de la référence.
 4. Ouvrez deux notes d'exemple côte à côte pour voir comment les liens `← préc. | suiv. →` relient les jours.
@@ -22,7 +22,7 @@ Le plugin natif **Daily notes** est déjà configuré : les nouvelles notes quot
 
 Par défaut, ce vault n'utilise que des plugins natifs (déjà activés). Amélioration facultative :
 
-- **Templater** — installez-le et activez-le, définissez `Modèles` comme son dossier de modèles dans les réglages du plugin, puis pointez Daily notes (Paramètres → Notes quotidiennes → Modèle) vers `Note quotidienne (Templater)`. Dès lors, chaque nouvelle note quotidienne reçoit automatiquement la navigation précédent/suivant. Activez ensuite **Trigger Templater on new file creation** dans les réglages de Templater (désactivé par défaut). Sans cela, les balises `<% %>` restent en texte brut dans les nouvelles notes.
+- **Templater** — installez-le et activez-le, définissez `Modèles` comme son dossier de modèles dans les réglages du plugin, puis pointez Notes quotidiennes (Paramètres → Notes quotidiennes → Emplacement du fichier de modèle) vers `Note quotidienne (Templater)`. Dès lors, chaque nouvelle note quotidienne reçoit automatiquement la navigation précédent/suivant. Activez ensuite **Trigger Templater on new file creation** dans les réglages de Templater (désactivé par défaut). Sans cela, les balises `<% %>` restent en texte brut dans les nouvelles notes.
 
 > [!tip] Gardez les sections, changez les questions
 > Les quatre titres sont volontairement banals pour survivre aux journées chargées. Si la gratitude n'est pas votre truc, renommez la section « Une bonne chose » dans le modèle — mais gardez une section de clôture. Les notes quotidiennes meurent quand elles ne sont plus qu'une liste de tâches.

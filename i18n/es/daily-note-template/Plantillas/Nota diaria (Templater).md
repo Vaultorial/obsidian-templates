@@ -13,7 +13,7 @@ type: diaria
 
 ## Tareas
 
-- [ ]
+- [ ] 
 
 ## Registro
 

@@ -5,7 +5,7 @@ end: <% moment(tp.file.title, "GGGG-[W]WW").endOf("isoWeek").format("YYYY-MM-DD"
 type: wochennotiz
 ---
 
-# <% tp.file.title %> — <% moment(tp.file.title, "GGGG-[W]WW").startOf("isoWeek").format("D.") %>–<% moment(tp.file.title, "GGGG-[W]WW").endOf("isoWeek").format("D. MMMM YYYY") %>
+# <% tp.file.title %> — <% moment(tp.file.title, "GGGG-[W]WW").startOf("isoWeek").format("D. MMMM") %>–<% moment(tp.file.title, "GGGG-[W]WW").endOf("isoWeek").format("D. MMMM YYYY") %>
 
 ← [[<% tp.date.now("GGGG-[W]WW", -7, tp.file.title, "GGGG-[W]WW") %>]] | [[<% tp.date.now("GGGG-[W]WW", 7, tp.file.title, "GGGG-[W]WW") %>]] →
 
@@ -13,9 +13,9 @@ type: wochennotiz
 
 **Fokus:**
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] 
+- [ ] 
+- [ ] 
 
 ## Rückblick
 

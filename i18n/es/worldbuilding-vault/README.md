@@ -23,7 +23,7 @@ worldbuilding-vault/
 ## Instalación
 
 1. Descarga y descomprime la plantilla: **Descomprimir → Obsidian → Abrir una carpeta como bóveda**.
-2. Cuando Obsidian pregunte, activa los plugins de la comunidad para este vault.
+2. Ve a Preferencias → Complementos comunitarios y pulsa **Salir del modo restringido**.
 3. Instala Dataview y abre `Índice del mundo.md` en vista de lectura.
 
 ## Plugins

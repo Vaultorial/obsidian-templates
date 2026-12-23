@@ -15,7 +15,7 @@ ac: 10
 max_hp: 10
 hp: 10
 hit_dice: 1d8
-speed: 30
+speed: 9
 saves:
   -
 skills:
@@ -46,10 +46,10 @@ Une ligne : qui est ce personnage à la table, avec les mots de son joueur.
 - **Classe d'armure:** `= this.ac`
 - **Points de vie:** `= this.hp` / `= this.max_hp`
 - **Dés de vie:** `= this.hit_dice`
-- **Vitesse:** `= this.speed` pieds
+- **Vitesse:** `= this.speed` m
 - **Bonus de maîtrise:** +`= floor((this.level - 1) / 4) + 2`
 - **Initiative:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Perception passive:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Perception"), floor((this.level - 1) / 4) + 2, 0)`
+- **Perception passive:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Perception"), 2, choice(contains(this.skills, "Perception"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Jets de sauvegarde et compétences
 
@@ -75,6 +75,16 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
   return [(expert ? "◆ " : proficient ? "● " : "○ ") + name, short[key], sign(bonus)];
 }));
 ```
+
+## Incantation
+
+Réservé aux lanceurs de sorts : supprimez cette section si votre personnage n’a pas de sorts. Les formules utilisent l’Intelligence ; remplacez `int` par `wis` ou `cha` si votre classe utilise une autre caractéristique.
+
+- **DD des sauvegardes contre les sorts:** `= 8 + floor((this.level - 1) / 4) + 2 + floor((this.int - 10) / 2)`
+- **Bonus d'attaque des sorts:** +`= floor((this.level - 1) / 4) + 2 + floor((this.int - 10) / 2)`
+- **Emplacements de sorts:**
+- **Sorts mineurs:**
+- **Sorts préparés:**
 
 ## Capacités et traits
 

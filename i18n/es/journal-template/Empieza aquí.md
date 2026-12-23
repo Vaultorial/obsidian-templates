@@ -13,7 +13,7 @@ Una línea por elemento, con el símbolo primero:
 \> tarea migrada a otro día
 
 > [!important] La única peculiaridad de Obsidian
-> Escribe el símbolo de migración como `\>` (barra invertida + ángulo). Un `>` a secas al inicio de línea se convierte en bloque de cita en Obsidian; la barra lo deja como un `>` normal en la vista de lectura. Apunta cada migración a un día: `\> Arreglar la tapa → [[2026-06-06]]`, y vuelve a anotar la tarea como `•` en ese día. Los ejemplos lo muestran dos veces — sigue el rastro de una fuente de horno por [[2026-05-25]] → [[2026-05-26]].
+> Escribe el símbolo de migración como `\>` (barra invertida + ángulo). Un `>` a secas al inicio de línea se convierte en bloque de cita en Obsidian; la barra lo deja como un `>` normal en la vista de lectura. Apunta cada migración a un día: `\> Arreglar la tapa → [[2026-06-06]]`, y vuelve a anotar la tarea como `•` en ese día. Los ejemplos lo muestran cuatro veces — sigue el rastro de una fuente de horno por [[2026-05-25]] → [[2026-05-26]].
 
 ## Cómo está organizado el vault
 

@@ -12,7 +12,7 @@ Dieser Vault zeichnet Gantt-Diagramme aus deinen Notizen. Jede Aufgabe ist eine 
 ## Plugins, die du aktivieren musst
 
 1. **Dataview** (für den [[Zeitplan]] erforderlich). Installiere es über die Community-Plugins.
-2. Schalte in den Einstellungen von Dataview **JavaScript queries** ein.
+2. Schalte in den Einstellungen von Dataview **Enable JavaScript queries** ein.
 3. Obsidian zeichnet die Diagramme mit dem eingebauten Mermaid. Fragt eine Notiz, ob Mermaid-Diagramme in diesem Vault angezeigt werden sollen, erlaube es.
 
 Das Core-Plugin **Vorlagen** ist bereits aktiviert und zeigt auf `Vorlagen/`.

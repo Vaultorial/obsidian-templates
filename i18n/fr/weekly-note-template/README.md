@@ -18,7 +18,7 @@ weekly-note-template/
 
 1. Décompressez le téléchargement.
 2. Ouvrez Obsidian → **Ouvrir un dossier comme coffre** → sélectionnez le dossier décompressé.
-3. Faites confiance au vault quand il vous le demande (il ne contient que des réglages JSON simples).
+3. Pour ajouter les plugins indiqués plus bas, allez d’abord dans Paramètres → Modules complémentaires et cliquez sur **Quitter le mode restreint**.
 4. Ouvrez `Commencez ici.md`.
 
 Pour l'utiliser dans un vault existant, copiez-y `Hebdomadaire/` et `Modèles/`, puis définissez `Modèles` comme dossier de modèles (Paramètres → Modèles).

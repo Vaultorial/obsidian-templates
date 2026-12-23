@@ -20,7 +20,7 @@ daily-note-template/
 
 1. Den Download entpacken.
 2. Obsidian öffnen → **Ordner als Vault öffnen** → den entpackten Ordner auswählen.
-3. Dem Vault beim Öffnen vertrauen (er enthält nur einfache JSON-Einstellungen).
+3. Für die unten genannten Plugins gehe zuerst zu Einstellungen → Externe Erweiterungen und klicke auf **Eingeschränkten Modus verlassen**.
 4. `Hier starten.md` öffnen.
 
 Wer das System stattdessen in einen bestehenden Vault holen will, kopiert die Ordner `Tagesnotizen/` und `Vorlagen/` hinein und übernimmt die Daily-notes-Einstellungen (Ordner `Tagesnotizen`, Format `YYYY-MM-DD`, Vorlage `Vorlagen/Tagesnotiz (Core-Templates)`).

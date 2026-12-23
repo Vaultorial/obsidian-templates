@@ -11,5 +11,6 @@ views:
       - file.name
       - company
       - contact
+      - stage
       - value
       - close_date

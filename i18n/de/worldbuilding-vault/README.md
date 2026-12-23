@@ -23,7 +23,7 @@ worldbuilding-vault/
 ## Installation
 
 1. Vorlage herunterladen und entpacken: **Entpacken → Obsidian → Ordner als Vault öffnen**.
-2. Wenn Obsidian fragt, Community-Plugins für diesen Vault aktivieren.
+2. Gehe zu Einstellungen → Externe Erweiterungen und klicke auf **Eingeschränkten Modus verlassen**.
 3. Dataview installieren, dann `Weltindex.md` in der Leseansicht öffnen.
 
 ## Plugins

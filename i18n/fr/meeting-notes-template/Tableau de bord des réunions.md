@@ -39,6 +39,7 @@ Chaque action non cochée à travers toutes les réunions, groupée par la réun
 TASK
 FROM "Réunions"
 WHERE !completed
+GROUP BY file.link
 ```
 
 ## Journal des décisions

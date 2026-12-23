@@ -25,4 +25,4 @@ attendees:
 
 Format: `- [ ] Owner — action 📅 YYYY-MM-DD` (Tasks-plugin compatible).
 
-- [ ]
+- [ ] 

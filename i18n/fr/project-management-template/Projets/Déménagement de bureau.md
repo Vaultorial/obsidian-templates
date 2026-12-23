@@ -37,7 +37,7 @@ Relocalisation du bureau de Harrow Street vers l'Unité 4, Dockline Park. Le bai
 gantt
     title Déménagement de bureau
     dateFormat YYYY-MM-DD
-    axisFormat %b %d
+    axisFormat %d/%m
     section Planification
     Exigences et effectif       :done, p1, 2026-02-09, 2026-02-27
     Présélection et visites      :done, p2, 2026-03-02, 2026-03-27

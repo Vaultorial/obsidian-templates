@@ -37,7 +37,7 @@ Traslado de la oficina de Harrow Street a la Unidad 4, Dockline Park. El contrat
 gantt
     title Mudanza de oficina
     dateFormat YYYY-MM-DD
-    axisFormat %b %d
+    axisFormat %d/%m
     section Planificación
     Requisitos y plantilla      :done, p1, 2026-02-09, 2026-02-27
     Preselección y visitas      :done, p2, 2026-03-02, 2026-03-27

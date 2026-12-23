@@ -13,7 +13,7 @@ Résumé en un paragraphe : ce qui s'est passé, où, et pourquoi cela comptait.
 
 ## Ce qui y a mené
 
-- Liez les événements antérieurs et les tensions debout qui l'ont causé.
+- Liez les événements antérieurs et les tensions déjà présentes qui l'ont causé.
 
 ## Ce qui a changé
 

@@ -16,7 +16,7 @@ book-notes-template/
 
 1. Unzip the download.
 2. Open Obsidian → **Open folder as vault** → select the unzipped folder.
-3. Turn off restricted mode when prompted, then install the Dataview plugin (link below) and enable it.
+3. Go to Settings → Community plugins, click **Exit Restricted mode**, then install the Dataview plugin (link below) and enable it.
 4. Open `Bookshelf.md` — the shelves should render with the six included books.
 
 ## Plugins

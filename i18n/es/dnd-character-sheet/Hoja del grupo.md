@@ -9,7 +9,7 @@ Una página para la mesa: quién forma el grupo, cuánto daño lleva cada uno y 
 ## El grupo de un vistazo
 
 ```dataview
-TABLE WITHOUT ID file.link AS "Personaje", class AS "Clase", level AS "Nivel", ac AS "CA", hp + " / " + max_hp AS "PG", 10 + floor((wis - 10) / 2) + choice(contains(skills, "Percepción"), floor((level - 1) / 4) + 2, 0) AS "Percepción pasiva"
+TABLE WITHOUT ID file.link AS "Personaje", class AS "Clase", level AS "Nivel", ac AS "CA", hp + " / " + max_hp AS "PG", 10 + floor((wis - 10) / 2) + choice(contains(expertise, "Percepción"), 2, choice(contains(skills, "Percepción"), 1, 0)) * (floor((level - 1) / 4) + 2) AS "Percepción pasiva"
 FROM "Personajes"
 SORT file.name ASC
 ```

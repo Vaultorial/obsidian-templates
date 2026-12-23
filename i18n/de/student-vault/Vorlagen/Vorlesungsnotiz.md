@@ -21,4 +21,4 @@ Verwandle jeden Abschnitt der Notizen oben in eine Frage, die man dir stellen k�
 Verlinke verwandte Vorlesungen, die Lektüren, die sie vertiefen, und die Prüfungsvorbereitungs-Notiz, die sie abdeckt.
 
 > [!note] Ablage (nach dem Lesen löschen)
-> Im richtigen Kursordner speichern, z.B. `Frühjahr 2026/<Kurs>/`. Setz das Feld `course`, damit das [[Dashboard]] sie korrekt gruppiert.
+> Im richtigen Kursordner speichern, z.B. `Frühjahr 2026/<Kurs>/`. Setz das Feld `course`, damit das [[Dashboard]] sie zu den übrigen Notizen des Kurses stellt.

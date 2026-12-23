@@ -13,14 +13,14 @@ Une ligne par élément, le symbole d'abord :
 \> tâche migrée vers un autre jour
 
 > [!important] La seule particularité d'Obsidian
-> Tapez le symbole de migration `\>` (antislash + chevron). Un `>` nu en début de ligne devient un bloc de citation dans Obsidian ; l'antislash le laisse en simple `>` en vue de lecture. Pointez chaque migration vers un jour : `\> Réparer le couvercle → [[2026-06-06]]`, puis re-consignez la tâche en `•` ce jour-là. Les exemples le montrent deux fois — suivez un plat à gratin à travers [[2026-05-25]] → [[2026-05-26]].
+> Tapez le symbole de migration `\>` (antislash + chevron). Un `>` nu en début de ligne devient un bloc de citation dans Obsidian ; l'antislash le laisse en simple `>` en vue de lecture. Pointez chaque migration vers un jour : `\> Réparer le couvercle → [[2026-06-06]]`, puis re-consignez la tâche en `•` ce jour-là. Les exemples le montrent quatre fois — suivez un plat à gratin à travers [[2026-05-25]] → [[2026-05-26]].
 
 ## Comment le vault est organisé
 
 - `Journal/2026/05/` et `Journal/2026/06/` — des entrées nommées `YYYY-MM-DD`, un dossier par mois, plus le bilan mensuel (`2026-05 Bilan`).
 - `Modèles/` — des modèles d'entrée en trois parfums (bullet journal, journal en prose, Templater avec liens vers hier/demain) et un modèle `Bilan mensuel`.
 
-Le plugin natif **Daily notes** est déjà configuré pour créer l'entrée du jour dans le bon dossier de mois (format `YYYY/MM/YYYY-MM-DD`), pré-remplie depuis le modèle bullet journal.
+Le plugin natif **Notes quotidiennes** est déjà configuré pour créer l'entrée du jour dans le bon dossier de mois (format `YYYY/MM/YYYY-MM-DD`), pré-remplie depuis le modèle bullet journal.
 
 ## Premiers pas
 
@@ -33,7 +33,7 @@ Le plugin natif **Daily notes** est déjà configuré pour créer l'entrée du j
 
 Aucun requis. Facultatif :
 
-- **Templater** — anime la variante `Entrée de journal (Templater)`, avec liens automatiques vers hier et demain. Installez-le, définissez `Modèles` comme son dossier de modèles, puis basculez le réglage de modèle de Daily notes vers cette variante. Activez ensuite **Trigger Templater on new file creation** dans les réglages de Templater (désactivé par défaut). Sans cela, les balises `<% %>` restent en texte brut dans les nouvelles notes.
+- **Templater** — anime la variante `Entrée de journal (Templater)`, avec liens automatiques vers hier et demain. Installez-le, définissez `Modèles` comme son dossier de modèles, puis basculez le réglage Emplacement du fichier de modèle de Notes quotidiennes vers cette variante. Activez ensuite **Trigger Templater on new file creation** dans les réglages de Templater (désactivé par défaut). Sans cela, les balises `<% %>` restent en texte brut dans les nouvelles notes.
 
 > [!tip] Abaissez la barre
 > Une entrée de deux lignes, c'est une habitude tenue ; une journée vide, c'est très bien aussi — mais ne remplissez pas de fiction après coup. Les exemples contiennent des lignes banales exprès : la magie, c'est d'en relire un mois entier.

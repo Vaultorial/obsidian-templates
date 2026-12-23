@@ -37,7 +37,7 @@ Umzug vom Büro in der Harrow Street zu Einheit 4, Dockline Park. Der aktuelle M
 gantt
     title Büroumzug
     dateFormat YYYY-MM-DD
-    axisFormat %b %d
+    axisFormat %d.%m.
     section Planung
     Anforderungen und Personalstärke :done, p1, 2026-02-09, 2026-02-27
     Auswahl und Besichtigungen  :done, p2, 2026-03-02, 2026-03-27

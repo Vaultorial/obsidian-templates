@@ -15,7 +15,7 @@ ac: 18
 max_hp: 44
 hp: 31
 hit_dice: 5d10
-speed: 30
+speed: 9
 saves:
   - Fuerza
   - Constitución
@@ -50,10 +50,10 @@ Antiguo sargento de frontera que sigue contando al grupo como a una patrulla en 
 - **Clase de Armadura:** `= this.ac`
 - **Puntos de golpe:** `= this.hp` / `= this.max_hp`
 - **Dados de golpe:** `= this.hit_dice`
-- **Velocidad:** `= this.speed` pies
+- **Velocidad:** `= this.speed` m
 - **Bonificador por competencia:** +`= floor((this.level - 1) / 4) + 2`
 - **Iniciativa:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Percepción pasiva:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Percepción"), floor((this.level - 1) / 4) + 2, 0)`
+- **Percepción pasiva:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Percepción"), 2, choice(contains(this.skills, "Percepción"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Tiradas de salvación y habilidades
 

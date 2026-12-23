@@ -18,7 +18,7 @@ homepage-dashboard/
 
 1. Unzip the download.
 2. Open Obsidian → **Open folder as vault** → select the unzipped folder.
-3. Trust the vault when prompted (it ships with plain JSON settings only).
+3. To add the plugins listed below, first go to Settings → Community plugins and click **Exit Restricted mode**.
 4. Open `Start Here.md`, then `Home (simple)` — it works immediately. Install the plugins below to bring `Home` alive.
 
 To use it inside an existing vault, copy `Home.md` and `Home (simple).md` in and adjust the folder names inside the queries (`FROM "Projects" OR "Areas"`, and `"Notes"` in two of them) to match your structure.

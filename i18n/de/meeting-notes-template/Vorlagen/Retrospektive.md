@@ -28,7 +28,7 @@ attendees:
 
 Format: `- [ ] Verantwortlich — Aktion 📅 JJJJ-MM-TT` (kompatibel mit dem Tasks-Plugin).
 
-- [ ]
+- [ ] 
 
 > [!tip] Eine Änderung, nicht zehn
 > Wähle eine Sache für den nächsten Sprint und prüfe sie in der nächsten Retrospektive.

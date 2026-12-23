@@ -13,7 +13,7 @@ type: quotidienne
 
 ## Tâches
 
-- [ ]
+- [ ] 
 
 ## Journal
 

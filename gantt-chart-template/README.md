@@ -16,7 +16,7 @@ gantt-chart-template/
 ## Installation
 
 1. Download and unzip the template: **Unzip → Obsidian → Open folder as vault**.
-2. When Obsidian asks, enable community plugins for this vault.
+2. Go to Settings → Community plugins and click **Exit Restricted mode**.
 3. Install Dataview, switch on *JavaScript queries* in its settings, then open `Timeline.md`.
 
 ## Plugins

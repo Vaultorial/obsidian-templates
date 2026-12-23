@@ -21,4 +21,4 @@ Turn each chunk of notes above into a question you could be asked. These are wha
 Link related lectures, the readings that expand this, and the exam prep note that covers it.
 
 > [!note] Filing (delete after reading)
-> Save inside the right course folder, e.g. `2026 Spring/<Course>/`. Set the `course` field so the [[Dashboard]] groups it correctly.
+> Save inside the right course folder, e.g. `2026 Spring/<Course>/`. Set the `course` field so the [[Dashboard]] lists it with the rest of the course.

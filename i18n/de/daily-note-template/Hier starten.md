@@ -9,7 +9,7 @@ Willkommen. Dieser Vault ist ein Tagesnotiz-System mit vier festen Abschnitten �
 	- **Tagesnotiz (Core-Templates)** — funktioniert sofort, ohne Plugins.
 	- **Tagesnotiz (Templater)** — dasselbe Layout plus automatische Links zu gestern und morgen. Braucht das Templater-Plugin.
 
-Das Core-Plugin **Daily notes** ist bereits eingerichtet: Neue Tagesnotizen landen in `Tagesnotizen/`, tragen das Datum als Namen und werden aus der Core-Vorlage vorausgefüllt.
+Das Core-Plugin **Tägliche Notizen** ist bereits eingerichtet: Neue Tagesnotizen landen in `Tagesnotizen/`, tragen das Datum als Namen und werden aus der Core-Vorlage vorausgefüllt.
 
 ## Erste Schritte
 
@@ -22,7 +22,7 @@ Das Core-Plugin **Daily notes** ist bereits eingerichtet: Neue Tagesnotizen land
 
 Ab Werk nutzt dieser Vault nur Core-Plugins (bereits aktiviert). Optionales Upgrade:
 
-- **Templater** — installieren und aktivieren, in den Plugin-Einstellungen `Vorlagen` als Vorlagenordner setzen und Daily notes (Einstellungen → Tägliche Notizen → Vorlage) auf `Tagesnotiz (Templater)` zeigen lassen. Ab dann bekommt jede neue Tagesnotiz die Zurück-/Weiter-Navigation automatisch. Aktiviere danach in den Templater-Einstellungen **Trigger Templater on new file creation** (standardmäßig aus). Sonst bleiben die `<% %>`-Tags in neuen Notizen als reiner Text stehen.
+- **Templater** — installieren und aktivieren, in den Plugin-Einstellungen `Vorlagen` als Vorlagenordner setzen und Tägliche Notizen (Einstellungen → Tägliche Notizen → Speicherort der Vorlagendatei) auf `Tagesnotiz (Templater)` zeigen lassen. Ab dann bekommt jede neue Tagesnotiz die Zurück-/Weiter-Navigation automatisch. Aktiviere danach in den Templater-Einstellungen **Trigger Templater on new file creation** (standardmäßig aus). Sonst bleiben die `<% %>`-Tags in neuen Notizen als reiner Text stehen.
 
 > [!tip] Abschnitte behalten, Fragen ändern
 > Die vier Überschriften sind absichtlich unspektakulär, damit sie volle Tage überleben. Wer mit Dankbarkeit nichts anfangen kann, benennt den Abschnitt in der Vorlage in "Eine gute Sache" um — ein Schlussabschnitt sollte aber bleiben. Tagesnotizen sterben, wenn sie nur noch eine Aufgabenliste sind.

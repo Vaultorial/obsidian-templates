@@ -39,6 +39,7 @@ Jeder nicht abgehakte Aktionspunkt über alle Besprechungen, gruppiert nach der 
 TASK
 FROM "Besprechungen"
 WHERE !completed
+GROUP BY file.link
 ```
 
 ## Entscheidungsprotokoll

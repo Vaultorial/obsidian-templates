@@ -22,7 +22,7 @@ journal-template/
 
 1. Den Download entpacken.
 2. Obsidian öffnen → **Ordner als Vault öffnen** → den entpackten Ordner wählen.
-3. Dem Vault vertrauen, wenn Obsidian fragt (er enthält nur schlichte JSON-Einstellungen).
+3. Für die unten genannten Plugins gehe zuerst zu Einstellungen → Externe Erweiterungen und klicke auf **Eingeschränkten Modus verlassen**.
 4. `Hier starten.md` öffnen, dann das Kalender-Symbol für den heutigen Eintrag anklicken.
 
 Für die Nutzung in einem bestehenden Vault `Journal/` und `Vorlagen/` hineinkopieren und Daily notes auf Ordner `Journal`, Format `YYYY/MM/YYYY-MM-DD`, Vorlage `Vorlagen/Journaleintrag (Bullet Journal)` einstellen.

@@ -9,9 +9,9 @@ type: semanal
 
 **Foco:**
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] 
+- [ ] 
+- [ ] 
 
 ## Revisión
 

@@ -15,7 +15,7 @@ ac: 16
 max_hp: 27
 hp: 19
 hit_dice: 4d8
-speed: 25
+speed: 7.5
 saves:
   - Dextérité
   - Intelligence
@@ -52,10 +52,10 @@ Une voleuse des quais du fleuve qui a rejoint le groupe parce que ce sont les se
 - **Classe d'armure:** `= this.ac`
 - **Points de vie:** `= this.hp` / `= this.max_hp`
 - **Dés de vie:** `= this.hit_dice`
-- **Vitesse:** `= this.speed` pieds
+- **Vitesse:** `= this.speed` m
 - **Bonus de maîtrise:** +`= floor((this.level - 1) / 4) + 2`
 - **Initiative:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Perception passive:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Perception"), floor((this.level - 1) / 4) + 2, 0)`
+- **Perception passive:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Perception"), 2, choice(contains(this.skills, "Perception"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Jets de sauvegarde et compétences
 

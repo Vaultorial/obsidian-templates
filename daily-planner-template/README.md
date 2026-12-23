@@ -19,7 +19,7 @@ daily-planner-template/
 
 1. Unzip the download.
 2. Open Obsidian → **Open folder as vault** → select the unzipped folder.
-3. Trust the vault when prompted (it ships with plain JSON settings only).
+3. To add the plugins listed below, first go to Settings → Community plugins and click **Exit Restricted mode**.
 4. Open `Start Here.md`, then create today's note from the calendar ribbon icon.
 
 To use it inside an existing vault, copy `Planner/` and `Templates/` in and point Daily notes at folder `Planner`, format `YYYY-MM-DD`, template `Templates/Daily Planner`.

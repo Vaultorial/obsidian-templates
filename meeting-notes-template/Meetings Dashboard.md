@@ -39,6 +39,7 @@ Every unchecked action item across all meetings, grouped by the meeting it came 
 TASK
 FROM "Meetings"
 WHERE !completed
+GROUP BY file.link
 ```
 
 ## Decisions log

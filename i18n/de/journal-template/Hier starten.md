@@ -13,14 +13,14 @@ Eine Zeile pro Punkt, Symbol zuerst:
 \> Aufgabe auf einen anderen Tag migriert
 
 > [!important] Die eine Obsidian-Eigenheit
-> Das Migrationssymbol als `\>` tippen (Backslash + spitze Klammer). Ein nacktes `>` am Zeilenanfang wird in Obsidian zum Zitatblock; der Backslash lässt es in der Leseansicht ein schlichtes `>` bleiben. Jede Migration auf einen Tag zeigen lassen: `\> Deckel reparieren → [[2026-06-06]]`, dann die Aufgabe an jenem Tag neu als `•` eintragen. Die Beispiele zeigen das zweimal — einer Auflaufform lässt sich durch [[2026-05-25]] → [[2026-05-26]] folgen.
+> Das Migrationssymbol als `\>` tippen (Backslash + spitze Klammer). Ein nacktes `>` am Zeilenanfang wird in Obsidian zum Zitatblock; der Backslash lässt es in der Leseansicht ein schlichtes `>` bleiben. Jede Migration auf einen Tag zeigen lassen: `\> Deckel reparieren → [[2026-06-06]]`, dann die Aufgabe an jenem Tag neu als `•` eintragen. Die Beispiele zeigen das viermal — einer Auflaufform lässt sich durch [[2026-05-25]] → [[2026-05-26]] folgen.
 
 ## Wie der Vault aufgebaut ist
 
 - `Journal/2026/05/` und `Journal/2026/06/` — Einträge mit Namen `YYYY-MM-DD`, ein Ordner pro Monat, plus der Monatsrückblick (`2026-05 Rückblick`).
 - `Vorlagen/` — Eintragsvorlagen in drei Geschmacksrichtungen (Bullet Journal, Fließtext-Journal und Templater mit Links zu gestern/morgen) sowie eine Vorlage `Monatsrückblick`.
 
-Das Core-Plugin **Daily notes** ist so eingerichtet, dass der heutige Eintrag automatisch im richtigen Monatsordner entsteht (Format `YYYY/MM/YYYY-MM-DD`), vorausgefüllt aus der Bullet-Journal-Vorlage.
+Das Core-Plugin **Tägliche Notizen** ist so eingerichtet, dass der heutige Eintrag automatisch im richtigen Monatsordner entsteht (Format `YYYY/MM/YYYY-MM-DD`), vorausgefüllt aus der Bullet-Journal-Vorlage.
 
 ## Erste Schritte
 

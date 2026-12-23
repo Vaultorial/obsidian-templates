@@ -20,7 +20,7 @@ Zwei vollständig erfasste Monate liegen bei (April und Mai 2026, fünf Alltagsg
 2. **Dataview** installieren (siehe README), dann das [[Habit-Dashboard]] öffnen und zusehen, wie aus denselben Daten Streaks und Summen werden. Für den Streak-Block in den Dataview-Einstellungen *Enable JavaScript queries* aktivieren.
 3. `2026-06 Gewohnheiten` in `Gewohnheiten/` anlegen und die Vorlage `Monatsraster Gewohnheiten` einfügen. Die Spalten auf die **eigenen** fünf Gewohnheiten umbenennen — höchstens fünf.
 4. Heute Abend Tag eins mit der Vorlage `Tagesprotokoll-Eintrag` erfassen. Das ganze Ritual dauert unter einer Minute.
-5. Die April/Mai-Beispiele löschen, sobald sie nichts mehr lehren (beide Monatsnotizen und `Tagesprotokoll` entfernen — das Dashboard zeigt dann nur noch die eigenen Daten).
+5. Die April/Mai-Beispiele löschen, sobald sie nichts mehr lehren (beide Monatsnotizen und die 61 Notizen von April und Mai in `Tagesprotokoll` entfernen, aber nicht den Ordner: Dort liegen auch die eigenen Einträge. Das Dashboard zeigt dann nur noch die eigenen Daten).
 
 ## Plugins
 

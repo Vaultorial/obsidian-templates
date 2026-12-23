@@ -21,7 +21,7 @@ templater-examples/
 
 1. Décompressez le téléchargement.
 2. Dans Obsidian, choisissez **Ouvrir un dossier comme coffre** et sélectionnez le dossier `templater-examples`.
-3. Choisissez **Faire confiance à l'auteur et activer les modules**, puis installez Templater. Ses réglages sont déjà en place.
+3. Allez dans Paramètres → Modules complémentaires, cliquez sur **Quitter le mode restreint**, puis installez Templater. Ses réglages sont déjà en place.
 
 ## Plugins
 

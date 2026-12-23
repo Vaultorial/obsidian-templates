@@ -14,8 +14,8 @@ dnd-character-sheet/
 
 ## Installation
 
-1. Téléchargez et décompressez le modèle : **Décompresser → Obsidian → Ouvrir le dossier comme vault**.
-2. Quand Obsidian le demande, activez les plugins communautaires pour ce vault.
+1. Téléchargez et décompressez le modèle : **Décompresser → Obsidian → Ouvrir un dossier comme coffre**.
+2. Allez dans Paramètres → Modules complémentaires et cliquez sur **Quitter le mode restreint**.
 3. Installez Dataview, activez *JavaScript queries* dans ses réglages, puis ouvrez `Commencez ici.md`.
 
 ## Plugins

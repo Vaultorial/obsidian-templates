@@ -14,8 +14,8 @@ dnd-character-sheet/
 
 ## Instalación
 
-1. Descarga y descomprime la plantilla: **Descomprimir → Obsidian → Abrir carpeta como vault**.
-2. Cuando Obsidian lo pregunte, activa los plugins de la comunidad para este vault.
+1. Descarga y descomprime la plantilla: **Descomprimir → Obsidian → Abrir una carpeta como bóveda**.
+2. Ve a Preferencias → Complementos comunitarios y pulsa **Salir del modo restringido**.
 3. Instala Dataview, activa *JavaScript queries* en sus ajustes y abre `Empieza aquí.md`.
 
 ## Plugins

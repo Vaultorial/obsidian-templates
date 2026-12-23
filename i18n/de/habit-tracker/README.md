@@ -22,7 +22,7 @@ habit-tracker/
 
 1. Den Download entpacken.
 2. Obsidian öffnen → **Ordner als Vault öffnen** → den entpackten Ordner auswählen.
-3. Dem Vault beim ersten Öffnen vertrauen (er enthält nur einfache JSON-Einstellungen).
+3. Für die unten genannten Plugins gehe zuerst zu Einstellungen → Externe Erweiterungen und klicke auf **Eingeschränkten Modus verlassen**.
 4. `Hier starten.md` öffnen.
 
 Für die Nutzung in einem bestehenden Vault die Ordner `Gewohnheiten/` und `Vorlagen/` hineinkopieren und `Vorlagen` als Vorlagenordner setzen (Einstellungen → Vorlagen).

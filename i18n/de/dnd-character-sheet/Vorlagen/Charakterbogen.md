@@ -15,7 +15,7 @@ ac: 10
 max_hp: 10
 hp: 10
 hit_dice: 1d8
-speed: 30
+speed: 9
 saves:
   -
 skills:
@@ -46,10 +46,10 @@ Eine Zeile: wer diese Figur am Spieltisch ist, in den Worten der Spielerin oder 
 - **Rüstungsklasse:** `= this.ac`
 - **Trefferpunkte:** `= this.hp` / `= this.max_hp`
 - **Trefferwürfel:** `= this.hit_dice`
-- **Bewegungsrate:** `= this.speed` Fuß
+- **Bewegungsrate:** `= this.speed` m
 - **Übungsbonus:** +`= floor((this.level - 1) / 4) + 2`
 - **Initiative:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Passive Wahrnehmung:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Wahrnehmung"), floor((this.level - 1) / 4) + 2, 0)`
+- **Passive Wahrnehmung:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Wahrnehmung"), 2, choice(contains(this.skills, "Wahrnehmung"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Rettungswürfe und Fertigkeiten
 
@@ -75,6 +75,16 @@ dv.table(["Fertigkeit", "Attribut", "Bonus"], skills.map(([name, key]) => {
   return [(expert ? "◆ " : proficient ? "● " : "○ ") + name, short[key], sign(bonus)];
 }));
 ```
+
+## Zauberwirken
+
+Nur für Zauberwirker: Lösche diesen Abschnitt, wenn dein Charakter keine Zauber hat. Die Formeln rechnen mit Intelligenz; ersetze `int` durch `wis` oder `cha`, wenn deine Klasse ein anderes Attribut nutzt.
+
+- **Zauberrettungswurf-SG:** `= 8 + floor((this.level - 1) / 4) + 2 + floor((this.int - 10) / 2)`
+- **Zauberangriffsbonus:** +`= floor((this.level - 1) / 4) + 2 + floor((this.int - 10) / 2)`
+- **Zauberplätze:**
+- **Zaubertricks:**
+- **Vorbereitete Zauber:**
 
 ## Merkmale und Fähigkeiten
 

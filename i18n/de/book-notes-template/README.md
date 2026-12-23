@@ -16,7 +16,7 @@ book-notes-template/
 
 1. Entpacke den Download.
 2. Öffne Obsidian → **Ordner als Vault öffnen** → wähle den entpackten Ordner.
-3. Schalte bei Aufforderung den eingeschränkten Modus aus, installiere dann das Dataview-Plugin (Link unten) und aktiviere es.
+3. Gehe zu Einstellungen → Externe Erweiterungen, klicke auf **Eingeschränkten Modus verlassen**, installiere dann das Dataview-Plugin (Link unten) und aktiviere es.
 4. Öffne `Bücherregal.md` — die Regale sollten mit den sechs enthaltenen Büchern rendern.
 
 ## Plugins

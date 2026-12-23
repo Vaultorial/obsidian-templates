@@ -16,13 +16,13 @@ student-vault/
 
 ## Wie es funktioniert
 
-Notizen tragen die Felder `due` und `type` in ihrem Frontmatter. `Dashboard.md` fragt den Semesterordner `Frühjahr 2026/` ab: eine Fristentabelle (alles mit einem zukünftigen `due`), eine Prüfungstabelle (`type: exam`) und eine Aufschlüsselung pro Kurs. Ändere ein Datum in einer Notiz, und das Dashboard spiegelt es sofort. Füge einen Kurs durch Kopieren eines Kursordners hinzu; füge ein Semester mit einem neuen `Saison JJJJ/`-Ordner hinzu und trage ihn in die `FROM`-Zeile jeder Abfrage in `Dashboard.md` ein, zum Beispiel `FROM "Frühjahr 2026" or "Herbst 2026"`.
+Notizen tragen die Felder `due` und `type` in ihrem Frontmatter. `Dashboard.md` fragt den Semesterordner `Frühjahr 2026/` ab: eine Fristentabelle (alles mit einem `due`, bei dem `done` nicht angehakt ist), eine Prüfungstabelle (`type: exam`) und eine Aufschlüsselung pro Kurs. Ändere ein Datum in einer Notiz, und das Dashboard spiegelt es sofort. Füge einen Kurs durch Kopieren eines Kursordners hinzu; füge ein Semester mit einem neuen `Saison JJJJ/`-Ordner hinzu und trage ihn in die `FROM`-Zeile jeder Abfrage in `Dashboard.md` ein, zum Beispiel `FROM "Frühjahr 2026" or "Herbst 2026"`.
 
 ## Installation
 
 1. Entpacke den Download.
 2. Öffne Obsidian → **Ordner als Vault öffnen** → wähle den entpackten Ordner.
-3. Schalte bei Aufforderung den eingeschränkten Modus aus, installiere dann Dataview (Link unten) und aktiviere es.
+3. Gehe zu Einstellungen → Externe Erweiterungen, klicke auf **Eingeschränkten Modus verlassen**, installiere dann Dataview (Link unten) und aktiviere es.
 4. Öffne `Dashboard.md` — die Tabellen sollten sich aus den Beispielnotizen befüllen.
 
 ## Plugins

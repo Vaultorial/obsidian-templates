@@ -15,7 +15,7 @@ ac: 16
 max_hp: 27
 hp: 19
 hit_dice: 4d8
-speed: 25
+speed: 7.5
 saves:
   - Geschicklichkeit
   - Intelligenz
@@ -52,10 +52,10 @@ Eine Diebin von den Flussdocks, die sich der Gruppe anschloss, weil sie die Einz
 - **Rüstungsklasse:** `= this.ac`
 - **Trefferpunkte:** `= this.hp` / `= this.max_hp`
 - **Trefferwürfel:** `= this.hit_dice`
-- **Bewegungsrate:** `= this.speed` Fuß
+- **Bewegungsrate:** `= this.speed` m
 - **Übungsbonus:** +`= floor((this.level - 1) / 4) + 2`
 - **Initiative:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Passive Wahrnehmung:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Wahrnehmung"), floor((this.level - 1) / 4) + 2, 0)`
+- **Passive Wahrnehmung:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Wahrnehmung"), 2, choice(contains(this.skills, "Wahrnehmung"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Rettungswürfe und Fertigkeiten
 

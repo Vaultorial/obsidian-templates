@@ -28,7 +28,7 @@ attendees:
 
 Formato: `- [ ] Responsable — acción 📅 AAAA-MM-DD` (compatible con el plugin Tasks).
 
-- [ ]
+- [ ] 
 
 > [!tip] Un cambio, no diez
 > Elige una sola cosa para probar en el próximo sprint y revísala en la siguiente retrospectiva.

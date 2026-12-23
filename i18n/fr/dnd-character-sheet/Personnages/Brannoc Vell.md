@@ -15,7 +15,7 @@ ac: 18
 max_hp: 44
 hp: 31
 hit_dice: 5d10
-speed: 30
+speed: 9
 saves:
   - Force
   - Constitution
@@ -50,10 +50,10 @@ Ancien sergent de la frontière qui compte encore le groupe comme une patrouille
 - **Classe d'armure:** `= this.ac`
 - **Points de vie:** `= this.hp` / `= this.max_hp`
 - **Dés de vie:** `= this.hit_dice`
-- **Vitesse:** `= this.speed` pieds
+- **Vitesse:** `= this.speed` m
 - **Bonus de maîtrise:** +`= floor((this.level - 1) / 4) + 2`
 - **Initiative:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Perception passive:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Perception"), floor((this.level - 1) / 4) + 2, 0)`
+- **Perception passive:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Perception"), 2, choice(contains(this.skills, "Perception"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Jets de sauvegarde et compétences
 

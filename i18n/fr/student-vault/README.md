@@ -16,13 +16,13 @@ student-vault/
 
 ## Comment ça marche
 
-Les notes portent les champs `due` et `type` dans leur frontmatter. `Tableau de bord.md` interroge le dossier de semestre `Printemps 2026/` : un tableau des échéances (tout ce qui a un `due` futur), un tableau des examens (`type: exam`) et une ventilation par matière. Modifiez une date dans une note et le tableau de bord la reflète aussitôt. Ajoutez une matière en copiant un dossier de matière ; ajoutez un semestre avec un nouveau dossier `Saison AAAA/` et ajoutez-le à la ligne `FROM` de chaque requête de `Tableau de bord.md`, par exemple `FROM "Printemps 2026" or "Automne 2026"`.
+Les notes portent les champs `due` et `type` dans leur frontmatter. `Tableau de bord.md` interroge le dossier de semestre `Printemps 2026/` : un tableau des échéances (tout ce qui a un `due` et dont `done` n'est pas coché), un tableau des examens (`type: exam`) et une ventilation par matière. Modifiez une date dans une note et le tableau de bord la reflète aussitôt. Ajoutez une matière en copiant un dossier de matière ; ajoutez un semestre avec un nouveau dossier `Saison AAAA/` et ajoutez-le à la ligne `FROM` de chaque requête de `Tableau de bord.md`, par exemple `FROM "Printemps 2026" or "Automne 2026"`.
 
 ## Installation
 
 1. Décompressez le téléchargement.
 2. Ouvrez Obsidian → **Ouvrir un dossier comme coffre** → sélectionnez le dossier décompressé.
-3. Désactivez le mode restreint quand on vous le demande, puis installez Dataview (lien ci-dessous) et activez-le.
+3. Allez dans Paramètres → Modules complémentaires, cliquez sur **Quitter le mode restreint**, puis installez Dataview (lien ci-dessous) et activez-le.
 4. Ouvrez `Tableau de bord.md` — les tableaux devraient se peupler à partir des notes d'exemple.
 
 ## Plugins

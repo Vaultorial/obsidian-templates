@@ -21,7 +21,7 @@ templater-examples/
 
 1. Unzip the download.
 2. In Obsidian, choose **Open folder as vault** and pick the `templater-examples` folder.
-3. Choose **Trust author and enable plugins**, then install Templater. Its settings are already in place.
+3. Go to Settings → Community plugins, click **Exit Restricted mode**, then install Templater. Its settings are already in place.
 
 ## Plugins
 

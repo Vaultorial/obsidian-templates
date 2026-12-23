@@ -11,7 +11,7 @@ Ce vault transforme une feuille de personnage D&D 5e en note Obsidian. Vous sais
 ## Plugins à activer
 
 1. **Dataview** (obligatoire). Installez-le depuis les plugins communautaires.
-2. Dans les réglages de Dataview, activez **JavaScript queries**. Les tableaux des jets de sauvegarde et des compétences utilisent un court bloc DataviewJS par feuille ; tout le reste est du Dataview classique.
+2. Dans les réglages de Dataview, activez **Enable JavaScript queries**. Les tableaux des jets de sauvegarde et des compétences utilisent un court bloc DataviewJS par feuille ; tout le reste est du Dataview classique.
 
 Le plugin natif **Modèles** est déjà activé et pointe vers `Modèles/`.
 

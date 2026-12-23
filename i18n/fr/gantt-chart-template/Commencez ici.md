@@ -12,7 +12,7 @@ Ce vault dessine des diagrammes de Gantt à partir de vos notes. Chaque tâche e
 ## Plugins à activer
 
 1. **Dataview** (obligatoire pour le [[Calendrier]]). Installez-le depuis les plugins communautaires.
-2. Dans les réglages de Dataview, activez **JavaScript queries**.
+2. Dans les réglages de Dataview, activez **Enable JavaScript queries**.
 3. Obsidian dessine les diagrammes avec Mermaid, intégré d'origine. Si une note demande s'il faut afficher les diagrammes Mermaid dans ce vault, autorisez-le.
 
 Le plugin natif **Modèles** est déjà activé et pointe vers `Modèles/`.

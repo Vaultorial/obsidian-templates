@@ -12,7 +12,7 @@ tags: [book]
 
 ## Résumé
 
-Un livre court contre le mythe du génie solitaire qui n'apparaît qu'avec des chefs-d'œuvre terminés. L'alternative de Kleon, c'est travailler en public à petite échelle : partagez le processus, pas seulement les produits — les croquis, les influences, les impasses — et laissez un public s'accumuler autour du travail plutôt que de le courir après. Le conseil s'adresse aux gens qui trouvent l'autopromotion déplaisante, ce qui est précisément pourquoi il porte : montrer le travail est présenté comme de la générosité et de la documentation, pas du marketing.
+Un livre court contre le mythe du génie solitaire qui n'apparaît qu'avec des chefs-d'œuvre terminés. L'alternative de Kleon, c'est travailler en public à petite échelle : partagez le processus, pas seulement les produits — les croquis, les influences, les impasses — et laissez un public s'accumuler autour du travail plutôt que de lui courir après. Le conseil s'adresse aux gens qui trouvent l'autopromotion déplaisante, ce qui est précisément pourquoi il porte : montrer le travail est présenté comme de la générosité et de la documentation, pas du marketing.
 
 ## Idées clés
 

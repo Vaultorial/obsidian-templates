@@ -25,4 +25,4 @@ attendees:
 
 ## Elementos de acción
 
-- [ ]
+- [ ] 

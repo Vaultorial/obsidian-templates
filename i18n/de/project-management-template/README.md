@@ -24,7 +24,7 @@ project-management-template/
 ## Installation
 
 1. Lade die Vorlage herunter und entpacke sie: **Entpacken → Obsidian → Ordner als Vault öffnen**.
-2. Wenn Obsidian fragt, aktiviere die Community-Plugins für diesen Vault.
+2. Gehe zu Einstellungen → Externe Erweiterungen und klicke auf **Eingeschränkten Modus verlassen**.
 3. Installiere Dataview und öffne `Dashboard.md` in der Leseansicht.
 
 ## Plugins

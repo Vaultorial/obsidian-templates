@@ -20,7 +20,7 @@ Deux mois entièrement suivis sont inclus (avril et mai 2026, cinq habitudes du 
 2. Installez **Dataview** (voir le README), puis ouvrez le [[Tableau de bord des habitudes]] et regardez les mêmes données devenir séries et totaux. Pour le bloc des séries, activez *Enable JavaScript queries* dans les réglages de Dataview.
 3. Créez `2026-06 Habitudes` dans `Habitudes/` et insérez le modèle `Suivi mensuel des habitudes`. Renommez les colonnes avec **vos** cinq habitudes — cinq au maximum.
 4. Ce soir, consignez le jour un avec le modèle `Entrée de journal quotidien`. Le rituel complet prend moins d'une minute.
-5. Supprimez les exemples d'avril/mai quand vous en avez fini avec eux (supprimez les notes mensuelles et `Journal quotidien` — le tableau de bord n'affichera plus que vos données).
+5. Supprimez les exemples d'avril/mai quand vous en avez fini avec eux (supprimez les deux notes mensuelles et les 61 notes d'avril et de mai dans `Journal quotidien`, mais pas le dossier : vos propres entrées s'y trouvent aussi. Le tableau de bord n'affichera plus que vos données).
 
 ## Plugins
 

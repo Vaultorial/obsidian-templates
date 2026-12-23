@@ -35,7 +35,7 @@ Komplettes Redesign der Unternehmenswebsite. Die aktuelle Seite beschreibt noch 
 gantt
     title Website-Redesign
     dateFormat YYYY-MM-DD
-    axisFormat %b %d
+    axisFormat %d.%m.
     section Discovery
     Stakeholder-Interviews      :done, d1, 2026-03-30, 2026-04-10
     Content- und Analytics-Audit :done, d2, 2026-04-06, 2026-04-17

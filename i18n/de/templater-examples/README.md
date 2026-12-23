@@ -21,7 +21,7 @@ templater-examples/
 
 1. Entpacke den Download.
 2. Wähl in Obsidian **Ordner als Vault öffnen** und dann den Ordner `templater-examples`.
-3. Wähl **Dem Ersteller vertrauen und Erweiterungen aktivieren** und installiere dann Templater. Die Einstellungen sind schon vorhanden.
+3. Gehe zu Einstellungen → Externe Erweiterungen, klicke auf **Eingeschränkten Modus verlassen** und installiere dann Templater. Die Einstellungen sind schon vorhanden.
 
 ## Plugins
 

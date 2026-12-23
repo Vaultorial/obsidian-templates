@@ -11,7 +11,7 @@ type: tagesnotiz
 
 ## Aufgaben
 
-- [ ]
+- [ ] 
 
 ## Protokoll
 

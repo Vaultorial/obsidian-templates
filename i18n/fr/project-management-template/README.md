@@ -24,7 +24,7 @@ project-management-template/
 ## Installation
 
 1. Téléchargez et décompressez le modèle : **Décompresser → Obsidian → Ouvrir un dossier comme coffre**.
-2. Quand Obsidian le demande, activez les plugins communautaires pour ce vault.
+2. Allez dans Paramètres → Modules complémentaires et cliquez sur **Quitter le mode restreint**.
 3. Installez Dataview et ouvrez `Tableau de bord.md` en mode lecture.
 
 ## Plugins

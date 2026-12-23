@@ -9,7 +9,7 @@ Une page pour la table : qui compose le groupe, l'état de santé de chacun et �
 ## Le groupe en un coup d'œil
 
 ```dataview
-TABLE WITHOUT ID file.link AS "Personnage", class AS "Classe", level AS "Niveau", ac AS "CA", hp + " / " + max_hp AS "PV", 10 + floor((wis - 10) / 2) + choice(contains(skills, "Perception"), floor((level - 1) / 4) + 2, 0) AS "Perception passive"
+TABLE WITHOUT ID file.link AS "Personnage", class AS "Classe", level AS "Niveau", ac AS "CA", hp + " / " + max_hp AS "PV", 10 + floor((wis - 10) / 2) + choice(contains(expertise, "Perception"), 2, choice(contains(skills, "Perception"), 1, 0)) * (floor((level - 1) / 4) + 2) AS "Perception passive"
 FROM "Personnages"
 SORT file.name ASC
 ```

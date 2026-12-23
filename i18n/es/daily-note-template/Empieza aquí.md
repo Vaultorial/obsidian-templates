@@ -13,7 +13,7 @@ El plugin core **Daily notes** ya viene configurado: las notas diarias nuevas se
 
 ## Primeros pasos
 
-1. Pulsa el **icono de calendario** en la barra lateral izquierda (o ejecuta `Abrir la nota diaria de hoy` desde la paleta de comandos). La nota de hoy se crea sola.
+1. Pulsa el **icono de calendario** en la barra lateral izquierda (o ejecuta `Abrir la nota de hoy` desde la paleta de comandos). La nota de hoy se crea sola.
 2. Antes de cerrar el día, escribe la tarea principal de mañana en **Tareas** y una línea en **Registro**. Ese hábito, por sí solo, ya justifica el vault.
 3. Hojea la semana de ejemplo en `Diario/` y bórrala cuando ya no necesites la referencia.
 4. Abre dos notas de ejemplo en paralelo para ver cómo los enlaces `← ant. | sig. →` conectan los días.
@@ -22,7 +22,7 @@ El plugin core **Daily notes** ya viene configurado: las notas diarias nuevas se
 
 De serie, este vault solo usa plugins core (ya activados). Mejora opcional:
 
-- **Templater** — instálalo y actívalo, define `Plantillas` como su carpeta de plantillas en los ajustes del plugin, y apunta Daily notes (Preferencias → Notas diarias → Plantilla) a `Nota diaria (Templater)`. A partir de ahí, cada nota diaria nueva trae la navegación anterior/siguiente funcionando sola. Después activa **Trigger Templater on new file creation** en los ajustes de Templater (viene desactivado). Sin eso, las etiquetas `<% %>` se quedan como texto en las notas nuevas.
+- **Templater** — instálalo y actívalo, define `Plantillas` como su carpeta de plantillas en los ajustes del plugin, y apunta Daily notes (Preferencias → Notas diarias → Ubicación de la plantilla) a `Nota diaria (Templater)`. A partir de ahí, cada nota diaria nueva trae la navegación anterior/siguiente funcionando sola. Después activa **Trigger Templater on new file creation** en los ajustes de Templater (viene desactivado). Sin eso, las etiquetas `<% %>` se quedan como texto en las notas nuevas.
 
 > [!tip] Conserva las secciones, cambia las preguntas
 > Los cuatro encabezados son deliberadamente sosos para que sobrevivan a los días con prisa. Si lo de Gratitud no va contigo, renómbralo a "Una cosa buena" en la plantilla — pero mantén una sección de cierre. Las notas diarias mueren cuando se quedan en una simple lista de tareas.

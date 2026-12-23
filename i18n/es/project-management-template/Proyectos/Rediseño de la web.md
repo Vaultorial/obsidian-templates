@@ -35,7 +35,7 @@ Rediseño completo de la web de la empresa. El sitio actual sigue describiendo l
 gantt
     title Rediseño de la web
     dateFormat YYYY-MM-DD
-    axisFormat %b %d
+    axisFormat %d/%m
     section Descubrimiento
     Entrevistas con stakeholders :done, d1, 2026-03-30, 2026-04-10
     Auditoría de contenido y analítica :done, d2, 2026-04-06, 2026-04-17

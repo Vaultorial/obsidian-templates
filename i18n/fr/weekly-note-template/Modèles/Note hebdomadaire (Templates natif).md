@@ -9,9 +9,9 @@ type: hebdomadaire
 
 **Objectif :**
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] 
+- [ ] 
+- [ ] 
 
 ## Bilan
 

@@ -11,7 +11,7 @@ type: quotidienne
 
 ## Tâches
 
-- [ ]
+- [ ] 
 
 ## Journal
 
@@ -22,4 +22,4 @@ type: quotidienne
 -
 
 > [!note]- Comment utiliser ce modèle
-> C'est la variante **Templates natif** — elle n'a besoin d'aucun plugin communautaire. Les jetons `{{date}}` se remplissent automatiquement quand le plugin Daily notes crée une note à partir d'elle. Supprimez ce callout de votre copie une fois lu. Pour des liens automatiques vers hier et demain, passez à `Note quotidienne (Templater)`.
+> C'est la variante **Templates natif** — elle n'a besoin d'aucun plugin communautaire. Les jetons `{{date}}` se remplissent automatiquement quand le plugin Notes quotidiennes crée une note à partir d'elle. Supprimez ce callout de votre copie une fois lu. Pour des liens automatiques vers hier et demain, passez à `Note quotidienne (Templater)`.

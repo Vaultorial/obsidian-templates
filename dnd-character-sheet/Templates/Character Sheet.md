@@ -49,7 +49,7 @@ One line: who this character is at the table, in the player's own words.
 - **Speed:** `= this.speed` ft
 - **Proficiency bonus:** +`= floor((this.level - 1) / 4) + 2`
 - **Initiative:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Passive Perception:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Perception"), floor((this.level - 1) / 4) + 2, 0)`
+- **Passive Perception:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Perception"), 2, choice(contains(this.skills, "Perception"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Saving throws and skills
 
@@ -75,6 +75,16 @@ dv.table(["Skill", "Ability", "Bonus"], skills.map(([name, key]) => {
   return [(expert ? "◆ " : proficient ? "● " : "○ ") + name, short[key], sign(bonus)];
 }));
 ```
+
+## Spellcasting
+
+Only for spellcasters: delete this section if your character has no spells. The formulas use Intelligence; change `int` to `wis` or `cha` if your class casts with another ability.
+
+- **Spell save DC:** `= 8 + floor((this.level - 1) / 4) + 2 + floor((this.int - 10) / 2)`
+- **Spell attack bonus:** +`= floor((this.level - 1) / 4) + 2 + floor((this.int - 10) / 2)`
+- **Spell slots:**
+- **Cantrips:**
+- **Prepared spells:**
 
 ## Features and traits
 

@@ -16,7 +16,7 @@ const STATUS = { "erledigt": "done", "in Arbeit": "active" };
 const clean = (s) => String(s).replace(/[:#;]/g, " ");
 const tasks = dv.pages('"Projekte"').where((t) => t.type === "aufgabe" && t.start);
 for (const project of tasks.groupBy((t) => t.project)) {
-  const lines = ["gantt", "  title " + clean(project.key), "  dateFormat YYYY-MM-DD", "  axisFormat %d.%m."];
+  const lines = ["gantt", "  title " + clean(project.key), "  dateFormat YYYY-MM-DD", "  axisFormat %d.%m.", "  inclusiveEndDates"];
   for (const phase of dv.array(project.rows).groupBy((t) => t.phase)) {
     lines.push("  section " + clean(phase.key));
     for (const t of phase.rows.sort((t) => t.start)) {

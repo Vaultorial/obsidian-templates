@@ -23,7 +23,7 @@ The Class Notes variant adds `course` and `professor` to the frontmatter, so cla
 
 1. Unzip the download.
 2. Open Obsidian → **Open folder as vault** → select the unzipped folder.
-3. Keep restricted mode on if asked — there are no community plugins here.
+3. Restricted mode can stay on: this vault uses no community plugins.
 4. Open a note in `Notes/` in reading view; you should see two columns. If not, enable the **cornell** snippet under Settings → Appearance → CSS snippets.
 
 ## Plugins

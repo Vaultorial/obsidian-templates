@@ -20,7 +20,7 @@ Fases de oportunidad que usa el vault: `lead`, `cualificado`, `propuesta`, `nego
 - Dataview — https://obsidian.md/plugins?id=dataview
 
 1. Descomprime la descarga y, en Obsidian, elige **Abrir una carpeta como bóveda**.
-2. Activa los plugins de la comunidad para este vault cuando te lo pida.
+2. Ve a Preferencias → Complementos comunitarios y pulsa **Salir del modo restringido**.
 3. Instala y activa **Dataview** y abre el Panel CRM en vista de lectura.
 
 ## License

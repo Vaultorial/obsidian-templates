@@ -15,7 +15,7 @@ ac: 10
 max_hp: 10
 hp: 10
 hit_dice: 1d8
-speed: 30
+speed: 9
 saves:
   -
 skills:
@@ -46,10 +46,10 @@ Una línea: quién es este personaje en la mesa, con las palabras de su jugador.
 - **Clase de Armadura:** `= this.ac`
 - **Puntos de golpe:** `= this.hp` / `= this.max_hp`
 - **Dados de golpe:** `= this.hit_dice`
-- **Velocidad:** `= this.speed` pies
+- **Velocidad:** `= this.speed` m
 - **Bonificador por competencia:** +`= floor((this.level - 1) / 4) + 2`
 - **Iniciativa:** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + floor((this.dex - 10) / 2), floor((this.dex - 10) / 2))`
-- **Percepción pasiva:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.skills, "Percepción"), floor((this.level - 1) / 4) + 2, 0)`
+- **Percepción pasiva:** `= 10 + floor((this.wis - 10) / 2) + choice(contains(this.expertise, "Percepción"), 2, choice(contains(this.skills, "Percepción"), 1, 0)) * (floor((this.level - 1) / 4) + 2)`
 
 ## Tiradas de salvación y habilidades
 
@@ -75,6 +75,16 @@ dv.table(["Habilidad", "Característica", "Bonificador"], skills.map(([name, key
   return [(expert ? "◆ " : proficient ? "● " : "○ ") + name, short[key], sign(bonus)];
 }));
 ```
+
+## Lanzamiento de conjuros
+
+Solo para quien lanza conjuros: borra esta sección si tu personaje no tiene. Las fórmulas usan Inteligencia; cambia `int` por `wis` o `cha` si tu clase usa otra característica.
+
+- **CD de salvación de conjuros:** `= 8 + floor((this.level - 1) / 4) + 2 + floor((this.int - 10) / 2)`
+- **Bonificador de ataque de conjuros:** +`= floor((this.level - 1) / 4) + 2 + floor((this.int - 10) / 2)`
+- **Espacios de conjuro:**
+- **Trucos:**
+- **Conjuros preparados:**
 
 ## Rasgos y atributos
 
